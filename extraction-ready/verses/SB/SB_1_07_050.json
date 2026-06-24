@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_1_07_050",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.7.50",
+  "canto": 1,
+  "chapter": 7,
+  "verse_num": 50,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "nakulaḥ sahadevaś ca\nyuyudhāno dhanañjayaḥ\nbhagavān devakī-putro\nye cānye yāś ca yoṣitaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*nakulaḥ*—Nakula; *sahadevaḥ*—Sahadeva; *ca*—and; *yuyudhānaḥ*—Sātyaki; *dhanañjayaḥ*—Arjuna; *bhagavān*—the Personality of Godhead; *devakī-putraḥ*—the son of Devakī, Lord Śrī Kṛṣṇa; *ye*—those; *ca*—and; *anye*—others; *yāḥ*—those; *ca*—and; *yoṣitaḥ*—ladies.",
+  "synonyms": {
+    "nakulaḥ": "Nakula",
+    "sahadevaḥ": "Sahadeva",
+    "ca": "and",
+    "yuyudhānaḥ": "Sātyaki",
+    "dhanañjayaḥ": "Arjuna",
+    "bhagavān": "the Personality of Godhead",
+    "devakī-putraḥ": "the son of Devakī, Lord Śrī Kṛṣṇa",
+    "ye": "those",
+    "anye": "others",
+    "yāḥ": "those",
+    "yoṣitaḥ": "ladies"
+  },
+  "translation": "The younger brothers of the King, Nakula and Sahadeva and also Sātyaki and Arjuna, the Personality of Godhead Lord Śrī Kṛṣṇa, son of Devakī, and the ladies and others all unanimously agreed with the King.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_2_06_002",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 2.6.2",
+  "canto": 2,
+  "chapter": 6,
+  "verse_num": 2,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-02.md",
+  "verse_text": "sarvāsūnāṁ ca vāyoś ca\ntan-nāse paramāyaṇe\naśvinor oṣadhīnāṁ ca\nghrāṇo moda-pramodayoḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sarva*—all; *asūnām*—different kinds of life air; *ca*—and; *vāyoḥ*—of the air; *ca*—also; *tat*—His; *nāse*—in the nose; *parama-āyaṇe*—in the transcendental generating center; *aśvinoḥ*—of the Aśvinī-kumāra demigods; *oṣadhīnām*—of all medicinal herbs; *ca*—also; *ghrāṇaḥ*—His smelling power; *moda*—pleasure; *pramodayoḥ*—specific sport.",
+  "synonyms": {
+    "sarva": "all",
+    "asūnām": "different kinds of life air",
+    "ca": "also",
+    "vāyoḥ": "of the air",
+    "tat": "His",
+    "nāse": "in the nose",
+    "parama-āyaṇe": "in the transcendental generating center",
+    "aśvinoḥ": "of the Aśvinī-kumāra demigods",
+    "oṣadhīnām": "of all medicinal herbs",
+    "ghrāṇaḥ": "His smelling power",
+    "moda": "pleasure",
+    "pramodayoḥ": "specific sport"
+  },
+  "translation": "His two nostrils are the generating centers of our breathing and of all other airs, His smelling powers generate the Aśvinīkumāra demigods and all kinds of medicinal herbs, and His breathing energies produce different kinds of fragrance.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_7_15_063",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.15.63",
+  "canto": 7,
+  "chapter": 15,
+  "verse_num": 63,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "kārya-kāraṇa-vastv-aikya-\ndarśanaṁ paṭa-tantuvat\navastutvād vikalpasya\nbhāvādvaitaṁ tad ucyate",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*kārya*—the result or effect; *kāraṇa*—the cause; *vastu*—substance; *aikya*—oneness; *darśanam*—observation; *paṭa*—the cloth; *tantu*—the thread; *vat*—like; *avastutvāt*—because of being ultimately unreality; *vikalpasya*—of differentiation; *bhāva-advaitam*—the conception of oneness; *tat ucyate*—that is called.",
+  "synonyms": {
+    "kārya": "the result or effect",
+    "kāraṇa": "the cause",
+    "vastu": "substance",
+    "aikya": "oneness",
+    "darśanam": "observation",
+    "paṭa": "the cloth",
+    "tantu": "the thread",
+    "vat": "like",
+    "avastutvāt": "because of being ultimately unreality",
+    "vikalpasya": "of differentiation",
+    "bhāva-advaitam": "the conception of oneness",
+    "tat ucyate": "that is called"
+  },
+  "translation": "When one understands that result and cause are one and that duality is ultimately unreal, like the idea that the threads of a cloth are different from the cloth itself, one reaches the conception of oneness called bhāvādvaita.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

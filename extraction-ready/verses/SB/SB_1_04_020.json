@@ -1,0 +1,29 @@
+{
+  "verse_id": "SB_1_04_020",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.4.20",
+  "canto": 1,
+  "chapter": 4,
+  "verse_num": 20,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "ṛg-yajuḥ-sāmātharvākhyā\nvedāś catvāra uddhṛtāḥ\nitihāsa-purāṇaṁ ca\npañcamo veda ucyate",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ṛg-yajuḥ-sāma-atharva-ākhyāḥ*—the names of the four *Vedas*; *vedāḥ*—the *Vedas*; *catvāraḥ*—four; *uddhṛtāḥ*—made into separate parts; *itihāsa*—historical records (*Mahābhārata*); *purāṇam ca*—and the *Purāṇas*; *pañcamaḥ*—the fifth; *vedaḥ*—the original source of knowledge; *ucyate*—is said to be.",
+  "synonyms": {
+    "ṛg-yajuḥ-sāma-atharva-ākhyāḥ": "the names of the four *Vedas*",
+    "vedāḥ": "the *Vedas*",
+    "catvāraḥ": "four",
+    "uddhṛtāḥ": "made into separate parts",
+    "itihāsa": "historical records (*Mahābhārata*)",
+    "purāṇam ca": "and the *Purāṇas*",
+    "pañcamaḥ": "the fifth",
+    "vedaḥ": "the original source of knowledge",
+    "ucyate": "is said to be"
+  },
+  "translation": "The four divisions of the original sources of knowledge [the Vedas] were made separately. But the historical facts and authentic stories mentioned in the Purāṇas are called the fifth Veda.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

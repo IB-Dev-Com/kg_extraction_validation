@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_02_033",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.33",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 33,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "viśālaḥ śūnyabandhuś ca\ndhūmraketuś ca tat-sutāḥ\nviśālo vaṁśa-kṛd rājā\nvaiśālīṁ nirmame purīm",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*viśālaḥ*—named Viśāla; *śūnyabandhuḥ*—named Śūnyabandhu; *ca*—also; *dhūmraketuḥ*—named Dhūmraketu; *ca*—also; *tat-sutāḥ*—the sons of Tṛṇabindu; *viśālaḥ*—among the three, King Viśāla; *vaṁśa-kṛt*—made a dynasty; *rājā*—the king; *vaiśālīm*—by the name Vaiśālī; *nirmame*—constructed; *purīm*—a palace.",
+  "synonyms": {
+    "viśālaḥ": "among the three, King Viśāla",
+    "śūnyabandhuḥ": "named Śūnyabandhu",
+    "ca": "also",
+    "dhūmraketuḥ": "named Dhūmraketu",
+    "tat-sutāḥ": "the sons of Tṛṇabindu",
+    "vaṁśa-kṛt": "made a dynasty",
+    "rājā": "the king",
+    "vaiśālīm": "by the name Vaiśālī",
+    "nirmame": "constructed",
+    "purīm": "a palace"
+  },
+  "translation": "Tṛṇabindu had three sons, named Viśāla, Śūnyabandhu and Dhūmraketu. Among these three, Viśāla created a dynasty and constructed a palace called Vaiśālī.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

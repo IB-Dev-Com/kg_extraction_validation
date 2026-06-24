@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_6_08_037",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.8.37",
+  "canto": 6,
+  "chapter": 8,
+  "verse_num": 37,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "na kutaścid bhayaṁ tasya\nvidyāṁ dhārayato bhavet\nrāja-dasyu-grahādibhyo\nvyādhy-ādibhyaś ca karhicit",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—not; *kutaścit*—from anywhere; *bhayam*—fear; *tasya*—of him; *vidyām*—this mystical prayer; *dhārayataḥ*—employing; *bhavet*—may appear; *rāja*—from the government; *dasyu*—from rogues and thieves; *graha-ādibhyaḥ*—from demons and so on; *vyādhi-ādibhyaḥ*—from diseases and so on; *ca*—also; *karhicit*—at any time.",
+  "synonyms": {
+    "na": "not",
+    "kutaścit": "from anywhere",
+    "bhayam": "fear",
+    "tasya": "of him",
+    "vidyām": "this mystical prayer",
+    "dhārayataḥ": "employing",
+    "bhavet": "may appear",
+    "rāja": "from the government",
+    "dasyu": "from rogues and thieves",
+    "graha-ādibhyaḥ": "from demons and so on",
+    "vyādhi-ādibhyaḥ": "from diseases and so on",
+    "ca": "also",
+    "karhicit": "at any time"
+  },
+  "translation": "This prayer, Nārāyaṇa-kavaca, constitutes subtle knowledge transcendentally connected with Nārāyaṇa. One who employs this prayer is never disturbed or put in danger by the government, by plunderers, by evil demons or by any type of disease.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

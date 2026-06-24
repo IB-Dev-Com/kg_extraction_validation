@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_5_07_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 5.7.3",
+  "canto": 5,
+  "chapter": 7,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-05.md",
+  "verse_text": "ajanābhaṁ nāmaitad varṣaṁ bhāratam iti yata ārabhya vyapadiśanti.",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ajanābham*—Ajanābha; *nāma*—by the name; *etat*—this; *varṣam*—island; *bhāratam*—Bhārata; *iti*—thus; *yataḥ*—from whom; *ārabhya*—beginning; *vyapadiśanti*—they celebrate.",
+  "synonyms": {
+    "ajanābham": "Ajanābha",
+    "nāma": "by the name",
+    "etat": "this",
+    "varṣam": "island",
+    "bhāratam": "Bhārata",
+    "iti": "thus",
+    "yataḥ": "from whom",
+    "ārabhya": "beginning",
+    "vyapadiśanti": "they celebrate"
+  },
+  "translation": "Formerly this planet was known as Ajanābha-varṣa, but since Mahārāja Bharata's reign, it has become known as Bhārata-varṣa.",
+  "purport_paragraphs": [
+    "This planet was formerly known as Ajanābha because of the reign of King Nābhi. After Bharata Mahārāja ruled the planet, it became celebrated as Bhārata-varṣa."
+  ],
+  "purport_full": "This planet was formerly known as Ajanābha because of the reign of King Nābhi. After Bharata Mahārāja ruled the planet, it became celebrated as Bhārata-varṣa.",
+  "tier": 1
+}

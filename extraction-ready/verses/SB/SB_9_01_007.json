@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_01_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.1.7",
+  "canto": 9,
+  "chapter": 1,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-śuka uvāca\nśrūyatāṁ mānavo vaṁśaḥ\nprācuryeṇa parantapa\nna śakyate vistarato\nvaktuṁ varṣa-śatair api",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *śrūyatām*—just hear from me; *mānavaḥ vaṁśaḥ*—the dynasty of Manu; *prācuryeṇa*—as expansive as possible; *parantapa*—O King, who can subdue your enemies; *na*—not; *śakyate*—one is able; *vistarataḥ*—very broadly; *vaktum*—to speak; *varṣa-śataiḥ api*—even if he does so for hundreds of years.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "śrūyatām": "just hear from me",
+    "mānavaḥ vaṁśaḥ": "the dynasty of Manu",
+    "prācuryeṇa": "as expansive as possible",
+    "parantapa": "O King, who can subdue your enemies",
+    "na": "not",
+    "śakyate": "one is able",
+    "vistarataḥ": "very broadly",
+    "vaktum": "to speak",
+    "varṣa-śataiḥ api": "even if he does so for hundreds of years"
+  },
+  "translation": "Śukadeva Gosvāmī continued: O King, subduer of your enemies, now hear from me in great detail about the dynasty of Manu. I shall explain as much as possible, although one could not say everything about it, even in hundreds of years.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

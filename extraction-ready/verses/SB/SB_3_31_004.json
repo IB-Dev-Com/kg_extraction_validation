@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_3_31_004",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.31.4",
+  "canto": 3,
+  "chapter": 31,
+  "verse_num": 4,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "caturbhir dhātavaḥ sapta\npañcabhiḥ kṣut-tṛḍ-udbhavaḥ\nṣaḍbhir jarāyuṇā vītaḥ\nkukṣau bhrāmyati dakṣiṇe",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*caturbhiḥ*—within four months; *dhātavaḥ*—ingredients; *sapta*—seven; *pañcabhiḥ*—within five months; *kṣut-tṛṭ*—of hunger and thirst; *udbhavaḥ*—appearance; *ṣaḍbhiḥ*—within six months; *jarāyuṇā*—by the amnion; *vītaḥ*—enclosed; *kukṣau*—in the abdomen; *bhrāmyati*—moves; *dakṣiṇe*—on the right side.",
+  "synonyms": {
+    "caturbhiḥ": "within four months",
+    "dhātavaḥ": "ingredients",
+    "sapta": "seven",
+    "pañcabhiḥ": "within five months",
+    "kṣut-tṛṭ": "of hunger and thirst",
+    "udbhavaḥ": "appearance",
+    "ṣaḍbhiḥ": "within six months",
+    "jarāyuṇā": "by the amnion",
+    "vītaḥ": "enclosed",
+    "kukṣau": "in the abdomen",
+    "bhrāmyati": "moves",
+    "dakṣiṇe": "on the right side"
+  },
+  "translation": "Within four months from the date of conception, the seven essential ingredients of the body, namely chyle, blood, flesh, fat, bone, marrow and semen, come into existence. At the end of five months, hunger and thirst make themselves felt, and at the end of six months, the fetus, enclosed by the amnion, begins to move on the right side of the abdomen.",
+  "purport_paragraphs": [
+    "When the body of the child is completely formed at the end of six months, the child, if he is male, begins to move on the right side, and if female, she tries to move on the left side."
+  ],
+  "purport_full": "When the body of the child is completely formed at the end of six months, the child, if he is male, begins to move on the right side, and if female, she tries to move on the left side.",
+  "tier": 1
+}

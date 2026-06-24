@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_10_01_068",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.1.68",
+  "canto": 10,
+  "chapter": 1,
+  "verse_num": 68,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "ātmānam iha sañjātaṁ\njānan prāg viṣṇunā hatam\nmahāsuraṁ kālanemiṁ\nyadubhiḥ sa vyarudhyata",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ātmānam*—personally; *iha*—in this world; *sañjātam*—born again; *jānan*—understanding well; *prāk*—previously, before this birth; *viṣṇunā*—by Lord Viṣṇu; *hatam*—was killed; *mahā-asuram*—a great demon; *kālanemim*—by the name Kālanemi; *yadubhiḥ*—with the members of the Yadu dynasty; *saḥ*—he (Kaṁsa); *vyarudhyata*—acted inimically.",
+  "synonyms": {
+    "ātmānam": "personally",
+    "iha": "in this world",
+    "sañjātam": "born again",
+    "jānan": "understanding well",
+    "prāk": "previously, before this birth",
+    "viṣṇunā": "by Lord Viṣṇu",
+    "hatam": "was killed",
+    "mahā-asuram": "a great demon",
+    "kālanemim": "by the name Kālanemi",
+    "yadubhiḥ": "with the members of the Yadu dynasty",
+    "saḥ": "he (Kaṁsa)",
+    "vyarudhyata": "acted inimically"
+  },
+  "translation": "In his previous birth, Kaṁsa had been a great demon named Kālanemi and been killed by Viṣṇu. Upon learning this information from Nārada, Kaṁsa became envious of everyone connected with the Yadu dynasty.",
+  "purport_paragraphs": [
+    "Persons who are demons, enemies of the Supreme Personality of Godhead, are called asuras. As stated in Bhagavad-gītā, the asuras, because of their enmity toward the Supreme Personality of Godhead, take birth after birth in asura families and therefore glide down to the darkest hellish regions."
+  ],
+  "purport_full": "Persons who are demons, enemies of the Supreme Personality of Godhead, are called asuras. As stated in Bhagavad-gītā, the asuras, because of their enmity toward the Supreme Personality of Godhead, take birth after birth in asura families and therefore glide down to the darkest hellish regions.",
+  "tier": 1
+}

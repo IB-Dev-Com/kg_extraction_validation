@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_3_11_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.11.5",
+  "canto": 3,
+  "chapter": 11,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "aṇur dvau paramāṇū syāt\ntrasareṇus trayaḥ smṛtaḥ\njālārka-raśmy-avagataḥ\nkham evānupatann agāt",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*aṇuḥ*—double atom; *dvau*—two; *parama-aṇu*—atoms; *syāt*—become; *trasareṇuḥ*—hexatom; *trayaḥ*—three; *smṛtaḥ*—considered; *jāla-arka*—of sunshine through the holes of a window screen; *raśmi*—by the rays; *avagataḥ*—can be known; *kham eva*—towards the sky; *anupatan agāt*—going up.",
+  "synonyms": {
+    "aṇuḥ": "double atom",
+    "dvau": "two",
+    "parama-aṇu": "atoms",
+    "syāt": "become",
+    "trasareṇuḥ": "hexatom",
+    "trayaḥ": "three",
+    "smṛtaḥ": "considered",
+    "jāla-arka": "of sunshine through the holes of a window screen",
+    "raśmi": "by the rays",
+    "avagataḥ": "can be known",
+    "kham eva": "towards the sky",
+    "anupatan agāt": "going up"
+  },
+  "translation": "The division of gross time is calculated as follows: two atoms make one double atom, and three double atoms make one hexatom. This hexatom is visible in the sunshine which enters through the holes of a window screen. One can clearly see that the hexatom goes up towards the sky.",
+  "purport_paragraphs": [
+    "The atom is described as an invisible particle, but when six such atoms combine together, they are called a trasareṇu, and this is visible in the sunshine pouring through the holes of a window screen."
+  ],
+  "purport_full": "The atom is described as an invisible particle, but when six such atoms combine together, they are called a trasareṇu, and this is visible in the sunshine pouring through the holes of a window screen.",
+  "tier": 1
+}

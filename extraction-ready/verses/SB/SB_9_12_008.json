@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_12_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.8",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tataḥ prasenajit tasmāt\ntakṣako bhavitā punaḥ\ntato bṛhadbalo yas tu\npitrā te samare hataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tataḥ*—from Viśvabāhu; *prasenajit*—a son named Prasenajit was born; *tasmāt*—from him; *takṣakaḥ*—Takṣaka; *bhavitā*—would take birth; *punaḥ*—again; *tataḥ*—from him; *bṛhadbalaḥ*—a son named Bṛhadbala; *yaḥ*—he who; *tu*—but; *pitrā*—by father; *te*—your; *samare*—in the fight; *hataḥ*—killed.",
+  "synonyms": {
+    "tataḥ": "from him",
+    "prasenajit": "a son named Prasenajit was born",
+    "tasmāt": "from him",
+    "takṣakaḥ": "Takṣaka",
+    "bhavitā": "would take birth",
+    "punaḥ": "again",
+    "bṛhadbalaḥ": "a son named Bṛhadbala",
+    "yaḥ": "he who",
+    "tu": "but",
+    "pitrā": "by father",
+    "te": "your",
+    "samare": "in the fight",
+    "hataḥ": "killed"
+  },
+  "translation": "From Viśvabāhu came a son named Prasenajit, from Prasenajit came Takṣaka, and from Takṣaka came Bṛhadbala, who was killed in a fight by your father.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

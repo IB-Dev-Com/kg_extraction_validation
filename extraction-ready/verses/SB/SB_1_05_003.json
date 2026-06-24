@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_1_05_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.5.3",
+  "canto": 1,
+  "chapter": 5,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "jijñāsitaṁ susampannam\napi te mahad-adbhutam\nkṛtavān bhārataṁ yas tvaṁ\nsarvārtha-paribṛṁhitam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*jijñāsitam*—fully inquired; *susampannam*—well versed; *api*—in spite of; *te*—your; *mahat-adbhutam*—great and wonderful; *kṛtavān*—prepared; *bhāratam*—the *Mahābhārata*; *yaḥ tvam*—what you have done; *sarva-artha*—including all sequences; *paribṛṁhitam*—elaborately explained.",
+  "synonyms": {
+    "jijñāsitam": "fully inquired",
+    "susampannam": "well versed",
+    "api": "in spite of",
+    "te": "your",
+    "mahat-adbhutam": "great and wonderful",
+    "kṛtavān": "prepared",
+    "bhāratam": "the *Mahābhārata*",
+    "yaḥ tvam": "what you have done",
+    "sarva-artha": "including all sequences",
+    "paribṛṁhitam": "elaborately explained"
+  },
+  "translation": "Your inquiries were full and your studies were also well fulfilled, and there is no doubt that you have prepared a great and wonderful work, the Mahābhārata, which is full of all kinds of Vedic sequences elaborately explained.",
+  "purport_paragraphs": [
+    "The despondency of Vyāsadeva was certainly not due to his lack of sufficient knowledge because as a student he had fully inquired about the Vedic literatures, as a result of which the Mahābhārata is compiled with full explanation of the Vedas."
+  ],
+  "purport_full": "The despondency of Vyāsadeva was certainly not due to his lack of sufficient knowledge because as a student he had fully inquired about the Vedic literatures, as a result of which the Mahābhārata is compiled with full explanation of the Vedas.",
+  "tier": 1
+}

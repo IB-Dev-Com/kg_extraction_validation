@@ -1,0 +1,36 @@
+{
+  "verse_id": "SB_7_03_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.3.19",
+  "canto": 7,
+  "chapter": 3,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "naitat pūrvarṣayaś cakrur\nna kariṣyanti cāpare\nnirambur dhārayet prāṇān\nko vai divya-samāḥ śatam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—not; *etat*—this; *pūrva-ṛṣayaḥ*—the sages before you, such as Bhṛgu; *cakruḥ*—executed; *na*—nor; *kariṣyanti*—will execute; *ca*—also; *apare*—others; *nirambuḥ*—without drinking water; *dhārayet*—can sustain; *prāṇān*—the life air; *kaḥ*—who; *vai*—indeed; *divya-samāḥ*—celestial years; *śatam*—one hundred.",
+  "synonyms": {
+    "na": "nor",
+    "etat": "this",
+    "pūrva-ṛṣayaḥ": "the sages before you, such as Bhṛgu",
+    "cakruḥ": "executed",
+    "kariṣyanti": "will execute",
+    "ca": "also",
+    "apare": "others",
+    "nirambuḥ": "without drinking water",
+    "dhārayet": "can sustain",
+    "prāṇān": "the life air",
+    "kaḥ": "who",
+    "vai": "indeed",
+    "divya-samāḥ": "celestial years",
+    "śatam": "one hundred"
+  },
+  "translation": "Even saintly persons like Bhṛgu, born previously, could not perform such severe austerities, nor will anyone in the future be able to do so. Who within these three worlds can sustain his life without even drinking water for one hundred celestial years?",
+  "purport_paragraphs": [
+    "It appears that even if a yogī does not drink a drop of water, he can live for many, many years by the yogic process, though his outer body be eaten by ants and moths."
+  ],
+  "purport_full": "It appears that even if a yogī does not drink a drop of water, he can live for many, many years by the yogic process, though his outer body be eaten by ants and moths.",
+  "tier": 1
+}

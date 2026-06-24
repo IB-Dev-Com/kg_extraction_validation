@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_3_17_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.17.8",
+  "canto": 3,
+  "chapter": 17,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "muhuḥ paridhayo 'bhūvan\nsarāhvoḥ śaśi-sūryayoḥ\nnirghātā ratha-nirhrādā\nvivarebhyaḥ prajajñire",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*muhuḥ*—again and again; *paridhayaḥ*—misty halos; *abhūvan*—appeared; *sa-rāhvoḥ*—during eclipses; *śaśi*—of the moon; *sūryayoḥ*—of the sun; *nirghātāḥ*—claps of thunder; *ratha-nirhrādāḥ*—sounds like those of rattling chariots; *vivarebhyaḥ*—from the mountain caves; *prajajñire*—were produced.",
+  "synonyms": {
+    "muhuḥ": "again and again",
+    "paridhayaḥ": "misty halos",
+    "abhūvan": "appeared",
+    "sa-rāhvoḥ": "during eclipses",
+    "śaśi": "of the moon",
+    "sūryayoḥ": "of the sun",
+    "nirghātāḥ": "claps of thunder",
+    "ratha-nirhrādāḥ": "sounds like those of rattling chariots",
+    "vivarebhyaḥ": "from the mountain caves",
+    "prajajñire": "were produced"
+  },
+  "translation": "Misty halos appeared around the sun and the moon during solar and lunar eclipses again and again. Claps of thunder were heard even without clouds, and sounds like those of rattling chariots emerged from the mountain caves.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

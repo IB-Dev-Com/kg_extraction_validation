@@ -1,0 +1,25 @@
+{
+  "lecture_id": "LEC_1975_750615r3hon",
+  "content_type": "conversation",
+  "lecture_type": "Conversation",
+  "title": "Room Conversation",
+  "date_raw": "June 15th 1975",
+  "year": 1975,
+  "location": "Honolulu",
+  "audio_file": "750615R3-HONOLULU.mp3",
+  "source_filename": "750615r3hon.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/lectures-and-conversations/1975/750615r3hon.md",
+  "content_text": "Govinda dāsī: He is putting a garland on.\n\nPrabhupāda: Yes, just see.\n\nGovinda dāsī: He is putting a garland on.\n\nPrabhupāda: (indistinct) . . . garland. (pause)\n\nGovinda dāsī: Thank you very much, Śrīla Prabhupāda. \n\nPrabhupāda: Hare Kṛṣṇa, jaya.",
+  "segments": [
+    {
+      "segment_num": 1,
+      "text": "Govinda dāsī: He is putting a garland on.\n\nPrabhupāda: Yes, just see.\n\nGovinda dāsī: He is putting a garland on.\n\nPrabhupāda: (indistinct) . . . garland. (pause)\n\nGovinda dāsī: Thank you very much, Śrīla Prabhupāda.\n\nPrabhupāda: Hare Kṛṣṇa, jaya.",
+      "word_count": 39
+    }
+  ],
+  "total_word_count": 39,
+  "segment_count": 1,
+  "tier": 2,
+  "authority_code": "P0C",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_8_24_004",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.24.4",
+  "canto": 8,
+  "chapter": 24,
+  "verse_num": 4,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "śrī-sūta uvāca\nity ukto viṣṇu-rātena\nbhagavān bādarāyaṇiḥ\nuvāca caritaṁ viṣṇor\nmatsya-rūpeṇa yat kṛtam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-sūtaḥ uvāca*—Śrī Sūta Gosvāmī said; *iti uktaḥ*—thus being questioned; *viṣṇu-rātena*—by Mahārāja Parīkṣit, known as Viṣṇurāta; *bhagavān*—the most powerful; *bādarāyaṇiḥ*—the son of Vyāsadeva, Śukadeva Gosvāmī; *uvāca*—said; *caritam*—the pastimes; *viṣṇoḥ*—of Lord Viṣṇu; *matsya-rūpeṇa*—by Him in the form of a fish; *yat*—whatever; *kṛtam*—was done.",
+  "synonyms": {
+    "śrī-sūtaḥ uvāca": "Śrī Sūta Gosvāmī said",
+    "iti uktaḥ": "thus being questioned",
+    "viṣṇu-rātena": "by Mahārāja Parīkṣit, known as Viṣṇurāta",
+    "bhagavān": "the most powerful",
+    "bādarāyaṇiḥ": "the son of Vyāsadeva, Śukadeva Gosvāmī",
+    "uvāca": "said",
+    "caritam": "the pastimes",
+    "viṣṇoḥ": "of Lord Viṣṇu",
+    "matsya-rūpeṇa": "by Him in the form of a fish",
+    "yat": "whatever",
+    "kṛtam": "was done"
+  },
+  "translation": "Sūta Gosvāmī said: When Parīkṣit Mahārāja thus inquired from Śukadeva Gosvāmī, that most powerful saintly person began describing the pastimes of the Lord's incarnation as a fish.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

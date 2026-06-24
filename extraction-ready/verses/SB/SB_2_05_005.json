@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_2_05_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 2.5.5",
+  "canto": 2,
+  "chapter": 5,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-02.md",
+  "verse_text": "ātman bhāvayase tāni\nna parābhāvayan svayam\nātma-śaktim avaṣṭabhya\nūrṇanābhir ivāklamaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ātman* (*ātmani*)—by self; *bhāvayase*—manifest; *tāni*—all those; *na*—not; *parābhāvayan*—being defeated; *svayam*—yourself; *ātma-śaktim*—self-sufficient power; *avaṣṭabhya*—being employed; *ūrṇa-nābhiḥ*—the spider; *iva*—like; *aklamaḥ*—without help.",
+  "synonyms": {
+    "bhāvayase": "manifest",
+    "tāni": "all those",
+    "na": "not",
+    "parābhāvayan": "being defeated",
+    "svayam": "yourself",
+    "ātma-śaktim": "self-sufficient power",
+    "avaṣṭabhya": "being employed",
+    "ūrṇa-nābhiḥ": "the spider",
+    "iva": "like",
+    "aklamaḥ": "without help"
+  },
+  "translation": "As the spider very easily creates the network of its cobweb and manifests its power of creation without being defeated by others, so also you yourself, by employment of your self-sufficient energy, create without any other's help.",
+  "purport_paragraphs": [
+    "The best example of self-sufficiency is the sun. The sun does not require to be illuminated by any other body. Rather, it is the sun which helps all other illuminating agents, for in the presence of the sun no other illuminating agent becomes prominent. Nārada compared the position of Brahmā with the self-sufficiency of the spider, who creates its own field of activities without any other's help by employment of its own energetic creation of saliva."
+  ],
+  "purport_full": "The best example of self-sufficiency is the sun. The sun does not require to be illuminated by any other body. Rather, it is the sun which helps all other illuminating agents, for in the presence of the sun no other illuminating agent becomes prominent. Nārada compared the position of Brahmā with the self-sufficiency of the spider, who creates its own field of activities without any other's help by employment of its own energetic creation of saliva.",
+  "tier": 1
+}

@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_10_01_052",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.1.52",
+  "canto": 10,
+  "chapter": 1,
+  "verse_num": 52,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "evaṁ vimṛśya taṁ pāpaṁ\nyāvad-ātmani-darśanam\npūjayām āsa vai śaurir\nbahu-māna-puraḥsaram",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*evam*—in this way; *vimṛśya*—after contemplating; *tam*—unto Kaṁsa; *pāpam*—the most sinful; *yāvat*—as far as possible; *ātmani-darśanam*—with all the intelligence possible within himself; *pūjayām āsa*—praised; *vai*—indeed; *śauriḥ*—Vasudeva; *bahu-māna*—offering all respect; *puraḥsaram*—before him.",
+  "synonyms": {
+    "evam": "in this way",
+    "vimṛśya": "after contemplating",
+    "tam": "unto Kaṁsa",
+    "pāpam": "the most sinful",
+    "yāvat": "as far as possible",
+    "ātmani-darśanam": "with all the intelligence possible within himself",
+    "pūjayām āsa": "praised",
+    "vai": "indeed",
+    "śauriḥ": "Vasudeva",
+    "bahu-māna": "offering all respect",
+    "puraḥsaram": "before him"
+  },
+  "translation": "After thus considering the matter as far as his knowledge would allow, Vasudeva submitted his proposal to the sinful Kaṁsa with great respect.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

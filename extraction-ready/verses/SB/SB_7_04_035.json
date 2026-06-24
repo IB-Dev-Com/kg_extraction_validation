@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_7_04_035",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.4.35",
+  "canto": 7,
+  "chapter": 4,
+  "verse_num": 35,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "yaṁ sādhu-gāthā-sadasi\nripavo 'pi surā nṛpa\npratimānaṁ prakurvanti\nkim utānye bhavādṛśāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yam*—whom; *sādhu-gāthā-sadasi*—in an assembly where saintly persons gather or exalted characteristics are discussed; *ripavaḥ*—persons who were supposed to have been Prahlāda Mahārāja's enemies (even such a devotee as Prahlāda Mahārāja had enemies, including even his own father); *api*—even; *surāḥ*—the demigods (the demigods are enemies of the demons, and since Prahlāda Mahārāja was born in a family of demons, the demigods should have been his enemies); *nṛpa*—O King Yudhiṣṭhira; *pratimānam*—a substantial example of the best among the devotees; *prakurvanti*—they make; *kim uta*—what to speak of; *anye*—others; *bhavādṛśāḥ*—exalted personalities such as yourself.",
+  "synonyms": {
+    "yam": "whom",
+    "sādhu-gāthā-sadasi": "in an assembly where saintly persons gather or exalted characteristics are discussed",
+    "ripavaḥ": "persons who were supposed to have been Prahlāda Mahārāja's enemies (even such a devotee as Prahlāda Mahārāja had enemies, including even his own father)",
+    "api": "even",
+    "surāḥ": "the demigods (the demigods are enemies of the demons, and since Prahlāda Mahārāja was born in a family of demons, the demigods should have been his enemies)",
+    "nṛpa": "O King Yudhiṣṭhira",
+    "pratimānam": "a substantial example of the best among the devotees",
+    "prakurvanti": "they make",
+    "kim uta": "what to speak of",
+    "anye": "others",
+    "bhavādṛśāḥ": "exalted personalities such as yourself"
+  },
+  "translation": "In any assembly where there are discourses about saints and devotees, O King Yudhiṣṭhira, even the enemies of the demons, namely the demigods, what to speak of you, would cite Prahlāda Mahārāja as an example of a great devotee.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

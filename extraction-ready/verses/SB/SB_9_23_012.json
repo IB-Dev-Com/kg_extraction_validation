@@ -1,0 +1,29 @@
+{
+  "verse_id": "SB_9_23_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.23.12",
+  "canto": 9,
+  "chapter": 23,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "vijayas tasya sambhūtyāṁ\ntato dhṛtir ajāyata\ntato dhṛtavratas tasya\nsatkarmādhirathas tataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vijayaḥ*—Vijaya; *tasya*—of him (Jayadratha); *sambhūtyām*—in the womb of the wife; *tataḥ*—thereafter (from Vijaya); *dhṛtiḥ*—Dhṛti; *ajāyata*—took birth; *tataḥ*—from him (Dhṛti); *dhṛtavrataḥ*—a son named Dhṛtavrata; *tasya*—of him (Dhṛtavrata); *satkarmā*—Satkarmā; *adhirathaḥ*—Adhiratha; *tataḥ*—from him (Satkarmā).",
+  "synonyms": {
+    "vijayaḥ": "Vijaya",
+    "tasya": "of him (Dhṛtavrata)",
+    "sambhūtyām": "in the womb of the wife",
+    "tataḥ": "from him (Satkarmā)",
+    "dhṛtiḥ": "Dhṛti",
+    "ajāyata": "took birth",
+    "dhṛtavrataḥ": "a son named Dhṛtavrata",
+    "satkarmā": "Satkarmā",
+    "adhirathaḥ": "Adhiratha"
+  },
+  "translation": "The son of Jayadratha, by the womb of his wife Sambhūti, was Vijaya, and from Vijaya, Dhṛti was born. From Dhṛti came Dhṛtavrata; from Dhṛtavrata, Satkarmā; and from Satkarmā, Adhiratha.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

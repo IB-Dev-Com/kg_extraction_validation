@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_12_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.5",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "puṣpo hiraṇyanābhasya\ndhruvasandhis tato 'bhavat\nsudarśano 'thāgnivarṇaḥ\nśīghras tasya maruḥ sutaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*puṣpaḥ*—Puṣpa; *hiraṇyanābhasya*—the son of Hiraṇyanābha; *dhruvasandhiḥ*—Dhruvasandhi; *tataḥ*—from him; *abhavat*—was born; *sudarśanaḥ*—from Dhruvasandhi, Sudarśana was born; *atha*—thereafter; *agnivarṇaḥ*—Agnivarṇa, the son of Sudarśana; *śīghraḥ*—Śīghra; *tasya*—his (Agnivarṇa's); *maruḥ*—Maru; *sutaḥ*—son.",
+  "synonyms": {
+    "puṣpaḥ": "Puṣpa",
+    "hiraṇyanābhasya": "the son of Hiraṇyanābha",
+    "dhruvasandhiḥ": "Dhruvasandhi",
+    "tataḥ": "from him",
+    "abhavat": "was born",
+    "sudarśanaḥ": "from Dhruvasandhi, Sudarśana was born",
+    "atha": "thereafter",
+    "agnivarṇaḥ": "Agnivarṇa, the son of Sudarśana",
+    "śīghraḥ": "Śīghra",
+    "tasya": "his (Agnivarṇa's)",
+    "maruḥ": "Maru",
+    "sutaḥ": "son"
+  },
+  "translation": "The son of Hiraṇyanābha was Puṣpa, and the son of Puṣpa was Dhruvasandhi. The son of Dhruvasandhi was Sudarśana, whose son was Agnivarṇa. The son of Agnivarṇa was named Śīghra, and his son was Maru.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

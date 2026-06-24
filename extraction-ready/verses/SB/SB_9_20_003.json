@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_20_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.20.3",
+  "canto": 9,
+  "chapter": 20,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tasya sudyur abhūt putras\ntasmād bahugavas tataḥ\nsaṁyātis tasyāhaṁyātī\nraudrāśvas tat-sutaḥ smṛtaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasya*—of him (Cārupada); *sudyuḥ*—by the name Sudyu; *abhūt*—appeared; *putraḥ*—a son; *tasmāt*—from him (Sudyu); *bahugavaḥ*—a son named Bahugava; *tataḥ*—from him; *saṁyātiḥ*—a son named Saṁyāti; *tasya*—and from him; *ahaṁyātiḥ*—a son named Ahaṁyāti; *raudrāśvaḥ*—Raudrāśva; *tat-sutaḥ*—his son; *smṛtaḥ*—well known.",
+  "synonyms": {
+    "tasya": "and from him",
+    "sudyuḥ": "by the name Sudyu",
+    "abhūt": "appeared",
+    "putraḥ": "a son",
+    "tasmāt": "from him (Sudyu)",
+    "bahugavaḥ": "a son named Bahugava",
+    "tataḥ": "from him",
+    "saṁyātiḥ": "a son named Saṁyāti",
+    "ahaṁyātiḥ": "a son named Ahaṁyāti",
+    "raudrāśvaḥ": "Raudrāśva",
+    "tat-sutaḥ": "his son",
+    "smṛtaḥ": "well known"
+  },
+  "translation": "The son of Cārupada was Sudyu, and the son of Sudyu was Bahugava. Bahugava's son was Saṁyāti. From Saṁyāti came a son named Ahaṁyāti, from whom Raudrāśva was born.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

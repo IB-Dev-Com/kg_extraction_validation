@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_3_11_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.11.10",
+  "canto": 3,
+  "chapter": 11,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "yāmāś catvāraś catvāro\nmartyānām ahanī ubhe\npakṣaḥ pañca-daśāhāni\nśuklaḥ kṛṣṇaś ca mānada",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yāmāḥ*—three hours; *catvāraḥ*—four; *catvāraḥ*—and four; *martyānām*—of the human beings; *ahanī*—duration of day; *ubhe*—both day and night; *pakṣaḥ*—fortnight; *pañca-daśa*—fifteen; *ahāni*—days; *śuklaḥ*—white; *kṛṣṇaḥ*—black; *ca*—also; *mānada*—measured.",
+  "synonyms": {
+    "yāmāḥ": "three hours",
+    "catvāraḥ": "and four",
+    "martyānām": "of the human beings",
+    "ahanī": "duration of day",
+    "ubhe": "both day and night",
+    "pakṣaḥ": "fortnight",
+    "pañca-daśa": "fifteen",
+    "ahāni": "days",
+    "śuklaḥ": "white",
+    "kṛṣṇaḥ": "black",
+    "ca": "also",
+    "mānada": "measured"
+  },
+  "translation": "It is calculated that there are four praharas, which are also called yāmas, in the day and four in the night of the human being. Similarly, fifteen days and nights are a fortnight, and there are two fortnights, white and black, in a month.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

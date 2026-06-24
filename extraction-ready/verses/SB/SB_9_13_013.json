@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_13_013",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.13.13",
+  "canto": 9,
+  "chapter": 13,
+  "verse_num": 13,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "janmanā janakaḥ so 'bhūd\nvaidehas tu videhajaḥ\nmithilo mathanāj jāto\nmithilā yena nirmitā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*janmanā*—by birth; *janakaḥ*—born uncommonly, not by the usual process; *saḥ*—he; *abhūt*—became; *vaidehaḥ*—also known as Vaideha; *tu*—but; *videha-jaḥ*—because of being born from the body of Mahārāja Nimi, who had left his material body; *mithilaḥ*—he also became known as Mithila; *mathanāt*—because of being born from the churning of his father's body; *jātaḥ*—thus born; *mithilā*—the kingdom called Mithilā; *yena*—by whom (Janaka); *nirmitā*—was constructed.",
+  "synonyms": {
+    "janmanā": "by birth",
+    "janakaḥ": "born uncommonly, not by the usual process",
+    "saḥ": "he",
+    "abhūt": "became",
+    "vaidehaḥ": "also known as Vaideha",
+    "tu": "but",
+    "videha-jaḥ": "because of being born from the body of Mahārāja Nimi, who had left his material body",
+    "mithilaḥ": "he also became known as Mithila",
+    "mathanāt": "because of being born from the churning of his father's body",
+    "jātaḥ": "thus born",
+    "mithilā": "the kingdom called Mithilā",
+    "yena": "by whom (Janaka)",
+    "nirmitā": "was constructed"
+  },
+  "translation": "Because he was born in an unusual way, the son was called Janaka, and because he was born from the dead body of his father, he was known as Vaideha. Because he was born from the churning of his father's material body, he was known as Mithila, and because he constructed a city as King Mithila, the city was called Mithilā.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

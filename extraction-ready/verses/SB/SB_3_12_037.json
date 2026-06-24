@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_3_12_037",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.12.37",
+  "canto": 3,
+  "chapter": 12,
+  "verse_num": 37,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "maitreya uvāca\nṛg-yajuḥ-sāmātharvākhyān\nvedān pūrvādibhir mukhaiḥ\nśāstram ijyāṁ stuti-stomaṁ\nprāyaścittaṁ vyadhāt kramāt",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*maitreyaḥ uvāca*—Maitreya said; *ṛk-yajuḥ-sāma-atharva*—the four *Vedas*; *ākhyān*—of the name; *vedān*—Vedic literatures; *pūrva-ādibhiḥ*—beginning with the front; *mukhaiḥ*—by the mouths; *śāstram*—Vedic hymns not pronounced before; *ijyām*—priestly rituals; *stuti-stomam*—the subject matter of the reciters; *prāyaścittam*—transcendental activities; *vyadhāt*—established; *kramāt*—one after another.",
+  "synonyms": {
+    "maitreyaḥ uvāca": "Maitreya said",
+    "ṛk-yajuḥ-sāma-atharva": "the four *Vedas*",
+    "ākhyān": "of the name",
+    "vedān": "Vedic literatures",
+    "pūrva-ādibhiḥ": "beginning with the front",
+    "mukhaiḥ": "by the mouths",
+    "śāstram": "Vedic hymns not pronounced before",
+    "ijyām": "priestly rituals",
+    "stuti-stomam": "the subject matter of the reciters",
+    "prāyaścittam": "transcendental activities",
+    "vyadhāt": "established",
+    "kramāt": "one after another"
+  },
+  "translation": "Maitreya said: Beginning from the front face of Brahmā, gradually the four Vedas—Ṛk, Yajur, Sāma and Atharva—became manifest. Thereafter, Vedic hymns which had not been pronounced before, priestly rituals, the subject matters of the recitation, and transcendental activities were all established, one after another.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_10_02_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.2.3",
+  "canto": 10,
+  "chapter": 2,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "te pīḍitā niviviśuḥ\nkuru-pañcāla-kekayān\nśālvān vidarbhān niṣadhān\nvidehān kośalān api",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*te*—they (the kings of the Yadu dynasty); *pīḍitāḥ*—being persecuted; *niviviśuḥ*—took shelter or entered (the kingdoms); *kuru-pañcāla*—the countries occupied by the Kurus and Pañcālas; *kekayān*—the countries of the Kekayas; *śālvān*—the countries occupied by the Śālvas; *vidarbhān*—the countries occupied by the Vidarbhas; *niṣadhān*—the countries occupied by the Niṣadhas; *videhān*—the country of Videha; *kośalān api*—as well as the countries occupied by the Kośalas.",
+  "synonyms": {
+    "te": "they (the kings of the Yadu dynasty)",
+    "pīḍitāḥ": "being persecuted",
+    "niviviśuḥ": "took shelter or entered (the kingdoms)",
+    "kuru-pañcāla": "the countries occupied by the Kurus and Pañcālas",
+    "kekayān": "the countries of the Kekayas",
+    "śālvān": "the countries occupied by the Śālvas",
+    "vidarbhān": "the countries occupied by the Vidarbhas",
+    "niṣadhān": "the countries occupied by the Niṣadhas",
+    "videhān": "the country of Videha",
+    "kośalān api": "as well as the countries occupied by the Kośalas"
+  },
+  "translation": "Persecuted by the demoniac kings, the Yādavas left their own kingdom and entered various others, like those of the Kurus, Pañcālas, Kekayas, Śālvas, Vidarbhas, Niṣadhas, Videhas and Kośalas.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

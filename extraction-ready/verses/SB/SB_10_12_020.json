@@ -1,0 +1,27 @@
+{
+  "verse_id": "SB_10_12_020",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.12.20",
+  "canto": 10,
+  "chapter": 12,
+  "verse_num": 20,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "satyam arka-karāraktam\nuttarā-hanuvad ghanam\nadharā-hanuvad rodhas\ntat-praticchāyayāruṇam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*satyam*—now the boys decided that it was in fact a living python; *arka-kara-āraktam*—appearing like the sunshine; *uttarā-hanuvat ghanam*—on the cloud resembling the upper lips; *adharā-hanuvat*—resembling the lower lips; *rodhaḥ*—big bank; *tat-praticchāyayā*—by the reflection of sunshine; *aruṇam*—reddish.",
+  "synonyms": {
+    "satyam": "now the boys decided that it was in fact a living python",
+    "arka-kara-āraktam": "appearing like the sunshine",
+    "uttarā-hanuvat ghanam": "on the cloud resembling the upper lips",
+    "adharā-hanuvat": "resembling the lower lips",
+    "rodhaḥ": "big bank",
+    "tat-praticchāyayā": "by the reflection of sunshine",
+    "aruṇam": "reddish"
+  },
+  "translation": "Thereafter they decided: Dear friends, this is certainly an animal sitting here to swallow us all. Its upper lip resembles a cloud reddened by the sunshine, and its lower lip resembles the reddish shadows of a cloud.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

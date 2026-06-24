@@ -1,0 +1,35 @@
+{
+  "verse_id": "SB_1_15_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.15.1",
+  "canto": 1,
+  "chapter": 15,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "sūta uvāca\nevaṁ kṛṣṇa-sakhaḥ kṛṣṇo\nbhrātrā rājñā vikalpitaḥ\nnānā-śaṅkāspadaṁ rūpaṁ\nkṛṣṇa-viśleṣa-karśitaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sūtaḥ uvāca*—Sūta Gosvāmī said; *evam*—thus; *kṛṣṇa-sakhaḥ*—the celebrated friend of Kṛṣṇa; *kṛṣṇaḥ*—Arjuna; *bhrātrā*—by his elder brother; *rājñā*—King Yudhiṣṭhira; *vikalpitaḥ*—speculated; *nānā*—various; *śaṅkā-āspadam*—based on many doubts; *rūpam*—forms; *kṛṣṇa*—Lord Śrī Kṛṣṇa; *viśleṣa*—feelings of separation; *karśitaḥ*—became greatly bereaved.",
+  "synonyms": {
+    "sūtaḥ uvāca": "Sūta Gosvāmī said",
+    "evam": "thus",
+    "kṛṣṇa-sakhaḥ": "the celebrated friend of Kṛṣṇa",
+    "kṛṣṇaḥ": "Arjuna",
+    "bhrātrā": "by his elder brother",
+    "rājñā": "King Yudhiṣṭhira",
+    "vikalpitaḥ": "speculated",
+    "nānā": "various",
+    "śaṅkā-āspadam": "based on many doubts",
+    "rūpam": "forms",
+    "kṛṣṇa": "Lord Śrī Kṛṣṇa",
+    "viśleṣa": "feelings of separation",
+    "karśitaḥ": "became greatly bereaved"
+  },
+  "translation": "Sūta Gosvāmī said: Arjuna, the celebrated friend of Lord Kṛṣṇa, was griefstricken because of his strong feeling of separation from Kṛṣṇa, over and above all Mahārāja Yudhiṣṭhira’s speculative inquiries.",
+  "purport_paragraphs": [
+    "Being too much aggrieved, Arjuna practically became choked up, and therefore it was not possible for him to reply properly to the various speculative inquiries of Mahārāja Yudhiṣṭhira."
+  ],
+  "purport_full": "Being too much aggrieved, Arjuna practically became choked up, and therefore it was not possible for him to reply properly to the various speculative inquiries of Mahārāja Yudhiṣṭhira.",
+  "tier": 1
+}

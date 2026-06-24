@@ -1,0 +1,30 @@
+{
+  "verse_id": "CC_Adi_02_077",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 2.77",
+  "lila": "Adi",
+  "chapter": 2,
+  "verse_num": 77,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "yaiche kahi,—ei vipra parama paṇḍita\nvipra—anuvāda, ihāra vidheya—pāṇḍitya",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yaiche*—just as; *kahi*—I say; *ei*—this; *vipra*—*brāhmaṇa*; *parama*—great; *paṇḍita*—learned man; *vipra*—the *brāhmaṇa*; *anuvāda*—subject; *ihāra*—of this; *vidheya*—predicate; *pāṇḍitya*—erudition.",
+  "synonyms": {
+    "yaiche": "just as",
+    "kahi": "I say",
+    "ei": "this",
+    "vipra": "the *brāhmaṇa*",
+    "parama": "great",
+    "paṇḍita": "learned man",
+    "anuvāda": "subject",
+    "ihāra": "of this",
+    "vidheya": "predicate",
+    "pāṇḍitya": "erudition"
+  },
+  "translation": "\"For example, we may say: 'This vipra is a greatly learned man.' In this sentence, the vipra is the subject, and the predicate is his erudition.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

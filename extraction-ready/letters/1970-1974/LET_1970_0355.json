@@ -1,0 +1,16 @@
+{
+  "letter_id": "LET_1970_0355",
+  "content_type": "letter",
+  "year": 1970,
+  "date_raw": "August 5th 1970",
+  "location": "Los Angeles",
+  "recipient": "MacMillan Company",
+  "recipient_raw": "Letter to MacMillan Company",
+  "letter_text": "The MacMillan CompanyNew YorkGentlemen: Regarding my book, THE BHAGAVAD GITA AS IT IS, I have written you on the 18th July, 1970, regarding whether Macmillan wants to publish an expanded version of the GITA. However, I have not yet received any reply. I should very much appreciate knowing what your intentions are regarding this matter. If MacMillan does not desire to publish this expanded version, then I will have it published elsewhere immediately. I hope to hear from you at the earliest date possible. Yours sincerely,\n\nA.C. Bhaktivedanta Swami  \nACBS:tkd",
+  "word_count": 90,
+  "source_filename": "1970.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/letters/1970.md",
+  "tier": 1,
+  "authority_code": "P0D",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

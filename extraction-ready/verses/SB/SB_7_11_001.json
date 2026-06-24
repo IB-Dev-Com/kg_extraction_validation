@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_7_11_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.11.1",
+  "canto": 7,
+  "chapter": 11,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "śrī-śuka uvāca\nśrutvehitaṁ sādhu sabhā-sabhājitaṁ\nmahattamāgraṇya urukramātmanaḥ\nyudhiṣṭhiro daitya-pater mudānvitaḥ\npapraccha bhūyas tanayaṁ svayambhuvaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *śrutvā*—hearing; *īhitam*—the narration; *sādhu sabhā-sabhājitam*—which is discussed in assemblies of great devotees like Lord Brahmā and Lord Śiva; *mahat-tama-agraṇyaḥ*—the best of the saintly persons (Yudhiṣṭhira); *urukrama-ātmanaḥ*—of he (Prahlāda Mahārāja) whose mind is always engaged upon the Supreme Personality of Godhead, who always acts uncommonly; *yudhiṣṭhiraḥ*—King Yudhiṣṭhira; *daitya-pateḥ*—of the master of the demons; *mudā-anvitaḥ*—in a pleasing mood; *papraccha*—inquired; *bhūyaḥ*—again; *tanayam*—unto the son; *svayambhuvaḥ*—of Lord Brahmā.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "śrutvā": "hearing",
+    "īhitam": "the narration",
+    "sādhu sabhā-sabhājitam": "which is discussed in assemblies of great devotees like Lord Brahmā and Lord Śiva",
+    "mahat-tama-agraṇyaḥ": "the best of the saintly persons (Yudhiṣṭhira)",
+    "urukrama-ātmanaḥ": "of he (Prahlāda Mahārāja) whose mind is always engaged upon the Supreme Personality of Godhead, who always acts uncommonly",
+    "yudhiṣṭhiraḥ": "King Yudhiṣṭhira",
+    "daitya-pateḥ": "of the master of the demons",
+    "mudā-anvitaḥ": "in a pleasing mood",
+    "papraccha": "inquired",
+    "bhūyaḥ": "again",
+    "tanayam": "unto the son",
+    "svayambhuvaḥ": "of Lord Brahmā"
+  },
+  "translation": "Śukadeva Gosvāmī continued: After hearing about the activities and character of Prahlāda Mahārāja, which are adored and discussed among great personalities like Lord Brahmā and Lord Śiva, Yudhiṣṭhira Mahārāja, the most respectful king among exalted personalities, again inquired from the great saint Nārada Muni in a mood of great pleasure.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

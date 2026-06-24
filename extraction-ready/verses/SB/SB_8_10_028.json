@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_8_10_028",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.10.28",
+  "canto": 8,
+  "chapter": 10,
+  "verse_num": 28,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "yuyodha balir indreṇa\ntārakeṇa guho 'syata\nvaruṇo hetināyudhyan\nmitro rājan prahetinā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yuyodha*—fought; *baliḥ*—Mahārāja Bali; *indreṇa*—with King Indra; *tārakeṇa*—with Tāraka; *guhaḥ*—Kārttikeya; *asyata*—engaged in fighting; *varuṇaḥ*—the demigod Varuṇa; *hetinā*—with Heti; *ayudhyat*—fought one another; *mitraḥ*—the demigod Mitra; *rājan*—O King; *prahetinā*—with Praheti.",
+  "synonyms": {
+    "yuyodha": "fought",
+    "baliḥ": "Mahārāja Bali",
+    "indreṇa": "with King Indra",
+    "tārakeṇa": "with Tāraka",
+    "guhaḥ": "Kārttikeya",
+    "asyata": "engaged in fighting",
+    "varuṇaḥ": "the demigod Varuṇa",
+    "hetinā": "with Heti",
+    "ayudhyat": "fought one another",
+    "mitraḥ": "the demigod Mitra",
+    "rājan": "O King",
+    "prahetinā": "with Praheti"
+  },
+  "translation": "O King, Mahārāja Bali fought with Indra, Kārttikeya with Tāraka, Varuṇa with Heti, and Mitra with Praheti.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

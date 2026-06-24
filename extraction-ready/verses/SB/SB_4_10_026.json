@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_4_10_026",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.10.26",
+  "canto": 4,
+  "chapter": 10,
+  "verse_num": 26,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "ahayo 'śani-niḥśvāsā\nvamanto 'gniṁ ruṣākṣibhiḥ\nabhyadhāvan gajā mattāḥ\nsiṁha-vyāghrāś ca yūthaśaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ahayaḥ*—serpents; *aśani*—thunderbolts; *niḥśvāsāḥ*—breathing; *vamantaḥ*—vomiting; *agnim*—fire; *ruṣā-akṣibhiḥ*—with angry eyes; *abhyadhāvan*—came forward; *gajāḥ*—elephants; *mattāḥ*—mad; *siṁha*—lions; *vyāghrāḥ*—tigers; *ca*—also; *yūthaśaḥ*—in groups.",
+  "synonyms": {
+    "ahayaḥ": "serpents",
+    "aśani": "thunderbolts",
+    "niḥśvāsāḥ": "breathing",
+    "vamantaḥ": "vomiting",
+    "agnim": "fire",
+    "ruṣā-akṣibhiḥ": "with angry eyes",
+    "abhyadhāvan": "came forward",
+    "gajāḥ": "elephants",
+    "mattāḥ": "mad",
+    "siṁha": "lions",
+    "vyāghrāḥ": "tigers",
+    "ca": "also",
+    "yūthaśaḥ": "in groups"
+  },
+  "translation": "Dhruva Mahārāja also saw many big serpents with angry eyes, vomiting forth fire and coming to devour him, along with groups of mad elephants, lions and tigers.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,29 @@
+{
+  "verse_id": "CC_Adi_04_004",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 4.4",
+  "lila": "Adi",
+  "chapter": 4,
+  "verse_num": 4,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "mūla-ślokera artha karite prakāśa\nartha lāgāite āge kahiye ābhāsa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*mūla*—original; *ślokera*—of the verse; *artha*—the meaning; *karite*—to make; *prakāśa*—revelation; *artha*—the meaning; *lāgāite*—to touch; *āge*—first; *kahiye*—I shall speak; *ābhāsa*—hint.",
+  "synonyms": {
+    "mūla": "original",
+    "ślokera": "of the verse",
+    "artha": "the meaning",
+    "karite": "to make",
+    "prakāśa": "revelation",
+    "lāgāite": "to touch",
+    "āge": "first",
+    "kahiye": "I shall speak",
+    "ābhāsa": "hint"
+  },
+  "translation": "Just to explain the original verse, I shall first suggest its meaning.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

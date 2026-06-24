@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_18_042",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.18.42",
+  "canto": 9,
+  "chapter": 18,
+  "verse_num": 42,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "apṛcchat tanayaṁ pūruṁ\nvayasonaṁ guṇādhikam\nna tvam agrajavad vatsa\nmāṁ pratyākhyātum arhasi",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*apṛcchat*—requested; *tanayam*—the son; *pūrum*—Pūru; *vayasā*—by age; *ūnam*—although younger; *guṇa-adhikam*—better than the others by quality; *na*—not; *tvam*—you; *agraja-vat*—like your older brothers; *vatsa*—my dear son; *mām*—me; *pratyākhyātum*—to refuse; *arhasi*—ought.",
+  "synonyms": {
+    "apṛcchat": "requested",
+    "tanayam": "the son",
+    "pūrum": "Pūru",
+    "vayasā": "by age",
+    "ūnam": "although younger",
+    "guṇa-adhikam": "better than the others by quality",
+    "na": "not",
+    "tvam": "you",
+    "agraja-vat": "like your older brothers",
+    "vatsa": "my dear son",
+    "mām": "me",
+    "pratyākhyātum": "to refuse",
+    "arhasi": "ought"
+  },
+  "translation": "King Yayāti then requested Pūru, who was younger than these three brothers but more qualified, \"My dear son, do not be disobedient like your elder brothers, for that is not your duty.\"",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

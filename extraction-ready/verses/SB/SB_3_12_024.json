@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_12_024",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.12.24",
+  "canto": 3,
+  "chapter": 12,
+  "verse_num": 24,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "pulaho nābhito jajñe\npulastyaḥ karṇayor ṛṣiḥ\naṅgirā mukhato 'kṣṇo 'trir\nmarīcir manaso 'bhavat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*pulahaḥ*—the sage Pulaha; *nābhitaḥ*—from the navel; *jajñe*—generated; *pulastyaḥ*—the sage Pulastya; *karṇayoḥ*—from the ears; *ṛṣiḥ*—the great sage; *aṅgirāḥ*—the sage Aṅgirā; *mukhataḥ*—from the mouth; *akṣṇaḥ*—from the eyes; *atriḥ*—the sage Atri; *marīciḥ*—the sage Marīci; *manasaḥ*—from the mind; *abhavat*—appeared.",
+  "synonyms": {
+    "pulahaḥ": "the sage Pulaha",
+    "nābhitaḥ": "from the navel",
+    "jajñe": "generated",
+    "pulastyaḥ": "the sage Pulastya",
+    "karṇayoḥ": "from the ears",
+    "ṛṣiḥ": "the great sage",
+    "aṅgirāḥ": "the sage Aṅgirā",
+    "mukhataḥ": "from the mouth",
+    "akṣṇaḥ": "from the eyes",
+    "atriḥ": "the sage Atri",
+    "marīciḥ": "the sage Marīci",
+    "manasaḥ": "from the mind",
+    "abhavat": "appeared"
+  },
+  "translation": "Pulastya was generated from the ears, Aṅgirā from the mouth, Atri from the eyes, Marīci from the mind and Pulaha from the navel of Brahmā.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

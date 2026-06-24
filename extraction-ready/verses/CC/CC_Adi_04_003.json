@@ -1,0 +1,28 @@
+{
+  "verse_id": "CC_Adi_04_003",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 4.3",
+  "lila": "Adi",
+  "chapter": 4,
+  "verse_num": 3,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "caturtha ślokera artha kaila vivaraṇa\npañcama ślokera artha śuna bhakta-gaṇa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*caturtha*—fourth; *ślokera*—of the verse; *artha*—the meaning; *kaila*—made; *vivaraṇa*—description; *pañcama*—fifth; *ślokera*—of the verse; *artha*—the meaning; *śuna*—please hear; *bhakta-gaṇa*—O devotees.",
+  "synonyms": {
+    "caturtha": "fourth",
+    "ślokera": "of the verse",
+    "artha": "the meaning",
+    "kaila": "made",
+    "vivaraṇa": "description",
+    "pañcama": "fifth",
+    "śuna": "please hear",
+    "bhakta-gaṇa": "O devotees"
+  },
+  "translation": "I have described the meaning of the fourth verse. Now, O devotees, kindly hear the explanation of the fifth verse.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

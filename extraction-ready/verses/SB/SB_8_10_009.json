@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_8_10_009",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.10.9",
+  "canto": 8,
+  "chapter": 10,
+  "verse_num": 9,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "uṣṭraiḥ kecid ibhaiḥ kecid\napare yuyudhuḥ kharaiḥ\nkecid gaura-mukhair ṛkṣair\ndvīpibhir haribhir bhaṭāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*uṣṭraiḥ*—on the backs of camels; *kecit*—some persons; *ibhaiḥ*—on the backs of elephants; *kecit*—some persons; *apare*—others; *yuyudhuḥ*—engaged in fighting; *kharaiḥ*—on the backs of asses; *kecit*—some persons; *gaura-mukhaiḥ*—on white-faced monkeys; *ṛkṣaiḥ*—on red-faced monkeys; *dvīpibhiḥ*—on the backs of tigers; *haribhiḥ*—on the backs of lions; *bhaṭāḥ*—all the soldiers engaged in this way.",
+  "synonyms": {
+    "uṣṭraiḥ": "on the backs of camels",
+    "kecit": "some persons",
+    "ibhaiḥ": "on the backs of elephants",
+    "apare": "others",
+    "yuyudhuḥ": "engaged in fighting",
+    "kharaiḥ": "on the backs of asses",
+    "gaura-mukhaiḥ": "on white-faced monkeys",
+    "ṛkṣaiḥ": "on red-faced monkeys",
+    "dvīpibhiḥ": "on the backs of tigers",
+    "haribhiḥ": "on the backs of lions",
+    "bhaṭāḥ": "all the soldiers engaged in this way"
+  },
+  "translation": "Some soldiers fought on the backs of camels, some on the backs of elephants, some on asses, some on white-faced and red-faced monkeys, some on tigers and some on lions. In this way, they all engaged in fighting.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

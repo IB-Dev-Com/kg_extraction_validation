@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_3_17_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.17.7",
+  "canto": 3,
+  "chapter": 17,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "cukrośa vimanā vārdhir\nudūrmiḥ kṣubhitodaraḥ\nsodapānāś ca saritaś\ncukṣubhuḥ śuṣka-paṅkajāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*cukrośa*—wailed aloud; *vimanāḥ*—stricken with sorrow; *vārdhiḥ*—the ocean; *udūrmiḥ*—high waves; *kṣubhita*—agitated; *udaraḥ*—the creatures inside; *sa-udapānāḥ*—with the drinking water of the lakes and the wells; *ca*—and; *saritaḥ*—the rivers; *cukṣubhuḥ*—were agitated; *śuṣka*—withered; *paṅkajāḥ*—lotus flowers.",
+  "synonyms": {
+    "cukrośa": "wailed aloud",
+    "vimanāḥ": "stricken with sorrow",
+    "vārdhiḥ": "the ocean",
+    "udūrmiḥ": "high waves",
+    "kṣubhita": "agitated",
+    "udaraḥ": "the creatures inside",
+    "sa-udapānāḥ": "with the drinking water of the lakes and the wells",
+    "ca": "and",
+    "saritaḥ": "the rivers",
+    "cukṣubhuḥ": "were agitated",
+    "śuṣka": "withered",
+    "paṅkajāḥ": "lotus flowers"
+  },
+  "translation": "The ocean with its high waves wailed aloud as if stricken with sorrow, and there was a commotion among the creatures inhabiting the ocean. The rivers and lakes were also agitated, and lotuses withered.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

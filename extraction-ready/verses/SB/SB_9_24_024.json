@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_24_024",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.24.24",
+  "canto": 9,
+  "chapter": 24,
+  "verse_num": 24,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "kaṁsaḥ sunāmā nyagrodhaḥ\nkaṅkaḥ śaṅkuḥ suhūs tathā\nrāṣṭrapālo 'tha dhṛṣṭiś ca\ntuṣṭimān augrasenayaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*kaṁsaḥ*—Kaṁsa; *sunāmā*—Sunāmā; *nyagrodhaḥ*—Nyagrodha; *kaṅkaḥ*—Kaṅka; *śaṅkuḥ*—Śaṅku; *suhūḥ*—Suhū; *tathā*—as well as; *rāṣṭrapālaḥ*—Rāṣṭrapāla; *atha*—thereafter; *dhṛṣṭiḥ*—Dhṛṣṭi; *ca*—also; *tuṣṭimān*—Tuṣṭimān; *augrasenayaḥ*—the sons of Ugrasena.",
+  "synonyms": {
+    "kaṁsaḥ": "Kaṁsa",
+    "sunāmā": "Sunāmā",
+    "nyagrodhaḥ": "Nyagrodha",
+    "kaṅkaḥ": "Kaṅka",
+    "śaṅkuḥ": "Śaṅku",
+    "suhūḥ": "Suhū",
+    "tathā": "as well as",
+    "rāṣṭrapālaḥ": "Rāṣṭrapāla",
+    "atha": "thereafter",
+    "dhṛṣṭiḥ": "Dhṛṣṭi",
+    "ca": "also",
+    "tuṣṭimān": "Tuṣṭimān",
+    "augrasenayaḥ": "the sons of Ugrasena"
+  },
+  "translation": "Kaṁsa, Sunāmā, Nyagrodha, Kaṅka, Śaṅku, Suhū, Rāṣṭrapāla, Dhṛṣṭi and Tuṣṭimān were the sons of Ugrasena.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

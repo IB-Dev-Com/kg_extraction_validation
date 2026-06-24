@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_4_09_060",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.9.60",
+  "canto": 4,
+  "chapter": 9,
+  "verse_num": 60,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "mahāmaṇi-vrātamaye\nsa tasmin bhavanottame\nlālito nitarāṁ pitrā\nnyavasad divi devavat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*mahā-maṇi*—greatly valuable jewels; *vrāta*—groups of; *maye*—bedecked with; *saḥ*—he (Dhruva Mahārāja); *tasmin*—in that; *bhavana-uttame*—brilliant house; *lālitaḥ*—being raised; *nitarām*—always; *pitrā*—by the father; *nyavasat*—lived there; *divi*—in the higher planetary systems; *deva-vat*—like the demigods.",
+  "synonyms": {
+    "mahā-maṇi": "greatly valuable jewels",
+    "vrāta": "groups of",
+    "maye": "bedecked with",
+    "saḥ": "he (Dhruva Mahārāja)",
+    "tasmin": "in that",
+    "bhavana-uttame": "brilliant house",
+    "lālitaḥ": "being raised",
+    "nitarām": "always",
+    "pitrā": "by the father",
+    "nyavasat": "lived there",
+    "divi": "in the higher planetary systems",
+    "deva-vat": "like the demigods"
+  },
+  "translation": "Dhruva Mahārāja thereafter lived in his father's palace, which had walls bedecked with highly valuable jewels. His affectionate father took particular care of him, and he dwelled in that house just as the demigods live in their palaces in the higher planetary systems.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

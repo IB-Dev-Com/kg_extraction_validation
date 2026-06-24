@@ -1,0 +1,31 @@
+{
+  "verse_id": "CC_Adi_01_105",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 1.105",
+  "lila": "Adi",
+  "chapter": 1,
+  "verse_num": 105,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "vaktavya-bāhulya, grantha-vistārera ḍare\nvistāre nā varṇi, sārārtha kahi alpākṣare",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vaktavya*—of words to be spoken; *bāhulya*—elaboration; *grantha*—of the book; *vistārera*—of the big volume; *ḍare*—in fear; *vistāre*—in expanded form; *nā*—not; *varṇi*—I describe; *sāra-artha*—essential meaning; *kahi*—I say; *alpa-akṣare*—in few words.",
+  "synonyms": {
+    "vaktavya": "of words to be spoken",
+    "bāhulya": "elaboration",
+    "grantha": "of the book",
+    "vistārera": "of the big volume",
+    "ḍare": "in fear",
+    "vistāre": "in expanded form",
+    "nā": "not",
+    "varṇi": "I describe",
+    "sāra-artha": "essential meaning",
+    "kahi": "I say",
+    "alpa-akṣare": "in few words"
+  },
+  "translation": "I purposely avoid extensive description for fear of increasing the bulk of this book. I shall describe the essence as concisely as possible.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

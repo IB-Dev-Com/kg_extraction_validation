@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_01_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.1.7",
+  "canto": 3,
+  "chapter": 1,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "yadā sabhāyāṁ kuru-deva-devyāḥ\nkeśābhimarśaṁ suta-karma garhyam\nna vārayām āsa nṛpaḥ snuṣāyāḥ\nsvāsrair harantyāḥ kuca-kuṅkumāni",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yadā*—when; *sabhāyām*—the assembly; *kuru-deva-devyāḥ*—of Draupadī, the wife of godly Yudhiṣṭhira; *keśa-abhimarśam*—insult by grabbing her hair; *suta-karma*—action taken by his son; *garhyam*—which was abominable; *na*—did not; *vārayām āsa*—forbid; *nṛpaḥ*—the King; *snuṣāyāḥ*—of his nephew's wife; *svāsraiḥ*—by her tears; *harantyāḥ*—of she who was washing; *kuca-kuṅkumāni*—red dust on her breast.",
+  "synonyms": {
+    "yadā": "when",
+    "sabhāyām": "the assembly",
+    "kuru-deva-devyāḥ": "of Draupadī, the wife of godly Yudhiṣṭhira",
+    "keśa-abhimarśam": "insult by grabbing her hair",
+    "suta-karma": "action taken by his son",
+    "garhyam": "which was abominable",
+    "na": "did not",
+    "vārayām āsa": "forbid",
+    "nṛpaḥ": "the King",
+    "snuṣāyāḥ": "of his nephew's wife",
+    "svāsraiḥ": "by her tears",
+    "harantyāḥ": "of she who was washing",
+    "kuca-kuṅkumāni": "red dust on her breast"
+  },
+  "translation": "The King did not forbid his son Duḥśāsana's abominable action of grabbing the hair of Draupadī, the wife of the godly King Yudhiṣṭhira, even though her tears washed the red dust on her breast.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

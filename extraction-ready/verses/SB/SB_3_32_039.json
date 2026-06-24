@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_3_32_039",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.32.39",
+  "canto": 3,
+  "chapter": 32,
+  "verse_num": 39,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "naitat khalāyopadiśen\nnāvinītāya karhicit\nna stabdhāya na bhinnāya\nnaiva dharma-dhvajāya ca",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—not; *etat*—this instruction; *khalāya*—to the envious; *upadiśet*—one should teach; *na*—not; *avinītāya*—to the agnostic; *karhicit*—ever; *na*—not; *stabdhāya*—to the proud; *na*—not; *bhinnāya*—to the misbehaved; *na*—not; *eva*—certainly; *dharma-dhvajāya*—to the hypocrites; *ca*—also.",
+  "synonyms": {
+    "na": "not",
+    "etat": "this instruction",
+    "khalāya": "to the envious",
+    "upadiśet": "one should teach",
+    "avinītāya": "to the agnostic",
+    "karhicit": "ever",
+    "stabdhāya": "to the proud",
+    "bhinnāya": "to the misbehaved",
+    "eva": "certainly",
+    "dharma-dhvajāya": "to the hypocrites",
+    "ca": "also"
+  },
+  "translation": "Lord Kapila continued: This instruction is not meant for the envious, for the agnostics or for persons who are unclean in their behavior. Nor is it for hypocrites or for persons who are proud of material possessions.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

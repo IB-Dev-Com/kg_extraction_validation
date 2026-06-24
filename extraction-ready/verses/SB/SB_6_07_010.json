@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_6_07_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.7.10",
+  "canto": 6,
+  "chapter": 7,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "tarhy eva pratibudhyendro\nguru-helanam ātmanaḥ\ngarhayām āsa sadasi\nsvayam ātmānam ātmanā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tarhi*—then, immediately; *eva*—indeed; *pratibudhya*—realizing; *indraḥ*—King Indra; *guru-helanam*—disrespect to the spiritual master; *ātmanaḥ*—his own; *garhayām āsa*—reproached; *sadasi*—in that assembly; *svayam*—personally; *ātmānam*—himself; *ātmanā*—by himself.",
+  "synonyms": {
+    "tarhi": "then, immediately",
+    "eva": "indeed",
+    "pratibudhya": "realizing",
+    "indraḥ": "King Indra",
+    "guru-helanam": "disrespect to the spiritual master",
+    "ātmanaḥ": "his own",
+    "garhayām āsa": "reproached",
+    "sadasi": "in that assembly",
+    "svayam": "personally",
+    "ātmānam": "himself",
+    "ātmanā": "by himself"
+  },
+  "translation": "Indra, the King of heaven, could immediately understand his mistake. Realizing he had disrespected his spiritual master, he condemned himself in the presence of all the members of the assembly.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_11_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.11.8",
+  "canto": 9,
+  "chapter": 11,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "kadācil loka-jijñāsur\ngūḍho rātryām alakṣitaḥ\ncaran vāco 'śṛṇod rāmo\nbhāryām uddiśya kasyacit",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*kadācit*—once upon a time; *loka-jijñāsuḥ*—desiring to know about the public; *gūḍhaḥ*—hiding Himself by a disguise; *rātryām*—at night; *alakṣitaḥ*—without being identified by anyone else; *caran*—walking; *vācaḥ*—speaking; *aśṛṇot*—heard; *rāmaḥ*—Lord Rāmacandra; *bhāryām*—unto His wife; *uddiśya*—indicating; *kasyacit*—of someone.",
+  "synonyms": {
+    "kadācit": "once upon a time",
+    "loka-jijñāsuḥ": "desiring to know about the public",
+    "gūḍhaḥ": "hiding Himself by a disguise",
+    "rātryām": "at night",
+    "alakṣitaḥ": "without being identified by anyone else",
+    "caran": "walking",
+    "vācaḥ": "speaking",
+    "aśṛṇot": "heard",
+    "rāmaḥ": "Lord Rāmacandra",
+    "bhāryām": "unto His wife",
+    "uddiśya": "indicating",
+    "kasyacit": "of someone"
+  },
+  "translation": "Śukadeva Gosvāmī continued: Once while Lord Rāmacandra was walking at night incognito, hiding Himself by a disguise to find out the people's opinion of Himself, He heard a man speaking unfavorably about His wife, Sītādevī.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

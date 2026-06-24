@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_05_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.5.12",
+  "canto": 9,
+  "chapter": 5,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-śuka uvāca\niti saṁstuvato rājño\nviṣṇu-cakraṁ sudarśanam\naśāmyat sarvato vipraṁ\npradahad rāja-yācñayā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *iti*—thus; *saṁstuvataḥ*—being prayed to; *rājñaḥ*—by the King; *viṣṇu-cakram*—the disc weapon of Lord Viṣṇu; *sudarśanam*—of the name Sudarśana *cakra*; *aśāmyat*—became no longer disturbing; *sarvataḥ*—in every respect; *vipram*—unto the *brāhmaṇa*; *pradahat*—causing to burn; *rāja*—of the King; *yācñayā*—by the begging.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "iti": "thus",
+    "saṁstuvataḥ": "being prayed to",
+    "rājñaḥ": "by the King",
+    "viṣṇu-cakram": "the disc weapon of Lord Viṣṇu",
+    "sudarśanam": "of the name Sudarśana *cakra*",
+    "aśāmyat": "became no longer disturbing",
+    "sarvataḥ": "in every respect",
+    "vipram": "unto the *brāhmaṇa*",
+    "pradahat": "causing to burn",
+    "rāja": "of the King",
+    "yācñayā": "by the begging"
+  },
+  "translation": "Śukadeva Gosvāmī continued: When the King offered prayers to the Sudarśana cakra and Lord Viṣṇu, because of his prayers the Sudarśana cakra became peaceful and stopped burning the brāhmaṇa known as Durvāsā Muni.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

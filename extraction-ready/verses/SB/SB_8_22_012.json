@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_8_22_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.22.12",
+  "canto": 8,
+  "chapter": 22,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "śrī-śuka uvāca\ntasyetthaṁ bhāṣamāṇasya\nprahrādo bhagavat-priyaḥ\nājagāma kuru-śreṣṭha\nrākā-patir ivotthitaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *tasya*—Bali Mahārāja; *ittham*—in this way; *bhāṣamāṇasya*—while describing his fortunate position; *prahrādaḥ*—Mahārāja Prahlāda, his grandfather; *bhagavat-priyaḥ*—the most favored devotee of the Supreme Personality of Godhead; *ājagāma*—appeared there; *kuru-śreṣṭha*—O best of the Kurus, Mahārāja Parīkṣit; *rākā-patiḥ*—the moon; *iva*—like; *utthitaḥ*—having risen.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "tasya": "Bali Mahārāja",
+    "ittham": "in this way",
+    "bhāṣamāṇasya": "while describing his fortunate position",
+    "prahrādaḥ": "Mahārāja Prahlāda, his grandfather",
+    "bhagavat-priyaḥ": "the most favored devotee of the Supreme Personality of Godhead",
+    "ājagāma": "appeared there",
+    "kuru-śreṣṭha": "O best of the Kurus, Mahārāja Parīkṣit",
+    "rākā-patiḥ": "the moon",
+    "iva": "like",
+    "utthitaḥ": "having risen"
+  },
+  "translation": "Śukadeva Gosvāmī said: O best of the Kurus, while Bali Mahārāja was describing his fortunate position in this way, the most dear devotee of the Lord, Prahlāda Mahārāja, appeared there, like the moon rising in the nighttime.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

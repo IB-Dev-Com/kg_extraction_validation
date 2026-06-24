@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_8_05_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.5.8",
+  "canto": 8,
+  "chapter": 5,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "indro mantradrumas tatra\ndevā āpyādayo gaṇāḥ\nmunayas tatra vai rājan\nhaviṣmad-vīrakādayaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*indraḥ*—the King of heaven; *mantradrumaḥ*—known as Mantradruma; *tatra*—in that sixth *manvantara*; *devāḥ*—the demigods; *āpya-ādayaḥ*—the Āpyas and others; *gaṇāḥ*—that assembly; *munayaḥ*—the seven sages; *tatra*—there; *vai*—indeed; *rājan*—O King; *haviṣmat*—of the name Haviṣmān; *vīraka-ādayaḥ*—Vīraka and others.",
+  "synonyms": {
+    "indraḥ": "the King of heaven",
+    "mantradrumaḥ": "known as Mantradruma",
+    "tatra": "there",
+    "devāḥ": "the demigods",
+    "āpya-ādayaḥ": "the Āpyas and others",
+    "gaṇāḥ": "that assembly",
+    "munayaḥ": "the seven sages",
+    "vai": "indeed",
+    "rājan": "O King",
+    "haviṣmat": "of the name Haviṣmān",
+    "vīraka-ādayaḥ": "Vīraka and others"
+  },
+  "translation": "During the reign of Cākṣuṣa Manu, the King of heaven was known as Mantradruma. Among the demigods were the Āpyas, and among the great sages were Haviṣmān and Vīraka.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

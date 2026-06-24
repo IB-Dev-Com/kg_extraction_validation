@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_10_05_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.5.5",
+  "canto": 10,
+  "chapter": 5,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "saumaṅgalya-giro viprāḥ\nsūta-māgadha-vandinaḥ\ngāyakāś ca jagur nedur\nbheryo dundubhayo muhuḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*saumaṅgalya-giraḥ*—whose chanting of *mantras* and hymns purified the environment by their vibration; *viprāḥ*—the *brāhmaṇas*; *sūta*—experts in reciting all the histories; *māgadha*—experts in reciting the histories of special royal families; *vandinaḥ*—general professional reciters; *gāyakāḥ*—singers; *ca*—as well as; *jaguḥ*—chanted; *neduḥ*—vibrated; *bheryaḥ*—a kind of musical instrument; *dundubhayaḥ*—a kind of musical instrument; *muhuḥ*—constantly.",
+  "synonyms": {
+    "saumaṅgalya-giraḥ": "whose chanting of *mantras* and hymns purified the environment by their vibration",
+    "viprāḥ": "the *brāhmaṇas*",
+    "sūta": "experts in reciting all the histories",
+    "māgadha": "experts in reciting the histories of special royal families",
+    "vandinaḥ": "general professional reciters",
+    "gāyakāḥ": "singers",
+    "ca": "as well as",
+    "jaguḥ": "chanted",
+    "neduḥ": "vibrated",
+    "bheryaḥ": "a kind of musical instrument",
+    "dundubhayaḥ": "a kind of musical instrument",
+    "muhuḥ": "constantly"
+  },
+  "translation": "The brāhmaṇas recited auspicious Vedic hymns, which purified the environment by their vibration. The experts in reciting old histories like the Purāṇas, the experts in reciting the histories of royal families, and general reciters all chanted, while singers sang and many kinds of musical instruments, like bherīs and dundubhis, played in accompaniment.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

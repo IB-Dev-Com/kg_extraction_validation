@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_02_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.7",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "vyāghro 'pi vṛkṇa-śravaṇo\nnistriṁśāgrāhatas tataḥ\nniścakrāma bhṛśaṁ bhīto\nraktaṁ pathi samutsṛjan",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vyāghraḥ*—the tiger; *api*—also; *vṛkṇa-śravaṇaḥ*—its ear being cut off; *nistriṁśa-agra-āhataḥ*—because of being cut by the tip of the sword; *tataḥ*—thereafter; *niścakrāma*—fled (from that place); *bhṛśam*—very much; *bhītaḥ*—being afraid; *raktam*—blood; *pathi*—on the road; *samutsṛjan*—discharging.",
+  "synonyms": {
+    "vyāghraḥ": "the tiger",
+    "api": "also",
+    "vṛkṇa-śravaṇaḥ": "its ear being cut off",
+    "nistriṁśa-agra-āhataḥ": "because of being cut by the tip of the sword",
+    "tataḥ": "thereafter",
+    "niścakrāma": "fled (from that place)",
+    "bhṛśam": "very much",
+    "bhītaḥ": "being afraid",
+    "raktam": "blood",
+    "pathi": "on the road",
+    "samutsṛjan": "discharging"
+  },
+  "translation": "Because the tiger's ear had been cut by the edge of the sword, the tiger was very afraid, and it fled from that place, while bleeding on the street.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

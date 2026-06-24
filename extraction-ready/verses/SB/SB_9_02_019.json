@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_02_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.19",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "citraseno nariṣyantād\nṛkṣas tasya suto 'bhavat\ntasya mīḍhvāṁs tataḥ pūrṇa\nindrasenas tu tat-sutaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*citrasenaḥ*—one named Citrasena; *nariṣyantāt*—from Nariṣyanta, another son of Manu; *ṛkṣaḥ*—Ṛkṣa; *tasya*—of Citrasena; *sutaḥ*—the son; *abhavat*—became; *tasya*—of him (Ṛkṣa); *mīḍhvān*—Mīḍhvān; *tataḥ*—from him (Mīḍhvān); *pūrṇaḥ*—Pūrṇa; *indrasenaḥ*—Indrasena; *tu*—but; *tat-sutaḥ*—the son of him (Pūrṇa).",
+  "synonyms": {
+    "citrasenaḥ": "one named Citrasena",
+    "nariṣyantāt": "from Nariṣyanta, another son of Manu",
+    "ṛkṣaḥ": "Ṛkṣa",
+    "tasya": "of him (Ṛkṣa)",
+    "sutaḥ": "the son",
+    "abhavat": "became",
+    "mīḍhvān": "Mīḍhvān",
+    "tataḥ": "from him (Mīḍhvān)",
+    "pūrṇaḥ": "Pūrṇa",
+    "indrasenaḥ": "Indrasena",
+    "tu": "but",
+    "tat-sutaḥ": "the son of him (Pūrṇa)"
+  },
+  "translation": "From Nariṣyanta came a son named Citrasena and from him a son named Ṛkṣa. From Ṛkṣa came Mīḍhvān, from Mīḍhvān came Pūrṇa, and from Pūrṇa came Indrasena.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

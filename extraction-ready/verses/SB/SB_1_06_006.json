@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_1_06_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.6.6",
+  "canto": 1,
+  "chapter": 6,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "ekātmajā me jananī\nyoṣin mūḍhā ca kiṅkarī\nmayy ātmaje 'nanya-gatau\ncakre snehānubandhanam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*eka-ātmajā*—having only one son; *me*—my; *jananī*—mother; *yoṣit*—woman by class; *mūḍhā*—foolish; *ca*—and; *kiṅkarī*—maidservant; *mayi*—unto me; *ātmaje*—being her offspring; *ananya-gatau*—one who has no alternative for protection; *cakre*—did it; *sneha-anubandhanam*—tied by affectionate bondage.",
+  "synonyms": {
+    "eka-ātmajā": "having only one son",
+    "me": "my",
+    "jananī": "mother",
+    "yoṣit": "woman by class",
+    "mūḍhā": "foolish",
+    "ca": "and",
+    "kiṅkarī": "maidservant",
+    "mayi": "unto me",
+    "ātmaje": "being her offspring",
+    "ananya-gatau": "one who has no alternative for protection",
+    "cakre": "did it",
+    "sneha-anubandhanam": "tied by affectionate bondage"
+  },
+  "translation": "I was the only son of my mother, who was not only a simple woman but was a maidservant as well. Since I was her only offspring, she had no other alternative for protection: she bound me with the tie of affection.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

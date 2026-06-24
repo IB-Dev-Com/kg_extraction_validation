@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_6_06_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.6.5",
+  "canto": 6,
+  "chapter": 6,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "bhānos tu deva-ṛṣabha\nindrasenas tato nṛpa\nvidyota āsīl lambāyās\ntataś ca stanayitnavaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bhānoḥ*—from the womb of Bhānu; *tu*—of course; *deva-ṛṣabhaḥ*—Deva-ṛṣabha; *indrasenaḥ*—Indrasena; *tataḥ*—from him (Deva-ṛṣabha); *nṛpa*—O King; *vidyotaḥ*—Vidyota; *āsīt*—appeared; *lambāyāḥ*—from the womb of Lambā; *tataḥ*—from him; *ca*—and; *stanayitnavaḥ*—all the clouds.",
+  "synonyms": {
+    "bhānoḥ": "from the womb of Bhānu",
+    "tu": "of course",
+    "deva-ṛṣabhaḥ": "Deva-ṛṣabha",
+    "indrasenaḥ": "Indrasena",
+    "tataḥ": "from him",
+    "nṛpa": "O King",
+    "vidyotaḥ": "Vidyota",
+    "āsīt": "appeared",
+    "lambāyāḥ": "from the womb of Lambā",
+    "ca": "and",
+    "stanayitnavaḥ": "all the clouds"
+  },
+  "translation": "O King, a son named Deva-ṛṣabha was born from the womb of Bhānu, and from him came a son named Indrasena. From the womb of Lambā came a son named Vidyota, who generated all the clouds.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

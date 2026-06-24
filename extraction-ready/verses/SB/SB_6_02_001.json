@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_6_02_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.2.1",
+  "canto": 6,
+  "chapter": 2,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "śrī-bādarāyaṇir uvāca\nevaṁ te bhagavad-dūtā\nyamadūtābhibhāṣitam\nupadhāryātha tān rājan\npratyāhur naya-kovidāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-bādarāyaṇiḥ uvāca*—Śukadeva Gosvāmī, the son of Vyāsadeva, said; *evam*—thus; *te*—they; *bhagavat-dūtāḥ*—the servants of Lord Viṣṇu; *yamadūta*—by the servants of Yamarāja; *abhibhāṣitam*—what was spoken; *upadhārya*—hearing; *atha*—then; *tān*—unto them; *rājan*—O King; *pratyāhuḥ*—replied properly; *naya-kovidāḥ*—being conversant in good arguments or good logic.",
+  "synonyms": {
+    "śrī-bādarāyaṇiḥ uvāca": "Śukadeva Gosvāmī, the son of Vyāsadeva, said",
+    "evam": "thus",
+    "te": "they",
+    "bhagavat-dūtāḥ": "the servants of Lord Viṣṇu",
+    "yamadūta": "by the servants of Yamarāja",
+    "abhibhāṣitam": "what was spoken",
+    "upadhārya": "hearing",
+    "atha": "then",
+    "tān": "unto them",
+    "rājan": "O King",
+    "pratyāhuḥ": "replied properly",
+    "naya-kovidāḥ": "being conversant in good arguments or good logic"
+  },
+  "translation": "Śukadeva Gosvāmī said: My dear King, the servants of Lord Viṣṇu are always very expert in logic and arguments. After hearing the statements of the Yamadūtas, they replied as follows.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_1_09_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.9.5",
+  "canto": 1,
+  "chapter": 9,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "tatra brahmarṣayaḥ sarve\ndevarṣayaś ca sattama\nrājarṣayaś ca tatrāsan\ndraṣṭuṁ bharata-puṅgavam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tatra*—there; *brahma-ṛṣayaḥ*—*ṛṣis* among the *brāhmaṇas*; *sarve*—all; *deva-ṛṣayaḥ*—*ṛṣis* among the demigods; *ca*—and; *sattama*—situated in the quality of goodness; *rāja-ṛṣayaḥ*—*ṛṣis* among the kings; *ca*—and; *tatra*—in that place; *āsan*—were present; *draṣṭum*—just to see; *bharata*—the descendants of King Bharata; *puṅgavam*—the chief of.",
+  "synonyms": {
+    "tatra": "in that place",
+    "brahma-ṛṣayaḥ": "*ṛṣis* among the *brāhmaṇas*",
+    "sarve": "all",
+    "deva-ṛṣayaḥ": "*ṛṣis* among the demigods",
+    "ca": "and",
+    "sattama": "situated in the quality of goodness",
+    "rāja-ṛṣayaḥ": "*ṛṣis* among the kings",
+    "āsan": "were present",
+    "draṣṭum": "just to see",
+    "bharata": "the descendants of King Bharata",
+    "puṅgavam": "the chief of"
+  },
+  "translation": "Just to see the chief of the descendants of King Bhārata [Bhīṣma], all the great souls in the universe, namely the ṛṣis amongst the demigods, brāhmaṇas and kings, all situated in the quality of goodness, were assembled there.",
+  "purport_paragraphs": [
+    "The ṛṣis are those who have attained perfection by spiritual achievements. Such spiritual achievements can be earned by all, whether one is a king or a mendicant. Bhīṣmadeva himself was also one of the brahmarṣis and the chief of the descendants of King Bharata. All ṛṣis are situated in the quality of goodness. All of them assembled there on hearing the news of the great warrior's impending death."
+  ],
+  "purport_full": "The ṛṣis are those who have attained perfection by spiritual achievements. Such spiritual achievements can be earned by all, whether one is a king or a mendicant. Bhīṣmadeva himself was also one of the brahmarṣis and the chief of the descendants of King Bharata. All ṛṣis are situated in the quality of goodness. All of them assembled there on hearing the news of the great warrior's impending death.",
+  "tier": 1
+}

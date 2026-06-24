@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_16_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.16.1",
+  "canto": 9,
+  "chapter": 16,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-śuka uvāca\npitropaśikṣito rāmas\ntatheti kuru-nandana\nsaṁvatsaraṁ tīrtha-yātrāṁ\ncaritvāśramam āvrajat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *pitrā*—by his father; *upaśikṣitaḥ*—thus advised; *rāmaḥ*—Lord Paraśurāma; *tathā iti*—let it be so; *kuru-nandana*—O son of the Kuru dynasty, Mahārāja Parīkṣit; *saṁvatsaram*—for one complete year; *tīrtha-yātrām*—traveling to all the holy places; *caritvā*—after executing; *āśramam*—to his own residence; *āvrajat*—returned.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "pitrā": "by his father",
+    "upaśikṣitaḥ": "thus advised",
+    "rāmaḥ": "Lord Paraśurāma",
+    "tathā iti": "let it be so",
+    "kuru-nandana": "O son of the Kuru dynasty, Mahārāja Parīkṣit",
+    "saṁvatsaram": "for one complete year",
+    "tīrtha-yātrām": "traveling to all the holy places",
+    "caritvā": "after executing",
+    "āśramam": "to his own residence",
+    "āvrajat": "returned"
+  },
+  "translation": "Śukadeva Gosvāmī said: My dear Mahārāja Parīkṣit, son of the Kuru dynasty, when Lord Paraśurāma was given this order by his father, he immediately agreed, saying, \"Let it be so.\" For one complete year he traveled to holy places. Then he returned to his father's residence.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

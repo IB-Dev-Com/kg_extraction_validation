@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_18_033",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.18.33",
+  "canto": 9,
+  "chapter": 18,
+  "verse_num": 33,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "yaduṁ ca turvasuṁ caiva\ndevayānī vyajāyata\ndruhyuṁ cānuṁ ca pūruṁ ca\nśarmiṣṭhā vārṣaparvaṇī",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yadum*—Yadu; *ca*—and; *turvasum*—Turvasu; *ca eva*—as well as; *devayānī*—the daughter of Śukrācārya; *vyajāyata*—gave birth to; *druhyum*—Druhyu; *ca*—and; *anum*—Anu; *ca*—also; *pūrum*—Pūru; *ca*—also; *śarmiṣṭhā*—Śarmiṣṭhā; *vārṣaparvaṇī*—the daughter of Vṛṣaparvā.",
+  "synonyms": {
+    "yadum": "Yadu",
+    "ca": "also",
+    "turvasum": "Turvasu",
+    "ca eva": "as well as",
+    "devayānī": "the daughter of Śukrācārya",
+    "vyajāyata": "gave birth to",
+    "druhyum": "Druhyu",
+    "anum": "Anu",
+    "pūrum": "Pūru",
+    "śarmiṣṭhā": "Śarmiṣṭhā",
+    "vārṣaparvaṇī": "the daughter of Vṛṣaparvā"
+  },
+  "translation": "Devayānī gave birth to Yadu and Turvasu, and Śarmiṣṭhā gave birth to Druhyu, Anu and Pūru.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

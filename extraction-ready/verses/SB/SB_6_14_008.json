@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_6_14_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.14.8",
+  "canto": 6,
+  "chapter": 14,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "śrī-sūta uvāca\nparīkṣito 'tha sampraśnaṁ\nbhagavān bādarāyaṇiḥ\nniśamya śraddadhānasya\npratinandya vaco 'bravīt",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-sūtaḥ uvāca*—Śrī Sūta Gosvāmī said; *parīkṣitaḥ*—of Mahārāja Parīkṣit; *atha*—thus; *sampraśnam*—the perfect question; *bhagavān*—the most powerful; *bādarāyaṇiḥ*—Śukadeva Gosvāmī, the son of Vyāsadeva; *niśamya*—hearing; *śraddadhānasya*—of his disciple, who was so faithful in understanding the truth; *pratinandya*—congratulating; *vacaḥ*—words; *abravīt*—spoke.",
+  "synonyms": {
+    "śrī-sūtaḥ uvāca": "Śrī Sūta Gosvāmī said",
+    "parīkṣitaḥ": "of Mahārāja Parīkṣit",
+    "atha": "thus",
+    "sampraśnam": "the perfect question",
+    "bhagavān": "the most powerful",
+    "bādarāyaṇiḥ": "Śukadeva Gosvāmī, the son of Vyāsadeva",
+    "niśamya": "hearing",
+    "śraddadhānasya": "of his disciple, who was so faithful in understanding the truth",
+    "pratinandya": "congratulating",
+    "vacaḥ": "words",
+    "abravīt": "spoke"
+  },
+  "translation": "Śrī Sūta Gosvāmī said: After hearing Mahārāja Parīkṣit's very intelligent question, Śukadeva Gosvāmī, the most powerful sage, began answering his disciple with great affection.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

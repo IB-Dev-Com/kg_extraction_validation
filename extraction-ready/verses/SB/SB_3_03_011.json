@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_3_03_011",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.3.11",
+  "canto": 3,
+  "chapter": 3,
+  "verse_num": 11,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "śambaraṁ dvividaṁ bāṇaṁ\nmuraṁ balvalam eva ca\nanyāṁś ca dantavakrādīn\navadhīt kāṁś ca ghātayat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śambaram*—Śambara; *dvividam*—Dvivida; *bāṇam*—Bāṇa; *muram*—Mura; *balvalam*—Balvala; *eva ca*—as also; *anyān*—others; *ca*—also; *dantavakra-ādīn*—like Dantavakra and others; *avadhīt*—killed; *kān ca*—and many others; *ghātayat*—caused to be killed.",
+  "synonyms": {
+    "śambaram": "Śambara",
+    "dvividam": "Dvivida",
+    "bāṇam": "Bāṇa",
+    "muram": "Mura",
+    "balvalam": "Balvala",
+    "eva ca": "as also",
+    "anyān": "others",
+    "ca": "also",
+    "dantavakra-ādīn": "like Dantavakra and others",
+    "avadhīt": "killed",
+    "kān ca": "and many others",
+    "ghātayat": "caused to be killed"
+  },
+  "translation": "Of kings like Śambara, Dvivida, Bāṇa, Mura, Balvala and many other demons, such as Dantavakra, some He killed Himself, and some He caused to be killed by others [Śrī Baladeva, etc.].",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

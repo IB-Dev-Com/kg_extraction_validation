@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_3_30_016",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.30.16",
+  "canto": 3,
+  "chapter": 30,
+  "verse_num": 16,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "vāyunotkramatottāraḥ\nkapha-saṁruddha-nāḍikaḥ\nkāsa-śvāsa-kṛtāyāsaḥ\nkaṇṭhe ghura-ghurāyate",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vāyunā*—by air; *utkramatā*—bulging out; *uttāraḥ*—his eyes; *kapha*—with mucus; *saṁruddha*—congested; *nāḍikaḥ*—his windpipe; *kāsa*—coughing; *śvāsa*—breathing; *kṛta*—done; *āyāsaḥ*—difficulty; *kaṇṭhe*—in the throat; *ghura-ghurāyate*—he produces a sound like *ghura-ghura.*",
+  "synonyms": {
+    "vāyunā": "by air",
+    "utkramatā": "bulging out",
+    "uttāraḥ": "his eyes",
+    "kapha": "with mucus",
+    "saṁruddha": "congested",
+    "nāḍikaḥ": "his windpipe",
+    "kāsa": "coughing",
+    "śvāsa": "breathing",
+    "kṛta": "done",
+    "āyāsaḥ": "difficulty",
+    "kaṇṭhe": "in the throat",
+    "ghura-ghurāyate": "he produces a sound like *ghura-ghura.*"
+  },
+  "translation": "In that diseased condition, one's eyes bulge due to the pressure of air from within, and his glands become congested with mucus. He has difficulty breathing, and upon exhaling and inhaling he produces a sound like ghura-ghura, a rattling within the throat.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

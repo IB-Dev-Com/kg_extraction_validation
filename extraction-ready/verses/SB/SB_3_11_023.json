@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_11_023",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.11.23",
+  "canto": 3,
+  "chapter": 11,
+  "verse_num": 23,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "niśāvasāna ārabdho\nloka-kalpo 'nuvartate\nyāvad dinaṁ bhagavato\nmanūn bhuñjaṁś catur-daśa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*niśā*—night; *avasāne*—termination; *ārabdhaḥ*—beginning from; *loka-kalpaḥ*—further creation of the three worlds; *anuvartate*—follows; *yāvat*—until; *dinam*—the daytime; *bhagavataḥ*—of the lord (Brahmā); *manūn*—the Manus; *bhuñjan*—existing through; *catuḥ-daśa*—fourteen.",
+  "synonyms": {
+    "niśā": "night",
+    "avasāne": "termination",
+    "ārabdhaḥ": "beginning from",
+    "loka-kalpaḥ": "further creation of the three worlds",
+    "anuvartate": "follows",
+    "yāvat": "until",
+    "dinam": "the daytime",
+    "bhagavataḥ": "of the lord (Brahmā)",
+    "manūn": "the Manus",
+    "bhuñjan": "existing through",
+    "catuḥ-daśa": "fourteen"
+  },
+  "translation": "After the end of Brahmā's night, the creation of the three worlds begins again in the daytime of Brahmā, and they continue to exist through the life durations of fourteen consecutive Manus, or fathers of mankind.",
+  "purport_paragraphs": [
+    "At the end of the life of each Manu there are shorter dissolutions also."
+  ],
+  "purport_full": "At the end of the life of each Manu there are shorter dissolutions also.",
+  "tier": 1
+}

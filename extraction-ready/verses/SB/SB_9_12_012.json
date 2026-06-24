@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_12_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.12",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "bhavitā marudevo 'tha\nsunakṣatro 'tha puṣkaraḥ\ntasyāntarikṣas tat-putraḥ\nsutapās tad amitrajit",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bhavitā*—will be born; *marudevaḥ*—Marudeva; *atha*—thereafter; *sunakṣatraḥ*—Sunakṣatra; *atha*—thereafter; *puṣkaraḥ*—Puṣkara, a son of Sunakṣatra; *tasya*—of Puṣkara; *antarikṣaḥ*—Antarikṣa; *tat-putraḥ*—his son; *sutapāḥ*—Sutapā; *tat*—from him; *amitrajit*—a son named Amitrajit.",
+  "synonyms": {
+    "bhavitā": "will be born",
+    "marudevaḥ": "Marudeva",
+    "atha": "thereafter",
+    "sunakṣatraḥ": "Sunakṣatra",
+    "puṣkaraḥ": "Puṣkara, a son of Sunakṣatra",
+    "tasya": "of Puṣkara",
+    "antarikṣaḥ": "Antarikṣa",
+    "tat-putraḥ": "his son",
+    "sutapāḥ": "Sutapā",
+    "tat": "from him",
+    "amitrajit": "a son named Amitrajit"
+  },
+  "translation": "Thereafter, from Supratīka will come Marudeva; from Marudeva, Sunakṣatra; from Sunakṣatra, Puṣkara; and from Puṣkara, Antarikṣa. The son of Antarikṣa will be Sutapā, and his son will be Amitrajit.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

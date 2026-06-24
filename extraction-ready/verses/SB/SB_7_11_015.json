@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_7_11_015",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.11.15",
+  "canto": 7,
+  "chapter": 11,
+  "verse_num": 15,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "vaiśyas tu vārtā-vṛttiḥ syān\nnityaṁ brahma-kulānugaḥ\nśūdrasya dvija-śuśrūṣā\nvṛttiś ca svāmino bhavet",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vaiśyaḥ*—the mercantile community; *tu*—indeed; *vārtā-vṛttiḥ*—engaged in agriculture, cow protection, and trade; *syāt*—must be; *nityam*—always; *brahma-kula-anugaḥ*—following the directions of the *brāhmaṇas*; *śūdrasya*—of the fourth-grade persons, the workers; *dvija-śuśrūṣā*—the service of the three higher sections (the *brāhmaṇas, kṣatriyas* and *vaiśyas*); *vṛttiḥ*—means of livelihood; *ca*—and; *svāminaḥ*—of the master; *bhavet*—he must be.",
+  "synonyms": {
+    "vaiśyaḥ": "the mercantile community",
+    "tu": "indeed",
+    "vārtā-vṛttiḥ": "engaged in agriculture, cow protection, and trade",
+    "syāt": "must be",
+    "nityam": "always",
+    "brahma-kula-anugaḥ": "following the directions of the *brāhmaṇas*",
+    "śūdrasya": "of the fourth-grade persons, the workers",
+    "dvija-śuśrūṣā": "the service of the three higher sections (the *brāhmaṇas, kṣatriyas* and *vaiśyas*)",
+    "vṛttiḥ": "means of livelihood",
+    "ca": "and",
+    "svāminaḥ": "of the master",
+    "bhavet": "he must be"
+  },
+  "translation": "The mercantile community should always follow the directions of the brāhmaṇas and engage in such occupational duties as agriculture, trade, and protection of cows. For the śūdras the only duty is to accept a master from a higher social order and engage in his service.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_02_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.8",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "manyamāno hataṁ vyāghraṁ\npṛṣadhraḥ para-vīra-hā\nadrākṣīt sva-hatāṁ babhruṁ\nvyuṣṭāyāṁ niśi duḥkhitaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*manyamānaḥ*—thinking that; *hatam*—has been killed; *vyāghram*—the tiger; *pṛṣadhraḥ*—Manu's son Pṛṣadhra; *para-vīra-hā*—although quite able to punish the enemy; *adrākṣīt*—saw; *sva-hatām*—had been killed by him; *babhrum*—the cow; *vyuṣṭāyām niśi*—when the night had passed (in the morning); *duḥkhitaḥ*—became very much unhappy.",
+  "synonyms": {
+    "manyamānaḥ": "thinking that",
+    "hatam": "has been killed",
+    "vyāghram": "the tiger",
+    "pṛṣadhraḥ": "Manu's son Pṛṣadhra",
+    "para-vīra-hā": "although quite able to punish the enemy",
+    "adrākṣīt": "saw",
+    "sva-hatām": "had been killed by him",
+    "babhrum": "the cow",
+    "vyuṣṭāyām niśi": "when the night had passed (in the morning)",
+    "duḥkhitaḥ": "became very much unhappy"
+  },
+  "translation": "In the morning, when Pṛṣadhra, who was quite able to subdue his enemy, saw that he had killed the cow although at night he thought he had killed the tiger, he was very unhappy.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

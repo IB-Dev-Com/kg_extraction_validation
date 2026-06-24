@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_20_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.20.7",
+  "canto": 9,
+  "chapter": 20,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tasya medhātithis tasmāt\npraskannādyā dvijātayaḥ\nputro 'bhūt sumate rebhir\nduṣmantas tat-suto mataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasya*—of him (Kaṇva); *medhātithiḥ*—a son named Medhātithi; *tasmāt*—from him (Medhātithi); *praskanna-ādyāḥ*—sons headed by Praskanna; *dvijātayaḥ*—all *brāhmaṇas*; *putraḥ*—a son; *abhūt*—there was; *sumateḥ*—from Sumati; *rebhiḥ*—Rebhi; *duṣmantaḥ*—Mahārāja Duṣmanta; *tat-sutaḥ*—the son of Rebhi; *mataḥ*—is well-known.",
+  "synonyms": {
+    "tasya": "of him (Kaṇva)",
+    "medhātithiḥ": "a son named Medhātithi",
+    "tasmāt": "from him (Medhātithi)",
+    "praskanna-ādyāḥ": "sons headed by Praskanna",
+    "dvijātayaḥ": "all *brāhmaṇas*",
+    "putraḥ": "a son",
+    "abhūt": "there was",
+    "sumateḥ": "from Sumati",
+    "rebhiḥ": "Rebhi",
+    "duṣmantaḥ": "Mahārāja Duṣmanta",
+    "tat-sutaḥ": "the son of Rebhi",
+    "mataḥ": "is well-known"
+  },
+  "translation": "The son of Kaṇva was Medhātithi, whose sons, all brāhmaṇas, were headed by Praskanna. The son of Rantināva named Sumati had a son named Rebhi. Mahārāja Duṣmanta is well known as the son of Rebhi.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

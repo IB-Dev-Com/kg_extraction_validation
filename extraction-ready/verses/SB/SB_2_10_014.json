@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_2_10_014",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 2.10.14",
+  "canto": 2,
+  "chapter": 10,
+  "verse_num": 14,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-02.md",
+  "verse_text": "adhidaivam athādhyātmam\nadhibhūtam iti prabhuḥ\nathaikaṁ pauruṣaṁ vīryaṁ\ntridhābhidyata tac chṛṇu",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*adhidaivam*—the controlling entities; *atha*—now; *adhyātmam*—the controlled entities; *adhibhūtam*—the material bodies; *iti*—thus; *prabhuḥ*—the Lord; *atha*—in this way; *ekam*—one only; *pauruṣam*—of His Lordship; *vīryam*—potency; *tridhā*—in three; *abhidyata*—divided; *tat*—that; *śṛṇu*—just hear from me.",
+  "synonyms": {
+    "adhidaivam": "the controlling entities",
+    "atha": "in this way",
+    "adhyātmam": "the controlled entities",
+    "adhibhūtam": "the material bodies",
+    "iti": "thus",
+    "prabhuḥ": "the Lord",
+    "ekam": "one only",
+    "pauruṣam": "of His Lordship",
+    "vīryam": "potency",
+    "tridhā": "in three",
+    "abhidyata": "divided",
+    "tat": "that",
+    "śṛṇu": "just hear from me"
+  },
+  "translation": "Just hear from me how the potency of His Lordship divides one into three, called by the names controlling entities, controlled entities and the material bodies, in the manner mentioned above.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

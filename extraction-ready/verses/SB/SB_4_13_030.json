@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_4_13_030",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.13.30",
+  "canto": 4,
+  "chapter": 13,
+  "verse_num": 30,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "nāgacchanty āhutā devā\nna gṛhṇanti grahān iha\nsadasas-patayo brūta\nkim avadyaṁ mayā kṛtam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—not; *āgacchanti*—are coming; *āhutāḥ*—being invited; *devāḥ*—the demigods; *na*—not; *gṛhṇanti*—are accepting; *grahān*—shares; *iha*—in the sacrifice; *sadasaḥ-patayaḥ*—my dear priests; *brūta*—kindly tell me; *kim*—what; *avadyam*—offense; *mayā*—by me; *kṛtam*—was committed.",
+  "synonyms": {
+    "na": "not",
+    "āgacchanti": "are coming",
+    "āhutāḥ": "being invited",
+    "devāḥ": "the demigods",
+    "gṛhṇanti": "are accepting",
+    "grahān": "shares",
+    "iha": "in the sacrifice",
+    "sadasaḥ-patayaḥ": "my dear priests",
+    "brūta": "kindly tell me",
+    "kim": "what",
+    "avadyam": "offense",
+    "mayā": "by me",
+    "kṛtam": "was committed"
+  },
+  "translation": "King Aṅga addressed the priestly order: My dear priests, kindly tell me what offense I have committed. Although invited, the demigods are neither taking part in the sacrifice nor accepting their shares.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

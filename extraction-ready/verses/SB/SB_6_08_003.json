@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_6_08_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.8.3",
+  "canto": 6,
+  "chapter": 8,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "śrī-bādarāyaṇir uvāca\nvṛtaḥ purohitas tvāṣṭro\nmahendrāyānupṛcchate\nnārāyaṇākhyaṁ varmāha\ntad ihaika-manāḥ śṛṇu",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-bādarāyaṇiḥ uvāca*—Śrī Śukadeva Gosvāmī said; *vṛtaḥ*—the chosen; *purohitaḥ*—priest; *tvāṣṭraḥ*—the son of Tvaṣṭā; *mahendrāya*—unto King Indra; *anupṛcchate*—after he (Indra) inquired; *nārāyaṇa-ākhyam*—named Nārāyaṇa-kavaca; *varma*—defensive armor made of a *mantra*; *āha*—he said; *tat*—that; *iha*—this; *eka-manāḥ*—with great attention; *śṛṇu*—hear from me.",
+  "synonyms": {
+    "śrī-bādarāyaṇiḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "vṛtaḥ": "the chosen",
+    "purohitaḥ": "priest",
+    "tvāṣṭraḥ": "the son of Tvaṣṭā",
+    "mahendrāya": "unto King Indra",
+    "anupṛcchate": "after he (Indra) inquired",
+    "nārāyaṇa-ākhyam": "named Nārāyaṇa-kavaca",
+    "varma": "defensive armor made of a *mantra*",
+    "āha": "he said",
+    "tat": "that",
+    "iha": "this",
+    "eka-manāḥ": "with great attention",
+    "śṛṇu": "hear from me"
+  },
+  "translation": "Śrī Śukadeva Gosvāmī said: King Indra, the leader of the demigods, inquired about the armor known as Nārāyaṇa-kavaca from Viśvarūpa, who was engaged by the demigods as their priest. Please hear Viśvarūpa's reply with great attention.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

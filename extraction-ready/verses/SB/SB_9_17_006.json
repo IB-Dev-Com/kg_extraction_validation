@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_17_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.17.6",
+  "canto": 9,
+  "chapter": 17,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "sa eva śatrujid vatsa\nṛtadhvaja itīritaḥ\ntathā kuvalayāśveti\nprokto 'larkādayas tataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*saḥ*—that Dyumān; *eva*—indeed; *śatrujit*—Śatrujit; *vatsaḥ*—Vatsa; *ṛtadhvajaḥ*—Ṛtadhvaja; *iti*—like that; *īritaḥ*—known; *tathā*—as well as; *kuvalayāśva*—Kuvalayāśva; *iti*—thus; *proktaḥ*—well known; *alarka-ādayaḥ*—Alarka and other sons; *tataḥ*—from him.",
+  "synonyms": {
+    "saḥ": "that Dyumān",
+    "eva": "indeed",
+    "śatrujit": "Śatrujit",
+    "vatsaḥ": "Vatsa",
+    "ṛtadhvajaḥ": "Ṛtadhvaja",
+    "iti": "thus",
+    "īritaḥ": "known",
+    "tathā": "as well as",
+    "kuvalayāśva": "Kuvalayāśva",
+    "proktaḥ": "well known",
+    "alarka-ādayaḥ": "Alarka and other sons",
+    "tataḥ": "from him"
+  },
+  "translation": "Dyumān was also known as Śatrujit, Vatsa, Ṛtadhvaja and Kuvalayāśva. From him were born Alarka and other sons.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

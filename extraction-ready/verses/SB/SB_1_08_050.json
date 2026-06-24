@@ -1,0 +1,37 @@
+{
+  "verse_id": "SB_1_08_050",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.8.50",
+  "canto": 1,
+  "chapter": 8,
+  "verse_num": 50,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "naino rājñaḥ prajā-bhartur\ndharma-yuddhe vadho dviṣām\niti me na tu bodhāya\nkalpate śāsanaṁ vacaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—never; *enaḥ*—sins; *rājñaḥ*—of the king; *prajā-bhartuḥ*—of one who is engaged in the maintenance of the citizens; *dharma*—for the right cause; *yuddhe*—in the fight; *vadhaḥ*—killing; *dviṣām*—of the enemies; *iti*—all these; *me*—for me; *na*—never; *tu*—but; *bodhāya*—for satisfaction; *kalpate*—they are meant for administration; *śāsanam*—injunction; *vacaḥ*—words of.",
+  "synonyms": {
+    "na": "never",
+    "enaḥ": "sins",
+    "rājñaḥ": "of the king",
+    "prajā-bhartuḥ": "of one who is engaged in the maintenance of the citizens",
+    "dharma": "for the right cause",
+    "yuddhe": "in the fight",
+    "vadhaḥ": "killing",
+    "dviṣām": "of the enemies",
+    "iti": "all these",
+    "me": "for me",
+    "tu": "but",
+    "bodhāya": "for satisfaction",
+    "kalpate": "they are meant for administration",
+    "śāsanam": "injunction",
+    "vacaḥ": "words of"
+  },
+  "translation": "There is no sin for a king who kills for the right cause, who is engaged in maintaining his citizens. But this injunction is not applicable to me.",
+  "purport_paragraphs": [
+    "Mahārāja Yudhiṣṭhira thought that although he was not actually involved in the administration of the kingdom, which was being carried on well by Duryodhana without harm to the citizens, he caused the killing of so many living beings only for his personal gain of the kingdom from the hands of Duryodhana. The killing was committed not in the course of administration but for the sake of self-aggrandizement, and as such he thought himself responsible for all the sins."
+  ],
+  "purport_full": "Mahārāja Yudhiṣṭhira thought that although he was not actually involved in the administration of the kingdom, which was being carried on well by Duryodhana without harm to the citizens, he caused the killing of so many living beings only for his personal gain of the kingdom from the hands of Duryodhana. The killing was committed not in the course of administration but for the sake of self-aggrandizement, and as such he thought himself responsible for all the sins.",
+  "tier": 1
+}

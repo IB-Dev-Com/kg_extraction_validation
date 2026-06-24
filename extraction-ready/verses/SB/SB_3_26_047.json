@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_3_26_047",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.26.47",
+  "canto": 3,
+  "chapter": 26,
+  "verse_num": 47,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "nabho-guṇa-viśeṣo 'rtho\nyasya tac chrotram ucyate\nvāyor guṇa-viśeṣo 'rtho\nyasya tat sparśanaṁ viduḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*nabhaḥ-guṇa-viśeṣaḥ*—the distinctive characteristic of sky (sound); *arthaḥ*—object of perception; *yasya*—whose; *tat*—that; *śrotram*—the auditory sense; *ucyate*—is called; *vāyoḥ guṇa-viśeṣaḥ*—the distinctive characteristic of air (touch); *arthaḥ*—object of perception; *yasya*—whose; *tat*—that; *sparśanam*—the tactile sense; *viduḥ*—they know.",
+  "synonyms": {
+    "nabhaḥ-guṇa-viśeṣaḥ": "the distinctive characteristic of sky (sound)",
+    "arthaḥ": "object of perception",
+    "yasya": "whose",
+    "tat": "that",
+    "śrotram": "the auditory sense",
+    "ucyate": "is called",
+    "vāyoḥ guṇa-viśeṣaḥ": "the distinctive characteristic of air (touch)",
+    "sparśanam": "the tactile sense",
+    "viduḥ": "they know"
+  },
+  "translation": "The sense whose object of perception is sound is called the auditory sense, and that whose object of perception is touch is called the tactile sense.",
+  "purport_paragraphs": [
+    "Sound is one of the qualifications of the sky and is the subject matter for hearing. Similarly, touch is the qualification of the air and is the subject of the touch sensation."
+  ],
+  "purport_full": "Sound is one of the qualifications of the sky and is the subject matter for hearing. Similarly, touch is the qualification of the air and is the subject of the touch sensation.",
+  "tier": 1
+}

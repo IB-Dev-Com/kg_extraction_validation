@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_4_01_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.1.10",
+  "canto": 4,
+  "chapter": 1,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "devahūtim adāt tāta\nkardamāyātmajāṁ manuḥ\ntat-sambandhi śruta-prāyaṁ\nbhavatā gadato mama",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*devahūtim*—Devahūti; *adāt*—handed over; *tāta*—my dear son; *kardamāya*—unto the great sage Kardama; *ātmajām*—daughter; *manuḥ*—Lord Svāyambhuva Manu; *tat-sambandhi*—in that connection; *śruta-prāyam*—heard almost in full; *bhavatā*—by you; *gadataḥ*—spoken; *mama*—by me.",
+  "synonyms": {
+    "devahūtim": "Devahūti",
+    "adāt": "handed over",
+    "tāta": "my dear son",
+    "kardamāya": "unto the great sage Kardama",
+    "ātmajām": "daughter",
+    "manuḥ": "Lord Svāyambhuva Manu",
+    "tat-sambandhi": "in that connection",
+    "śruta-prāyam": "heard almost in full",
+    "bhavatā": "by you",
+    "gadataḥ": "spoken",
+    "mama": "by me"
+  },
+  "translation": "My dear son, Svāyambhuva Manu handed over his very dear daughter Devahūti to Kardama Muni. I have already spoken to you about them, and you have heard about them almost in full.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

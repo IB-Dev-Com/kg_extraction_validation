@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_13_026",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.13.26",
+  "canto": 9,
+  "chapter": 13,
+  "verse_num": 26,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śunakas tat-suto jajñe\nvītahavyo dhṛtis tataḥ\nbahulāśvo dhṛtes tasya\nkṛtir asya mahāvaśī",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śunakaḥ*—Śunaka; *tat-sutaḥ*—the son of Ṛta; *jajñe*—was born; *vītahavyaḥ*—Vītahavya; *dhṛtiḥ*—Dhṛti; *tataḥ*—the son of Vītahavya; *bahulāśvaḥ*—Bahulāśva; *dhṛteḥ*—from Dhṛti; *tasya*—his son; *kṛtiḥ*—Kṛti; *asya*—of Kṛti; *mahāvaśī*—there was a son named Mahāvaśī.",
+  "synonyms": {
+    "śunakaḥ": "Śunaka",
+    "tat-sutaḥ": "the son of Ṛta",
+    "jajñe": "was born",
+    "vītahavyaḥ": "Vītahavya",
+    "dhṛtiḥ": "Dhṛti",
+    "tataḥ": "the son of Vītahavya",
+    "bahulāśvaḥ": "Bahulāśva",
+    "dhṛteḥ": "from Dhṛti",
+    "tasya": "his son",
+    "kṛtiḥ": "Kṛti",
+    "asya": "of Kṛti",
+    "mahāvaśī": "there was a son named Mahāvaśī"
+  },
+  "translation": "The son of Ṛta was Śunaka, the son of Śunaka was Vītahavya, the son of Vītahavya was Dhṛti, and the son of Dhṛti was Bahulāśva. The son of Bahulāśva was Kṛti, and his son was Mahāvaśī.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

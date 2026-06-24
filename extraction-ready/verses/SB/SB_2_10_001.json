@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_2_10_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 2.10.1",
+  "canto": 2,
+  "chapter": 10,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-02.md",
+  "verse_text": "śrī-śuka uvāca\natra sargo visargaś ca\nsthānaṁ poṣaṇam ūtayaḥ\nmanvantareśānukathā\nnirodho muktir āśrayaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *atra*—in this *Śrīmad-Bhāgavatam*; *sargaḥ*—statement of the creation of the universe; *visargaḥ*—statement of subcreation; *ca*—also; *sthānam*—the planetary systems; *poṣaṇam*—protection; *ūtayaḥ*—the creative impetus; *manvantara*—changes of Manus; *īśa-anukathāḥ*—the science of God; *nirodhaḥ*—going back home, back to Godhead; *muktiḥ*—liberation; *āśrayaḥ*—the *summum bonum.*",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "atra": "in this *Śrīmad-Bhāgavatam*",
+    "sargaḥ": "statement of the creation of the universe",
+    "visargaḥ": "statement of subcreation",
+    "ca": "also",
+    "sthānam": "the planetary systems",
+    "poṣaṇam": "protection",
+    "ūtayaḥ": "the creative impetus",
+    "manvantara": "changes of Manus",
+    "īśa-anukathāḥ": "the science of God",
+    "nirodhaḥ": "going back home, back to Godhead",
+    "muktiḥ": "liberation",
+    "āśrayaḥ": "the *summum bonum.*"
+  },
+  "translation": "Śukadeva Gosvāmī said: \"In the Śrīmad-Bhāgavatam there are ten divisions of statements regarding the following: creation of the universe, subcreation, planetary systems, protection by the Lord, creative impetus, change of Manus, science of God, return to home, back to Godhead, liberation, and the summum bonum.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

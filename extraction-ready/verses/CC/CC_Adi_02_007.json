@@ -1,0 +1,30 @@
+{
+  "verse_id": "CC_Adi_02_007",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 2.7",
+  "lila": "Adi",
+  "chapter": 2,
+  "verse_num": 7,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "anuvāda āge, pāche vidheya sthāpana\nsei artha kahi, śuna śāstra-vivaraṇa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*anuvāda*—the subject; *āge*—first; *pāche*—afterwards; *vidheya*—the predicate; *sthāpana*—placing; *sei*—this; *artha*—the meaning; *kahi*—I speak; *śuna*—please listen; *śāstra-vivaraṇa*—to the description of the scriptures.",
+  "synonyms": {
+    "anuvāda": "the subject",
+    "āge": "first",
+    "pāche": "afterwards",
+    "vidheya": "the predicate",
+    "sthāpana": "placing",
+    "sei": "this",
+    "artha": "the meaning",
+    "kahi": "I speak",
+    "śuna": "please listen",
+    "śāstra-vivaraṇa": "to the description of the scriptures"
+  },
+  "translation": "A predicate always follows its subject. Now I shall explain the meaning of this verse according to the revealed scriptures.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

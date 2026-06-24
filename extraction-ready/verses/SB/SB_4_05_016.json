@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_4_05_016",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.5.16",
+  "canto": 4,
+  "chapter": 5,
+  "verse_num": 16,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "abādhanta munīn anye\neke patnīr atarjayan\napare jagṛhur devān\npratyāsannān palāyitān",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*abādhanta*—blocked the way; *munīn*—the sages; *anye*—others; *eke*—some; *patnīḥ*—the women; *atarjayan*—threatened; *apare*—others; *jagṛhuḥ*—arrested; *devān*—the demigods; *pratyāsannān*—near at hand; *palāyitān*—who were fleeing.",
+  "synonyms": {
+    "abādhanta": "blocked the way",
+    "munīn": "the sages",
+    "anye": "others",
+    "eke": "some",
+    "patnīḥ": "the women",
+    "atarjayan": "threatened",
+    "apare": "others",
+    "jagṛhuḥ": "arrested",
+    "devān": "the demigods",
+    "pratyāsannān": "near at hand",
+    "palāyitān": "who were fleeing"
+  },
+  "translation": "Some blocked the way of the fleeing sages, some threatened the women assembled there, and some arrested the demigods who were fleeing the pandal.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

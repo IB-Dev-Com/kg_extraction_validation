@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_24_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.24.1",
+  "canto": 3,
+  "chapter": 24,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "maitreya uvāca\nnirveda-vādinīm evaṁ\nmanor duhitaraṁ muniḥ\ndayāluḥ śālinīm āha\nśuklābhivyāhṛtaṁ smaran",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*maitreyaḥ*—the great sage Maitreya; *uvāca*—said; *nirveda-vādinīm*—who was speaking words full of renunciation; *evam*—thus; *manoḥ*—of Svāyambhuva Manu; *duhitaram*—to the daughter; *muniḥ*—the sage Kardama; *dayāluḥ*—merciful; *śālinīm*—who was worthy of praise; *āha*—replied; *śukla*—by Lord Viṣṇu; *abhivyāhṛtam*—what was said; *smaran*—recalling.",
+  "synonyms": {
+    "maitreyaḥ": "the great sage Maitreya",
+    "uvāca": "said",
+    "nirveda-vādinīm": "who was speaking words full of renunciation",
+    "evam": "thus",
+    "manoḥ": "of Svāyambhuva Manu",
+    "duhitaram": "to the daughter",
+    "muniḥ": "the sage Kardama",
+    "dayāluḥ": "merciful",
+    "śālinīm": "who was worthy of praise",
+    "āha": "replied",
+    "śukla": "by Lord Viṣṇu",
+    "abhivyāhṛtam": "what was said",
+    "smaran": "recalling"
+  },
+  "translation": "Recalling the words of Lord Viṣṇu, the merciful sage Kardama replied as follows to Svāyambhuva Manu's praiseworthy daughter, Devahūti, who was speaking words full of renunciation.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

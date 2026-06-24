@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_8_10_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.10.8",
+  "canto": 8,
+  "chapter": 10,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "rathino rathibhis tatra\npattibhiḥ saha pattayaḥ\nhayā hayair ibhāś cebhaiḥ\nsamasajjanta saṁyuge",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*rathinaḥ*—fighters on chariots; *rathibhiḥ*—with the charioteers of the enemy; *tatra*—in the battlefield; *pattibhiḥ*—with the infantry soldiers; *saha*—with; *pattayaḥ*—the infantry of the enemy soldiers; *hayāḥ*—the horses; *hayaiḥ*—with the enemy's soldiers; *ibhāḥ*—the soldiers fighting on the backs of elephants; *ca*—and; *ibhaiḥ*—with the enemy's soldiers on the backs of elephants; *samasajjanta*—began to fight together on an equal level; *saṁyuge*—on the battlefield.",
+  "synonyms": {
+    "rathinaḥ": "fighters on chariots",
+    "rathibhiḥ": "with the charioteers of the enemy",
+    "tatra": "in the battlefield",
+    "pattibhiḥ": "with the infantry soldiers",
+    "saha": "with",
+    "pattayaḥ": "the infantry of the enemy soldiers",
+    "hayāḥ": "the horses",
+    "hayaiḥ": "with the enemy's soldiers",
+    "ibhāḥ": "the soldiers fighting on the backs of elephants",
+    "ca": "and",
+    "ibhaiḥ": "with the enemy's soldiers on the backs of elephants",
+    "samasajjanta": "began to fight together on an equal level",
+    "saṁyuge": "on the battlefield"
+  },
+  "translation": "On that battlefield, the charioteers fought with the opposing charioteers, the infantry soldiers with the opposing infantry, the soldiers on horseback with the opposing soldiers on horseback, and the soldiers on the backs of elephants with the enemy soldiers on elephants. In this way, the fighting took place between equals.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

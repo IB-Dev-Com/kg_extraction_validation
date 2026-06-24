@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_4_01_045",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.1.45",
+  "canto": 4,
+  "chapter": 1,
+  "verse_num": 45,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "mārkaṇḍeyo mṛkaṇḍasya\nprāṇād vedaśirā muniḥ\nkaviś ca bhārgavo yasya\nbhagavān uśanā sutaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*mārkaṇḍeyaḥ*—Mārkaṇḍeya; *mṛkaṇḍasya*—of Mṛkaṇḍa; *prāṇāt*—from Prāṇa; *vedaśirāḥ*—Vedaśirā; *muniḥ*—great sage; *kaviḥ ca*—of the name Kavi; *bhārgavaḥ*—of the name Bhārgava; *yasya*—whose; *bhagavān*—greatly powerful; *uśanā*—Śukrācārya; *sutaḥ*—son.",
+  "synonyms": {
+    "mārkaṇḍeyaḥ": "Mārkaṇḍeya",
+    "mṛkaṇḍasya": "of Mṛkaṇḍa",
+    "prāṇāt": "from Prāṇa",
+    "vedaśirāḥ": "Vedaśirā",
+    "muniḥ": "great sage",
+    "kaviḥ ca": "of the name Kavi",
+    "bhārgavaḥ": "of the name Bhārgava",
+    "yasya": "whose",
+    "bhagavān": "greatly powerful",
+    "uśanā": "Śukrācārya",
+    "sutaḥ": "son"
+  },
+  "translation": "From Mṛkaṇḍa, Mārkaṇḍeya Muni was born, and from Prāṇa the sage Vedaśirā, whose son was Uśanā [Śukrācārya], also known as Kavi. Thus Kavi also belonged to the descendants of the Bhṛgu dynasty.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

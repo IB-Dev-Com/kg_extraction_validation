@@ -1,0 +1,39 @@
+{
+  "verse_id": "SB_8_24_014",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.24.14",
+  "canto": 8,
+  "chapter": 24,
+  "verse_num": 14,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "ananta-śaktir bhagavān\nmatsya-rūpī janārdanaḥ\nkrīḍārthaṁ yācayām āsa\nsvayaṁ satyavrataṁ nṛpam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tam*—unto him (Satyavrata); *āha*—said; *sā*—that small fish; *ati-karuṇam*—extremely compassionate; *mahā-kāruṇikam*—extremely merciful; *nṛpam*—unto King Satyavrata; *yādobhyaḥ*—to the aquatics; *jñāti-ghātibhyaḥ*—who are always eager to kill the smaller fish; *dīnām*—very poor; *mām*—me; *dīna-vatsala*—O protector of the poor; *katham*—why; *visṛjase*—you are throwing; *rājan*—O King; *bhītām*—very much afraid; *asmin*—within this; *sarit-jale*—in the water of the river.",
+  "synonyms": {
+    "tam": "unto him (Satyavrata)",
+    "āha": "said",
+    "sā": "that small fish",
+    "ati-karuṇam": "extremely compassionate",
+    "mahā-kāruṇikam": "extremely merciful",
+    "nṛpam": "unto King Satyavrata",
+    "yādobhyaḥ": "to the aquatics",
+    "jñāti-ghātibhyaḥ": "who are always eager to kill the smaller fish",
+    "dīnām": "very poor",
+    "mām": "me",
+    "dīna-vatsala": "O protector of the poor",
+    "katham": "why",
+    "visṛjase": "you are throwing",
+    "rājan": "O King",
+    "bhītām": "very much afraid",
+    "asmin": "within this",
+    "sarit-jale": "in the water of the river"
+  },
+  "translation": "With an appealing voice, the poor small fish said to King Satyavrata, who was very merciful: My dear King, protector of the poor, why are you throwing Me in the water of the river, where there are other aquatics who can kill Me? I am very much afraid of them.",
+  "purport_paragraphs": [
+    "In the Matsya Purāṇa it is said: \"The Supreme Personality of Godhead possesses unlimited potency. Nonetheless, in His pastime in the form of a fish He begged protection from King Satyavrata.\""
+  ],
+  "purport_full": "In the Matsya Purāṇa it is said: \"The Supreme Personality of Godhead possesses unlimited potency. Nonetheless, in His pastime in the form of a fish He begged protection from King Satyavrata.\"",
+  "tier": 1
+}

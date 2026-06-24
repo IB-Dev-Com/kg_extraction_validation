@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_8_11_011",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.11.11",
+  "canto": 8,
+  "chapter": 11,
+  "verse_num": 11,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "evaṁ nirākṛto devo\nvairiṇā tathya-vādinā\nnāmṛṣyat tad-adhikṣepaṁ\ntotrāhata iva dvipaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*evam*—thus; *nirākṛtaḥ*—being defeated; *devaḥ*—King Indra; *vairiṇā*—by his enemy; *tathya-vādinā*—who was competent to speak the truth; *na*—not; *amṛṣyat*—lamented; *tat*—of him (Bali); *adhikṣepam*—the chastisement; *totra*—by the scepter or rod; *āhataḥ*—being beaten; *iva*—just like; *dvipaḥ*—an elephant.",
+  "synonyms": {
+    "evam": "thus",
+    "nirākṛtaḥ": "being defeated",
+    "devaḥ": "King Indra",
+    "vairiṇā": "by his enemy",
+    "tathya-vādinā": "who was competent to speak the truth",
+    "na": "not",
+    "amṛṣyat": "lamented",
+    "tat": "of him (Bali)",
+    "adhikṣepam": "the chastisement",
+    "totra": "by the scepter or rod",
+    "āhataḥ": "being beaten",
+    "iva": "just like",
+    "dvipaḥ": "an elephant"
+  },
+  "translation": "Since Mahārāja Bali's rebukes were truthful, King Indra did not at all become sorry, just as an elephant beaten by its driver's rod does not become agitated.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

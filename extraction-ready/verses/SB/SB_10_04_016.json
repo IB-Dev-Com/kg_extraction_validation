@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_10_04_016",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.4.16",
+  "canto": 10,
+  "chapter": 4,
+  "verse_num": 16,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "sa tv ahaṁ tyakta-kāruṇyas\ntyakta-jñāti-suhṛt khalaḥ\nkān lokān vai gamiṣyāmi\nbrahma-heva mṛtaḥ śvasan",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*saḥ*—that person (Kaṁsa); *tu*—indeed; *aham*—I; *tyakta-kāruṇyaḥ*—devoid of all mercy; *tyakta-jñāti-suhṛt*—my relatives and friends have been rejected by me; *khalaḥ*—cruel; *kān lokān*—which planets; *vai*—indeed; *gamiṣyāmi*—shall go; *brahma-hā iva*—like the killer of a *brāhmaṇa*; *mṛtaḥ śvasan*—either after death or while breathing.",
+  "synonyms": {
+    "saḥ": "that person (Kaṁsa)",
+    "tu": "indeed",
+    "aham": "I",
+    "tyakta-kāruṇyaḥ": "devoid of all mercy",
+    "tyakta-jñāti-suhṛt": "my relatives and friends have been rejected by me",
+    "khalaḥ": "cruel",
+    "kān lokān": "which planets",
+    "vai": "indeed",
+    "gamiṣyāmi": "shall go",
+    "brahma-hā iva": "like the killer of a *brāhmaṇa*",
+    "mṛtaḥ śvasan": "either after death or while breathing"
+  },
+  "translation": "Being merciless and cruel, I have forsaken all my relatives and friends. Therefore, like a person who has killed a brāhmaṇa, I do not know to which planet I shall go, either after death or while breathing.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_10_01_026",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.1.26",
+  "canto": 10,
+  "chapter": 1,
+  "verse_num": 26,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "śrī-śuka uvāca\nity ādiśyāmara-gaṇān\nprajāpati-patir vibhuḥ\nāśvāsya ca mahīṁ gīrbhiḥ\nsva-dhāma paramaṁ yayau",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *iti*—thus; *ādiśya*—after informing; *amara-gaṇān*—all the demigods; *prajāpati-patiḥ*—Lord Brahmā, the master of the Prajāpatis; *vibhuḥ*—all-powerful; *āśvāsya*—after pacifying; *ca*—also; *mahīm*—mother earth; *gīrbhiḥ*—by sweet words; *sva-dhāma*—his own planet, known as Brahmaloka; *paramam*—the best (within the universe); *yayau*—returned.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "iti": "thus",
+    "ādiśya": "after informing",
+    "amara-gaṇān": "all the demigods",
+    "prajāpati-patiḥ": "Lord Brahmā, the master of the Prajāpatis",
+    "vibhuḥ": "all-powerful",
+    "āśvāsya": "after pacifying",
+    "ca": "also",
+    "mahīm": "mother earth",
+    "gīrbhiḥ": "by sweet words",
+    "sva-dhāma": "his own planet, known as Brahmaloka",
+    "paramam": "the best (within the universe)",
+    "yayau": "returned"
+  },
+  "translation": "Śukadeva Gosvāmī continued: After thus advising the demigods and pacifying mother earth, the very powerful Lord Brahmā, who is the master of all other Prajāpatis and is therefore known as Prajāpati-pati, returned to his own abode, Brahmaloka.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

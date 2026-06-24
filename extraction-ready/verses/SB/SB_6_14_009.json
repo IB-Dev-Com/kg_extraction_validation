@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_6_14_009",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.14.9",
+  "canto": 6,
+  "chapter": 14,
+  "verse_num": 9,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "śrī-śuka uvāca\nśṛṇuṣvāvahito rājann\nitihāsam imaṁ yathā\nśrutaṁ dvaipāyana-mukhān\nnāradād devalād api",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *śṛṇuṣva*—please hear; *avahitaḥ*—with great attention; *rājan*—O King; *itihāsam*—history; *imam*—this; *yathā*—just as; *śrutam*—heard; *dvaipāyana*—of Vyāsadeva; *mukhāt*—from the mouth; *nāradāt*—from Nārada; *devalāt*—from Devala Ṛṣi; *api*—also.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "śṛṇuṣva": "please hear",
+    "avahitaḥ": "with great attention",
+    "rājan": "O King",
+    "itihāsam": "history",
+    "imam": "this",
+    "yathā": "just as",
+    "śrutam": "heard",
+    "dvaipāyana": "of Vyāsadeva",
+    "mukhāt": "from the mouth",
+    "nāradāt": "from Nārada",
+    "devalāt": "from Devala Ṛṣi",
+    "api": "also"
+  },
+  "translation": "Śrī Śukadeva Gosvāmī said: O King, I shall speak to you the same history I have heard from the mouths of Vyāsadeva, Nārada and Devala. Please listen with attention.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

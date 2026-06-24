@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_3_07_032",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.7.32",
+  "canto": 3,
+  "chapter": 7,
+  "verse_num": 32,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "dharmārtha-kāma-mokṣāṇāṁ\nnimittāny avirodhataḥ\nvārtāyā daṇḍa-nīteś ca\nśrutasya ca vidhiṁ pṛthak",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*dharma*—religiosity; *artha*—economic development; *kāma*—sense gratification; *mokṣāṇām*—salvation; *nimittāni*—causes; *avirodhataḥ*—without being contradictory; *vārtāyāḥ*—on the principles of the means of livelihood; *daṇḍa-nīteḥ*—of law and order; *ca*—also; *śrutasya*—of the codes of scriptures; *ca*—also; *vidhim*—regulations; *pṛthak*—different.",
+  "synonyms": {
+    "dharma": "religiosity",
+    "artha": "economic development",
+    "kāma": "sense gratification",
+    "mokṣāṇām": "salvation",
+    "nimittāni": "causes",
+    "avirodhataḥ": "without being contradictory",
+    "vārtāyāḥ": "on the principles of the means of livelihood",
+    "daṇḍa-nīteḥ": "of law and order",
+    "ca": "also",
+    "śrutasya": "of the codes of scriptures",
+    "vidhim": "regulations",
+    "pṛthak": "different"
+  },
+  "translation": "You may also describe the noncontradictory causes of religiosity, economic development, sense gratification and salvation and also the different means of livelihood and different processes of law and order as mentioned in the revealed scriptures.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

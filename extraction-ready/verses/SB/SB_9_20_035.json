@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_20_035",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.20.35",
+  "canto": 9,
+  "chapter": 20,
+  "verse_num": 35,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tasyaivaṁ vitathe vaṁśe\ntad-arthaṁ yajataḥ sutam\nmarut-stomena maruto\nbharadvājam upādaduḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasya*—his (Mahārāja Bharata's); *evam*—thus; *vitathe*—being baffled; *vaṁśe*—in generating progeny; *tat-artham*—to get sons; *yajataḥ*—performing sacrifices; *sutam*—a son; *marut-stomena*—by performing a *marut-stoma* sacrifice; *marutaḥ*—the demigods named the Maruts; *bharadvājam*—Bharadvāja; *upādaduḥ*—presented.",
+  "synonyms": {
+    "tasya": "his (Mahārāja Bharata's)",
+    "evam": "thus",
+    "vitathe": "being baffled",
+    "vaṁśe": "in generating progeny",
+    "tat-artham": "to get sons",
+    "yajataḥ": "performing sacrifices",
+    "sutam": "a son",
+    "marut-stomena": "by performing a *marut-stoma* sacrifice",
+    "marutaḥ": "the demigods named the Maruts",
+    "bharadvājam": "Bharadvāja",
+    "upādaduḥ": "presented"
+  },
+  "translation": "The King, his attempt for progeny frustrated in this way, performed a sacrifice named marut-stoma to get a son. The demigods known as the Maruts, being fully satisfied with him, then presented him a son named Bharadvāja.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

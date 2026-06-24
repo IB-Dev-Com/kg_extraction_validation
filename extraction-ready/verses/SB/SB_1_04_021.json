@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_1_04_021",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.4.21",
+  "canto": 1,
+  "chapter": 4,
+  "verse_num": 21,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "tatrarg-veda-dharaḥ pailaḥ\nsāmago jaiminiḥ kaviḥ\nvaiśampāyana evaiko\nniṣṇāto yajuṣām uta",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tatra*—thereupon; *ṛg-veda-dharaḥ*—the professor of the *Ṛg Veda*; *pailaḥ*—the *ṛṣi* named Paila; *sāma-gaḥ*—that of the *Sāma Veda*; *jaiminiḥ*—the *ṛṣi* named Jaimini; *kaviḥ*—highly qualified; *vaiśampāyanaḥ*—the *ṛṣi* named Vaiśampāyana; *eva*—only; *ekaḥ*—alone; *niṣṇātaḥ*—well versed; *yajuṣām*—of the *Yajur Veda*; *uta*—glorified.",
+  "synonyms": {
+    "tatra": "thereupon",
+    "ṛg-veda-dharaḥ": "the professor of the *Ṛg Veda*",
+    "pailaḥ": "the *ṛṣi* named Paila",
+    "sāma-gaḥ": "that of the *Sāma Veda*",
+    "jaiminiḥ": "the *ṛṣi* named Jaimini",
+    "kaviḥ": "highly qualified",
+    "vaiśampāyanaḥ": "the *ṛṣi* named Vaiśampāyana",
+    "eva": "only",
+    "ekaḥ": "alone",
+    "niṣṇātaḥ": "well versed",
+    "yajuṣām": "of the *Yajur Veda*",
+    "uta": "glorified"
+  },
+  "translation": "After the Vedas were divided into four divisions, Paila Ṛṣi became the professor of the Ṛg-veda, Jaimini the professor of the Sāma-veda, and Vaiśampāyana alone became glorified by the Yajur-veda.",
+  "purport_paragraphs": [
+    "The different Vedas were entrusted to different learned scholars for development in various ways."
+  ],
+  "purport_full": "The different Vedas were entrusted to different learned scholars for development in various ways.",
+  "tier": 1
+}

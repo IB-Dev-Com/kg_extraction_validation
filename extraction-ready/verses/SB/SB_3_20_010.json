@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_20_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.20.10",
+  "canto": 3,
+  "chapter": 20,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "ye marīcy-ādayo viprā\nyas tu svāyambhuvo manuḥ\nte vai brahmaṇa ādeśāt\nkatham etad abhāvayan",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ye*—those; *marīci-ādayaḥ*—great sages headed by Marīci; *viprāḥ*—*brāhmaṇas*; *yaḥ*—who; *tu*—indeed; *svāyambhuvaḥ manuḥ*—and Svāyambhuva Manu; *te*—they; *vai*—indeed; *brahmaṇaḥ*—of Lord Brahmā; *ādeśāt*—by the order; *katham*—how; *etat*—this universe; *abhāvayan*—evolved.",
+  "synonyms": {
+    "ye": "those",
+    "marīci-ādayaḥ": "great sages headed by Marīci",
+    "viprāḥ": "*brāhmaṇas*",
+    "yaḥ": "who",
+    "tu": "indeed",
+    "svāyambhuvaḥ manuḥ": "and Svāyambhuva Manu",
+    "te": "they",
+    "vai": "indeed",
+    "brahmaṇaḥ": "of Lord Brahmā",
+    "ādeśāt": "by the order",
+    "katham": "how",
+    "etat": "this universe",
+    "abhāvayan": "evolved"
+  },
+  "translation": "Vidura inquired: How did the Prajāpatis [such progenitors of living entities as Marīci and Svāyambhuva Manu] create according to the instruction of Brahmā, and how did they evolve this manifested universe?",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

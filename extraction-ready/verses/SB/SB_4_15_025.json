@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_4_15_025",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.15.25",
+  "canto": 4,
+  "chapter": 15,
+  "verse_num": 25,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "prabhavo hy ātmanaḥ stotraṁ\njugupsanty api viśrutāḥ\nhrīmantaḥ paramodārāḥ\npauruṣaṁ vā vigarhitam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*prabhavaḥ*—very powerful persons; *hi*—certainly; *ātmanaḥ*—of themselves; *stotram*—praise; *jugupsanti*—do not like; *api*—although; *viśrutāḥ*—very famous; *hrī-mantaḥ*—modest; *parama-udārāḥ*—very magnanimous persons; *pauruṣam*—powerful actions; *vā*—also; *vigarhitam*—abominable.",
+  "synonyms": {
+    "prabhavaḥ": "very powerful persons",
+    "hi": "certainly",
+    "ātmanaḥ": "of themselves",
+    "stotram": "praise",
+    "jugupsanti": "do not like",
+    "api": "although",
+    "viśrutāḥ": "very famous",
+    "hrī-mantaḥ": "modest",
+    "parama-udārāḥ": "very magnanimous persons",
+    "pauruṣam": "powerful actions",
+    "vā": "also",
+    "vigarhitam": "abominable"
+  },
+  "translation": "As a person with a sense of honor and magnanimity does not like to hear about his abominable actions, a person who is very famous and powerful does not like to hear himself praised.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

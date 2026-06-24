@@ -1,0 +1,30 @@
+{
+  "verse_id": "CC_Adi_07_161",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 7.161",
+  "lila": "Adi",
+  "chapter": 7,
+  "verse_num": 161,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "rātri-divase lokera śuni' kolāhala\nvārāṇasī chāḍi' prabhu āilā nīlācala",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*rātri*—night; *divase*—day; *lokera*—of the people in general; *śuni*—hearing; *kolāhala*—tumult; *vārāṇasī*—the city of Benares; *chāḍi'*—leaving; *prabhu*—the Lord; *āilā*—returned; *nīlācala*—to Purī.",
+  "synonyms": {
+    "rātri": "night",
+    "divase": "day",
+    "lokera": "of the people in general",
+    "śuni": "hearing",
+    "kolāhala": "tumult",
+    "vārāṇasī": "the city of Benares",
+    "chāḍi'": "leaving",
+    "prabhu": "the Lord",
+    "āilā": "returned",
+    "nīlācala": "to Purī"
+  },
+  "translation": "Because the city of Vārāṇasī was always full of tumultuous crowds, Śrī Caitanya Mahāprabhu, after sending Sanātana to Vṛndāvana, returned to Jagannātha Purī.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

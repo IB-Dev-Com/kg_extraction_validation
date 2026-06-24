@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_10_05_028",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.5.28",
+  "canto": 10,
+  "chapter": 5,
+  "verse_num": 28,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "puṁsas tri-vargo vihitaḥ\nsuhṛdo hy anubhāvitaḥ\nna teṣu kliśyamāneṣu\ntri-vargo 'rthāya kalpate",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*puṁsaḥ*—of a person; *tri-vargaḥ*—the three aims of life (religion, economic development and sense gratification); *vihitaḥ*—enjoined according to Vedic ritualistic ceremonies; *suhṛdaḥ*—toward relatives and friends; *hi*—indeed; *anubhāvitaḥ*—when they are properly in line; *na*—not; *teṣu*—in them; *kliśyamāneṣu*—if they are actually in any difficulty; *tri-vargaḥ*—these three aims of life; *arthāya*—for any purpose; *kalpate*—does become so.",
+  "synonyms": {
+    "puṁsaḥ": "of a person",
+    "tri-vargaḥ": "these three aims of life",
+    "vihitaḥ": "enjoined according to Vedic ritualistic ceremonies",
+    "suhṛdaḥ": "toward relatives and friends",
+    "hi": "indeed",
+    "anubhāvitaḥ": "when they are properly in line",
+    "na": "not",
+    "teṣu": "in them",
+    "kliśyamāneṣu": "if they are actually in any difficulty",
+    "arthāya": "for any purpose",
+    "kalpate": "does become so"
+  },
+  "translation": "When one's friends and relatives are properly situated, one's religion, economic development and sense gratification, as described in the Vedic literatures, are beneficial. Otherwise, if one's friends and relatives are in distress, these three cannot offer any happiness.",
+  "purport_paragraphs": [
+    "Vasudeva regretfully informed Nanda Mahārāja that although he had his wife and children, he could not properly discharge his duty of maintaining them and was therefore unhappy."
+  ],
+  "purport_full": "Vasudeva regretfully informed Nanda Mahārāja that although he had his wife and children, he could not properly discharge his duty of maintaining them and was therefore unhappy.",
+  "tier": 1
+}

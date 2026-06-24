@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_22_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.22.1",
+  "canto": 9,
+  "chapter": 22,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-śuka uvāca\nmitrāyuś ca divodāsāc\ncyavanas tat-suto nṛpa\nsudāsaḥ sahadevo 'tha\nsomako jantu-janmakṛt",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *mitrāyuḥ*—Mitrāyu; *ca*—and; *divodāsāt*—was born from Divodāsa; *cyavanaḥ*—Cyavana; *tat-sutaḥ*—the son of Mitrāyu; *nṛpa*—O King; *sudāsaḥ*—Sudāsa; *sahadevaḥ*—Sahadeva; *atha*—thereafter; *somakaḥ*—Somaka; *jantu-janma-kṛt*—the father of Jantu.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "mitrāyuḥ": "Mitrāyu",
+    "ca": "and",
+    "divodāsāt": "was born from Divodāsa",
+    "cyavanaḥ": "Cyavana",
+    "tat-sutaḥ": "the son of Mitrāyu",
+    "nṛpa": "O King",
+    "sudāsaḥ": "Sudāsa",
+    "sahadevaḥ": "Sahadeva",
+    "atha": "thereafter",
+    "somakaḥ": "Somaka",
+    "jantu-janma-kṛt": "the father of Jantu"
+  },
+  "translation": "Śukadeva Gosvāmī said: O King, the son of Divodāsa was Mitrāyu, and from Mitrāyu came four sons, named Cyavana, Sudāsa, Sahadeva and Somaka. Somaka was the father of Jantu.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_10_027",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.10.27",
+  "canto": 3,
+  "chapter": 10,
+  "verse_num": 27,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "vaikṛtās traya evaite\ndeva-sargaś ca sattama\nvaikārikas tu yaḥ proktaḥ\nkaumāras tūbhayātmakaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vaikṛtāḥ*—creations of Brahmā; *trayaḥ*—three kinds; *eva*—certainly; *ete*—all these; *deva-sargaḥ*—appearance of the demigods; *ca*—also; *sattama*—O good Vidura; *vaikārikaḥ*—creation of demigods by nature; *tu*—but; *yaḥ*—which; *proktaḥ*—described before; *kaumāraḥ*—the four Kumāras; *tu*—but; *ubhaya-ātmakaḥ*—both ways (namely *vaikṛta* and *prākṛta*).",
+  "synonyms": {
+    "vaikṛtāḥ": "creations of Brahmā",
+    "trayaḥ": "three kinds",
+    "eva": "certainly",
+    "ete": "all these",
+    "deva-sargaḥ": "appearance of the demigods",
+    "ca": "also",
+    "sattama": "O good Vidura",
+    "vaikārikaḥ": "creation of demigods by nature",
+    "tu": "but",
+    "yaḥ": "which",
+    "proktaḥ": "described before",
+    "kaumāraḥ": "the four Kumāras",
+    "ubhaya-ātmakaḥ": "both ways (namely *vaikṛta* and *prākṛta*)"
+  },
+  "translation": "O good Vidura, these last three creations and the creation of demigods (the tenth creation) are vaikṛta creations, which are different from the previously described prākṛta (natural) creations. The appearance of the Kumāras is both.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

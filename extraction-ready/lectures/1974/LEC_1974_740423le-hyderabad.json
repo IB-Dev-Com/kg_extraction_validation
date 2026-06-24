@@ -1,0 +1,25 @@
+{
+  "lecture_id": "LEC_1974_740423le-hyderabad",
+  "content_type": "lecture",
+  "lecture_type": "Lecture",
+  "title": "Lecture (Hindi)",
+  "date_raw": "April 23rd 1974",
+  "year": 1974,
+  "location": "Hyderabad",
+  "audio_file": "740423LE-HYDERABAD.mp3",
+  "source_filename": "740423le-hyderabad.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/lectures-and-conversations/1974/740423le-hyderabad.md",
+  "content_text": "[Audio only. This recording has no written transcript; the class was given in Hindi.]",
+  "segments": [
+    {
+      "segment_num": 1,
+      "text": "[Audio only. This recording has no written transcript; the class was given in Hindi.]",
+      "word_count": 14
+    }
+  ],
+  "total_word_count": 14,
+  "segment_count": 1,
+  "tier": 2,
+  "authority_code": "P0B",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

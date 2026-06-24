@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_01_004",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.1.4",
+  "canto": 9,
+  "chapter": 1,
+  "verse_num": 4,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "teṣāṁ vaṁśaṁ pṛthag brahman\nvaṁśānucaritāni ca\nkīrtayasva mahā-bhāga\nnityaṁ śuśrūṣatāṁ hi naḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*teṣām*—of all those kings; *vaṁśam*—the dynasties; *pṛthak*—separately; *brahman*—O great *brāhmaṇa* (Śukadeva Gosvāmī); *vaṁśa-anucaritāni ca*—and their dynasties and characteristics; *kīrtayasva*—kindly describe; *mahā-bhāga*—O greatly fortunate one; *nityam*—eternally; *śuśrūṣatām*—who are engaged in your service; *hi*—indeed; *naḥ*—of ourselves.",
+  "synonyms": {
+    "teṣām": "of all those kings",
+    "vaṁśam": "the dynasties",
+    "pṛthak": "separately",
+    "brahman": "O great *brāhmaṇa* (Śukadeva Gosvāmī)",
+    "vaṁśa-anucaritāni ca": "and their dynasties and characteristics",
+    "kīrtayasva": "kindly describe",
+    "mahā-bhāga": "O greatly fortunate one",
+    "nityam": "eternally",
+    "śuśrūṣatām": "who are engaged in your service",
+    "hi": "indeed",
+    "naḥ": "of ourselves"
+  },
+  "translation": "O greatly fortunate Śukadeva Gosvāmī, O great brāhmaṇa, kindly describe to us separately the dynasties and characteristics of all those kings, for we are always eager to hear such topics from you.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,16 @@
+{
+  "letter_id": "LET_1969_0420",
+  "content_type": "letter",
+  "year": 1969,
+  "date_raw": "December 20th 1969",
+  "location": "London",
+  "recipient": "Manager of Lloyds Bank",
+  "recipient_raw": "Letter to Manager of Lloyds Bank",
+  "letter_text": "Manager LLOYDS BANK LTD(Long Acre Branch)83084 Long Acre London, WC 2\n\nDear Sir,\n\nWith further reference to your letter JC/RB, dated November 24, 1969, and my reply dated November 27, 1969, I beg to inform you that I am leaving London tomorrow. Therefore I authorize Mr. Michael Grant to take delivery of the parcels due to arrive here, and the passbook is left here with him. You can debit the charges to my account. Sincerely,\n\nA.C. Bhaktivedanta Swami  \nACBS/pdb",
+  "word_count": 79,
+  "source_filename": "1969.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/letters/1969.md",
+  "tier": 1,
+  "authority_code": "P0D",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

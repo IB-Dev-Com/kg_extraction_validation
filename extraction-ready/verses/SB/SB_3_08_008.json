@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_3_08_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.8.8",
+  "canto": 3,
+  "chapter": 8,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "sāṅkhyāyanaḥ pāramahaṁsya-mukhyo\nvivakṣamāṇo bhagavad-vibhūtīḥ\njagāda so 'smad-gurave 'nvitāya\nparāśarāyātha bṛhaspateś ca",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sāṅkhyāyanaḥ*—the great sage Sāṅkhyāyana; *pāramahaṁsya-mukhyaḥ*—the chief of all transcendentalists; *vivakṣamāṇaḥ*—while reciting; *bhagavat-vibhūtīḥ*—the glories of the Lord; *jagāda*—explained; *saḥ*—he; *asmat*—of me; *gurave*—unto the spiritual master; *anvitāya*—followed; *parāśarāya*—unto the sage Parāśara; *atha bṛhaspateḥ ca*—also to Bṛhaspati.",
+  "synonyms": {
+    "sāṅkhyāyanaḥ": "the great sage Sāṅkhyāyana",
+    "pāramahaṁsya-mukhyaḥ": "the chief of all transcendentalists",
+    "vivakṣamāṇaḥ": "while reciting",
+    "bhagavat-vibhūtīḥ": "the glories of the Lord",
+    "jagāda": "explained",
+    "saḥ": "he",
+    "asmat": "of me",
+    "gurave": "unto the spiritual master",
+    "anvitāya": "followed",
+    "parāśarāya": "unto the sage Parāśara",
+    "atha bṛhaspateḥ ca": "also to Bṛhaspati"
+  },
+  "translation": "The great sage Sāṅkhyāyana was the chief amongst the transcendentalists, and when he was describing the glories of the Lord in terms of Śrīmad-Bhāgavatam, it so happened that my spiritual master, Parāśara, and Bṛhaspati both heard him.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

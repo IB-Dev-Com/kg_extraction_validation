@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_13_004",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.13.4",
+  "canto": 9,
+  "chapter": 13,
+  "verse_num": 4,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śiṣya-vyatikramaṁ vīkṣya\ntaṁ nirvartyāgato guruḥ\naśapat patatād deho\nnimeḥ paṇḍita-māninaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śiṣya-vyatikramam*—the disciple's deviation from the order of the *guru*; *vīkṣya*—observing; *tam*—the performance of *yajña* by Indra; *nirvartya*—after finishing; *āgataḥ*—when he returned; *guruḥ*—Vasiṣṭha Muni; *aśapat*—he cursed Nimi Mahārāja; *patatāt*—may it fall down; *dehaḥ*—the material body; *nimeḥ*—of Mahārāja Nimi; *paṇḍita-māninaḥ*—who considers himself so learned (as to disobey the order of his spiritual master).",
+  "synonyms": {
+    "śiṣya-vyatikramam": "the disciple's deviation from the order of the *guru*",
+    "vīkṣya": "observing",
+    "tam": "the performance of *yajña* by Indra",
+    "nirvartya": "after finishing",
+    "āgataḥ": "when he returned",
+    "guruḥ": "Vasiṣṭha Muni",
+    "aśapat": "he cursed Nimi Mahārāja",
+    "patatāt": "may it fall down",
+    "dehaḥ": "the material body",
+    "nimeḥ": "of Mahārāja Nimi",
+    "paṇḍita-māninaḥ": "who considers himself so learned (as to disobey the order of his spiritual master)"
+  },
+  "translation": "After completing the sacrificial performance for King Indra, the spiritual master Vasiṣṭha returned and found that his disciple Mahārāja Nimi had disobeyed his instructions. Thus Vasiṣṭha cursed him, saying, \"May the material body of Nimi, who considers himself learned, immediately fall.\"",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

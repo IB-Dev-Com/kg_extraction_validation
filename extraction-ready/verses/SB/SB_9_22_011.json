@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_22_011",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.22.11",
+  "canto": 9,
+  "chapter": 22,
+  "verse_num": 11,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tataś cākrodhanas tasmād\ndevātithir amuṣya ca\nṛkṣas tasya dilīpo 'bhūt\npratīpas tasya cātmajaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tataḥ*—from him (Ayutāyu); *ca*—and; *akrodhanaḥ*—a son named Akrodhana; *tasmāt*—from him (Akrodhana); *devātithiḥ*—a son named Devātithi; *amuṣya*—of him (Devātithi); *ca*—also; *ṛkṣaḥ*—Ṛkṣa; *tasya*—of him (Ṛkṣa); *dilīpaḥ*—a son named Dilīpa; *abhūt*—was born; *pratīpaḥ*—Pratīpa; *tasya*—of him (Dilīpa); *ca*—and; *ātma-jaḥ*—the son.",
+  "synonyms": {
+    "tataḥ": "from him (Ayutāyu)",
+    "ca": "and",
+    "akrodhanaḥ": "a son named Akrodhana",
+    "tasmāt": "from him (Akrodhana)",
+    "devātithiḥ": "a son named Devātithi",
+    "amuṣya": "of him (Devātithi)",
+    "ṛkṣaḥ": "Ṛkṣa",
+    "tasya": "of him (Dilīpa)",
+    "dilīpaḥ": "a son named Dilīpa",
+    "abhūt": "was born",
+    "pratīpaḥ": "Pratīpa",
+    "ātma-jaḥ": "the son"
+  },
+  "translation": "From Ayutāyu came a son named Akrodhana, and his son was Devātithi. The son of Devātithi was Ṛkṣa, the son of Ṛkṣa was Dilīpa, and the son of Dilīpa was Pratīpa.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

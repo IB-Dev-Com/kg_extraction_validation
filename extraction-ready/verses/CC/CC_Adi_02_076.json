@@ -1,0 +1,31 @@
+{
+  "verse_id": "CC_Adi_02_076",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 2.76",
+  "lila": "Adi",
+  "chapter": 2,
+  "verse_num": 76,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "'vidheya' kahiye tāre, ye vastu ajñāta\n'anuvāda' kahi tāre, yei haya jñāta",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vidheya*—the predicate; *kahiye*—I say; *tāre*—to him; *ye*—that; *vastu*—thing; *ajñāta*—unknown; *anuvāda*—the subject; *kahi*—I say; *tāre*—to him; *yei*—that which; *haya*—is; *jñāta*—known.",
+  "synonyms": {
+    "vidheya": "the predicate",
+    "kahiye": "I say",
+    "tāre": "to him",
+    "ye": "that",
+    "vastu": "thing",
+    "ajñāta": "unknown",
+    "anuvāda": "the subject",
+    "kahi": "I say",
+    "yei": "that which",
+    "haya": "is",
+    "jñāta": "known"
+  },
+  "translation": "\"The predicate of a sentence is what is unknown to the reader, whereas the subject is what is known to him.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

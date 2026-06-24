@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_04_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.4.10",
+  "canto": 9,
+  "chapter": 4,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "yat te pitāvadad dharmaṁ\ntvaṁ ca satyaṁ prabhāṣase\ndadāmi te mantra-dṛśo\njñānaṁ brahma sanātanam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yat*—whatever; *te*—your; *pitā*—father; *avadat*—explained; *dharmam*—truth; *tvam ca*—you also; *satyam*—truth; *prabhāṣase*—are speaking; *dadāmi*—I shall give; *te*—unto you; *mantra-dṛśaḥ*—who know the science of *mantra*; *jñānam*—knowledge; *brahma*—transcendental; *sanātanam*—eternal.",
+  "synonyms": {
+    "yat": "whatever",
+    "te": "unto you",
+    "pitā": "father",
+    "avadat": "explained",
+    "dharmam": "truth",
+    "tvam ca": "you also",
+    "satyam": "truth",
+    "prabhāṣase": "are speaking",
+    "dadāmi": "I shall give",
+    "mantra-dṛśaḥ": "who know the science of *mantra*",
+    "jñānam": "knowledge",
+    "brahma": "transcendental",
+    "sanātanam": "eternal"
+  },
+  "translation": "Lord Śiva said: Whatever your father has said is the truth, and you also are speaking the same truth. Therefore, I, who know the Vedic mantras, shall explain transcendental knowledge to you.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

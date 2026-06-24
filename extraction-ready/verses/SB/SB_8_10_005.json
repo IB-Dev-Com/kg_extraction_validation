@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_8_10_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.10.5",
+  "canto": 8,
+  "chapter": 10,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "tatra daivāsuro nāma\nraṇaḥ parama-dāruṇaḥ\nrodhasy udanvato rājaṁs\ntumulo roma-harṣaṇaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tatra*—there (at the beach of the ocean of milk); *daiva*—the demigods; *asuraḥ*—the demons; *nāma*—as they are celebrated; *raṇaḥ*—fighting; *parama*—very much; *dāruṇaḥ*—fierce; *rodhasi*—on the beach of the sea; *udanvataḥ*—of the ocean of milk; *rājan*—O King; *tumulaḥ*—tumultuous; *roma-harṣaṇaḥ*—hair standing on the body.",
+  "synonyms": {
+    "tatra": "there (at the beach of the ocean of milk)",
+    "daiva": "the demigods",
+    "asuraḥ": "the demons",
+    "nāma": "as they are celebrated",
+    "raṇaḥ": "fighting",
+    "parama": "very much",
+    "dāruṇaḥ": "fierce",
+    "rodhasi": "on the beach of the sea",
+    "udanvataḥ": "of the ocean of milk",
+    "rājan": "O King",
+    "tumulaḥ": "tumultuous",
+    "roma-harṣaṇaḥ": "hair standing on the body"
+  },
+  "translation": "O King, a fierce battle on the beach of the ocean of milk ensued between the demigods and the demons. The fighting was so terrible that simply hearing about it would make the hair on one's body stand on end.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

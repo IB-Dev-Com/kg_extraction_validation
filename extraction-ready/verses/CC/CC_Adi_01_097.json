@@ -1,0 +1,30 @@
+{
+  "verse_id": "CC_Adi_01_097",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 1.97",
+  "lila": "Adi",
+  "chapter": 1,
+  "verse_num": 97,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "sūrya candra bāhirera tamaḥ se vināśe\nbahir-vastu ghaṭa-paṭa-ādi se prakāśe",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sūrya*—the sun; *candra*—the moon; *bāhirera*—of the external world; *tamaḥ*—darkness; *se*—they; *vināśe*—destroy; *bahiḥ-vastu*—external things; *ghaṭa*—waterpots; *paṭa-ādi*—plates, etc.; *se*—they; *prakāśe*—reveal.",
+  "synonyms": {
+    "sūrya": "the sun",
+    "candra": "the moon",
+    "bāhirera": "of the external world",
+    "tamaḥ": "darkness",
+    "se": "they",
+    "vināśe": "destroy",
+    "bahiḥ-vastu": "external things",
+    "ghaṭa": "waterpots",
+    "paṭa-ādi": "plates, etc",
+    "prakāśe": "reveal"
+  },
+  "translation": "The sun and moon dissipate the darkness of the external world and thus reveal external material objects like pots and plates.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

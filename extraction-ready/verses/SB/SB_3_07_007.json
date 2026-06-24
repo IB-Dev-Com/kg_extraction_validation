@@ -1,0 +1,36 @@
+{
+  "verse_id": "SB_3_07_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.7.7",
+  "canto": 3,
+  "chapter": 7,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "etasmin me mano vidvan\nkhidyate 'jñāna-saṅkaṭe\ntan naḥ parāṇuda vibho\nkaśmalaṁ mānasaṁ mahat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*etasmin*—in this; *me*—my; *manaḥ*—mind; *vidvan*—O learned one; *khidyate*—is troubling; *ajñāna*—nescience; *saṅkaṭe*—in distress; *tat*—therefore; *naḥ*—my; *parāṇuda*—clear up; *vibho*—O great one; *kaśmalam*—illusion; *mānasam*—relating to the mind; *mahat*—great.",
+  "synonyms": {
+    "etasmin": "in this",
+    "me": "my",
+    "manaḥ": "mind",
+    "vidvan": "O learned one",
+    "khidyate": "is troubling",
+    "ajñāna": "nescience",
+    "saṅkaṭe": "in distress",
+    "tat": "therefore",
+    "naḥ": "my",
+    "parāṇuda": "clear up",
+    "vibho": "O great one",
+    "kaśmalam": "illusion",
+    "mānasam": "relating to the mind",
+    "mahat": "great"
+  },
+  "translation": "O great and learned one, my mind is greatly illusioned by the distress of this nescience, and I therefore request you to clear it up.",
+  "purport_paragraphs": [
+    "Such mental bewilderment as represented here by Vidura takes place for some living entities, but not for everyone, for if everyone wert bewildered there would be no possibility of a solution by higher personalities."
+  ],
+  "purport_full": "Such mental bewilderment as represented here by Vidura takes place for some living entities, but not for everyone, for if everyone wert bewildered there would be no possibility of a solution by higher personalities.",
+  "tier": 1
+}

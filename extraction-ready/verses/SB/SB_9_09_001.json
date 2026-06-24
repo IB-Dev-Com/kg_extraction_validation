@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_09_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.9.1",
+  "canto": 9,
+  "chapter": 9,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-śuka uvāca\naṁśumāṁś ca tapas tepe\ngaṅgānayana-kāmyayā\nkālaṁ mahāntaṁ nāśaknot\ntataḥ kālena saṁsthitaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *aṁśumān*—the king named Aṁśumān; *ca*—also; *tapaḥ tepe*—executed austerity; *gaṅgā*—the Ganges; *ānayana-kāmyayā*—with a desire to bring the Ganges to this material world to deliver his forefathers; *kālam*—time; *mahāntam*—for a long duration; *na*—not; *aśaknot*—was successful; *tataḥ*—thereafter; *kālena*—in due course of time; *saṁsthitaḥ*—died.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "aṁśumān": "the king named Aṁśumān",
+    "ca": "also",
+    "tapaḥ tepe": "executed austerity",
+    "gaṅgā": "the Ganges",
+    "ānayana-kāmyayā": "with a desire to bring the Ganges to this material world to deliver his forefathers",
+    "kālam": "time",
+    "mahāntam": "for a long duration",
+    "na": "not",
+    "aśaknot": "was successful",
+    "tataḥ": "thereafter",
+    "kālena": "in due course of time",
+    "saṁsthitaḥ": "died"
+  },
+  "translation": "Śukadeva Gosvāmī continued: King Aṁśumān, like his grandfather, performed austerities for a very long time. Nonetheless, he could not bring the Ganges to this material world, and thereafter, in due course of time, he died.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_11_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.11.10",
+  "canto": 9,
+  "chapter": 11,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "iti lokād bahu-mukhād\ndurārādhyād asaṁvidaḥ\npatyā bhītena sā tyaktā\nprāptā prācetasāśramam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*iti*—thus; *lokāt*—from persons; *bahu-mukhāt*—who can talk nonsensically in various ways; *durārādhyāt*—whom it is very difficult to stop; *asaṁvidaḥ*—who are without full knowledge; *patyā*—by the husband; *bhītena*—being afraid; *sā*—mother Sītā; *tyaktā*—was abandoned; *prāptā*—went; *prācetasa-āśramam*—to the hermitage of Prācetasa (Vālmīki Muni).",
+  "synonyms": {
+    "iti": "thus",
+    "lokāt": "from persons",
+    "bahu-mukhāt": "who can talk nonsensically in various ways",
+    "durārādhyāt": "whom it is very difficult to stop",
+    "asaṁvidaḥ": "who are without full knowledge",
+    "patyā": "by the husband",
+    "bhītena": "being afraid",
+    "sā": "mother Sītā",
+    "tyaktā": "was abandoned",
+    "prāptā": "went",
+    "prācetasa-āśramam": "to the hermitage of Prācetasa (Vālmīki Muni)"
+  },
+  "translation": "Śukadeva Gosvāmī said: Men with a poor fund of knowledge and a heinous character speak nonsensically. Fearing such rascals, Lord Rāmacandra abandoned His wife, Sītādevī, although she was pregnant. Thus Sītādevī went to the āśrama of Vālmīki Muni.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

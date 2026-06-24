@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_4_15_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.15.19",
+  "canto": 4,
+  "chapter": 15,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "nāṭyaṁ sugītaṁ vāditram\nantardhānaṁ ca khecarāḥ\nṛṣayaś cāśiṣaḥ satyāḥ\nsamudraḥ śaṅkham ātmajam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*nāṭyam*—the art of drama; *su-gītam*—the art of singing sweet songs; *vāditram*—the art of playing musical instruments; *antardhānam*—the art of disappearing; *ca*—also; *khe-carāḥ*—demigods traveling in outer space; *ṛṣayaḥ*—the great sages; *ca*—also; *āśiṣaḥ*—blessings; *satyāḥ*—infallible; *samudraḥ*—the demigod of the ocean; *śaṅkham*—conchshell; *ātma-jam*—produced from himself.",
+  "synonyms": {
+    "nāṭyam": "the art of drama",
+    "su-gītam": "the art of singing sweet songs",
+    "vāditram": "the art of playing musical instruments",
+    "antardhānam": "the art of disappearing",
+    "ca": "also",
+    "khe-carāḥ": "demigods traveling in outer space",
+    "ṛṣayaḥ": "the great sages",
+    "āśiṣaḥ": "blessings",
+    "satyāḥ": "infallible",
+    "samudraḥ": "the demigod of the ocean",
+    "śaṅkham": "conchshell",
+    "ātma-jam": "produced from himself"
+  },
+  "translation": "The demigods who always travel in outer space gave King Pṛthu the arts to perform dramas, sing songs, play musical instruments and disappear at his will. The great sages also offered him infallible blessings. The ocean offered him a conchshell produced from the ocean.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

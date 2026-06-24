@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_1_14_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.14.19",
+  "canto": 1,
+  "chapter": 14,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "na pibanti stanaṁ vatsā\nna duhyanti ca mātaraḥ\nrudanty aśru-mukhā gāvo\nna hṛṣyanty ṛṣabhā vraje",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—does not; *pibanti*—suck; *stanam*—breast; *vatsāḥ*—the calves; *na*—do not; *duhyanti*—allow milking; *ca*—also; *mātaraḥ*—the cows; *rudanti*—crying; *aśru-mukhāḥ*—with a tearful face; *gāvaḥ*—the cows; *na*—do not; *hṛṣyanti*—take pleasure; *ṛṣabhāḥ*—the bulls; *vraje*—in the pasturing ground.",
+  "synonyms": {
+    "na": "do not",
+    "pibanti": "suck",
+    "stanam": "breast",
+    "vatsāḥ": "the calves",
+    "duhyanti": "allow milking",
+    "ca": "also",
+    "mātaraḥ": "the cows",
+    "rudanti": "crying",
+    "aśru-mukhāḥ": "with a tearful face",
+    "gāvaḥ": "the cows",
+    "hṛṣyanti": "take pleasure",
+    "ṛṣabhāḥ": "the bulls",
+    "vraje": "in the pasturing ground"
+  },
+  "translation": "The calves do not suck the teats of the cows, nor do the cows give milk. They are standing, crying, tears in their eyes, and the bulls take no pleasure in the pasturing grounds.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,25 @@
+{
+  "lecture_id": "LEC_1976_760322r1may",
+  "content_type": "conversation",
+  "lecture_type": "Conversation",
+  "title": "Room Conversation (Bengali)",
+  "date_raw": "March 22nd 1976",
+  "year": 1976,
+  "location": "Mayapur",
+  "audio_file": "760322R1-MAYAPUR-Bengali-mono.mp3",
+  "source_filename": "760322r1may.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/lectures-and-conversations/1976/760322r1may.md",
+  "content_text": "[Audio only. This recording is in Bengali and has no written transcript.]",
+  "segments": [
+    {
+      "segment_num": 1,
+      "text": "[Audio only. This recording is in Bengali and has no written transcript.]",
+      "word_count": 12
+    }
+  ],
+  "total_word_count": 12,
+  "segment_count": 1,
+  "tier": 2,
+  "authority_code": "P0C",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

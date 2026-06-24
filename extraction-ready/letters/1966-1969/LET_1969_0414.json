@@ -1,0 +1,16 @@
+{
+  "letter_id": "LET_1969_0414",
+  "content_type": "letter",
+  "year": 1969,
+  "date_raw": "December 6th 1969",
+  "location": "London",
+  "recipient": "Manager of First National City Bank",
+  "recipient_raw": "Letter to Manager of First National City Bank",
+  "letter_text": "Manager FIRST NATIONAL CITY BANK686 Broadway (near Great Jones Street)New York, NY 10012USA\n\nDear Sir:\n\nRE: ACCOUNT #0400688633I beg to thank you for returning the new passbook, but you have not sent me any deposit slips. I am sending herewith as follows: one cashiers check (#6-6652) from FIRST NATIONAL BANK OF WASHINGTON for forty dollars ($40.00), and one check (#18) from BANK OF MC MECHAN for fifteen dollars ($15.00) for depositing in my account. Please acknowledge receipt and send some deposit slips by return mail. Yours truly,\n\nA.C. Bhaktivedanta Swami  \nACBS:pdb",
+  "word_count": 91,
+  "source_filename": "1969.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/letters/1969.md",
+  "tier": 1,
+  "authority_code": "P0D",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

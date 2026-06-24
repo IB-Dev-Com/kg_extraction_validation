@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_12_009",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.9",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 9,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "ete hīkṣvāku-bhūpālā\natītāḥ śṛṇv anāgatān\nbṛhadbalasya bhavitā\nputro nāmnā bṛhadraṇaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ete*—all of them; *hi*—indeed; *ikṣvāku-bhūpālāḥ*—kings in the dynasty of Ikṣvāku; *atītāḥ*—all of them are dead and gone; *śṛṇu*—just hear; *anāgatān*—those who will come in the future; *bṛhadbalasya*—of Bṛhadbala; *bhavitā*—there will be; *putraḥ*—a son; *nāmnā*—by the name; *bṛhadraṇaḥ*—Bṛhadraṇa.",
+  "synonyms": {
+    "ete": "all of them",
+    "hi": "indeed",
+    "ikṣvāku-bhūpālāḥ": "kings in the dynasty of Ikṣvāku",
+    "atītāḥ": "all of them are dead and gone",
+    "śṛṇu": "just hear",
+    "anāgatān": "those who will come in the future",
+    "bṛhadbalasya": "of Bṛhadbala",
+    "bhavitā": "there will be",
+    "putraḥ": "a son",
+    "nāmnā": "by the name",
+    "bṛhadraṇaḥ": "Bṛhadraṇa"
+  },
+  "translation": "All these kings in the dynasty of Ikṣvāku have passed away. Now please listen as I describe the kings who will be born in the future. From Bṛhadbala will come Bṛhadraṇa.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

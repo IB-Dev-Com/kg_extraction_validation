@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_8_02_020",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.2.20",
+  "canto": 8,
+  "chapter": 2,
+  "verse_num": 20,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "tatraikadā tad-giri-kānanāśrayaḥ\nkareṇubhir vāraṇa-yūtha-paś caran\nsakaṇṭakaṁ kīcaka-veṇu-vetravad\nviśāla-gulmaṁ prarujan vanaspatīn",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tatra*—therein; *ekadā*—once upon a time; *tat-giri*—of that mountain (Trikūṭa); *kānana-āśrayaḥ*—who lives in the forest; *kareṇubhiḥ*—accompanied by female elephants; *vāraṇa-yūtha-paḥ*—the leader of the elephants; *caran*—while wandering (toward the lake); *sa-kaṇṭakam*—a place full of thorns; *kīcaka-veṇu-vetra-vat*—with plants and creepers of different names; *viśāla-gulmam*—many thickets; *prarujan*—breaking; *vanaḥ-patīn*—trees and plants.",
+  "synonyms": {
+    "tatra": "therein",
+    "ekadā": "once upon a time",
+    "tat-giri": "of that mountain (Trikūṭa)",
+    "kānana-āśrayaḥ": "who lives in the forest",
+    "kareṇubhiḥ": "accompanied by female elephants",
+    "vāraṇa-yūtha-paḥ": "the leader of the elephants",
+    "caran": "while wandering (toward the lake)",
+    "sa-kaṇṭakam": "a place full of thorns",
+    "kīcaka-veṇu-vetra-vat": "with plants and creepers of different names",
+    "viśāla-gulmam": "many thickets",
+    "prarujan": "breaking",
+    "vanaḥ-patīn": "trees and plants"
+  },
+  "translation": "The leader of the elephants who lived in the forest of the mountain Trikūṭa once wandered toward the lake with his female elephants. He broke many plants, creepers, thickets and trees, not caring for their piercing thorns.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

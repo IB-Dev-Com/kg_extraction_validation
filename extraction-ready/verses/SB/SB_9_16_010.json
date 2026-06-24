@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_16_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.16.10",
+  "canto": 9,
+  "chapter": 16,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "ekadāśramato rāme\nsabhrātari vanaṁ gate\nvairaṁ siṣādhayiṣavo\nlabdha-cchidrā upāgaman",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ekadā*—once upon a time; *āśramataḥ*—from the *āśrama* of Jamadagni; *rāme*—when Lord Paraśurāma; *sa-bhrātari*—with his brothers; *vanam*—into the forest; *gate*—having gone; *vairam*—revenge for past enmity; *siṣādhayiṣavaḥ*—desiring to fulfill; *labdha-chidrāḥ*—taking the opportunity; *upāgaman*—they came near the residence of Jamadagni.",
+  "synonyms": {
+    "ekadā": "once upon a time",
+    "āśramataḥ": "from the *āśrama* of Jamadagni",
+    "rāme": "when Lord Paraśurāma",
+    "sa-bhrātari": "with his brothers",
+    "vanam": "into the forest",
+    "gate": "having gone",
+    "vairam": "revenge for past enmity",
+    "siṣādhayiṣavaḥ": "desiring to fulfill",
+    "labdha-chidrāḥ": "taking the opportunity",
+    "upāgaman": "they came near the residence of Jamadagni"
+  },
+  "translation": "Once when Paraśurāma left the āśrama for the forest with Vasumān and his other brothers, the sons of Kārtavīryārjuna took the opportunity to approach Jamadagni's residence to seek vengeance for their grudge.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

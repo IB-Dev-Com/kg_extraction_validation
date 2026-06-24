@@ -1,0 +1,29 @@
+{
+  "verse_id": "CC_Adi_05_080",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 5.80",
+  "lila": "Adi",
+  "chapter": 5,
+  "verse_num": 80,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "sei puruṣa sṛṣṭi-sthiti-pralayera kartā\nnānā avatāra kare, jagatera bhartā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sei*—that; *puruṣa*—the Personality of Godhead; *sṛṣṭi-sthiti-pralayera*—of creation, maintenance and annihilation; *kartā*—creator; *nānā*—various; *avatāra*—incarnations; *kare*—makes; *jagatera*—of the material world; *bhartā*—maintainer.",
+  "synonyms": {
+    "sei": "that",
+    "puruṣa": "the Personality of Godhead",
+    "sṛṣṭi-sthiti-pralayera": "of creation, maintenance and annihilation",
+    "kartā": "creator",
+    "nānā": "various",
+    "avatāra": "incarnations",
+    "kare": "makes",
+    "jagatera": "of the material world",
+    "bhartā": "maintainer"
+  },
+  "translation": "That puruṣa [Kṣīrodakaśāyī Viṣṇu] is the performer of creation, maintenance and destruction. He manifests Himself in many incarnations, for He is the maintainer of the world.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

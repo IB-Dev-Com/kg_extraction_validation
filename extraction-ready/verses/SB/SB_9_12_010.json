@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_12_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.10",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "ūrukriyaḥ sutas tasya\nvatsavṛddho bhaviṣyati\nprativyomas tato bhānur\ndivāko vāhinī-patiḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ūrukriyaḥ*—Ūrukriya; *sutaḥ*—son; *tasya*—of Ūrukriya; *vatsavṛddhaḥ*—Vatsavṛddha; *bhaviṣyati*—will take birth; *prativyomaḥ*—Prativyoma; *tataḥ*—from Vatsavṛddha; *bhānuḥ*—(from Prativyoma) a son named Bhānu; *divākaḥ*—from Bhānu a son named Divāka; *vāhinī-patiḥ*—a great commander of soldiers.",
+  "synonyms": {
+    "ūrukriyaḥ": "Ūrukriya",
+    "sutaḥ": "son",
+    "tasya": "of Ūrukriya",
+    "vatsavṛddhaḥ": "Vatsavṛddha",
+    "bhaviṣyati": "will take birth",
+    "prativyomaḥ": "Prativyoma",
+    "tataḥ": "from Vatsavṛddha",
+    "bhānuḥ": "(from Prativyoma) a son named Bhānu",
+    "divākaḥ": "from Bhānu a son named Divāka",
+    "vāhinī-patiḥ": "a great commander of soldiers"
+  },
+  "translation": "The son of Bṛhadraṇa will be Ūrukriya, who will have a son named Vatsavṛddha. Vatsavṛddha will have a son named Prativyoma, and Prativyoma will have a son named Bhānu, from whom Divāka, a great commander of soldiers, will take birth.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

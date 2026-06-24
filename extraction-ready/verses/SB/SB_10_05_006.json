@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_10_05_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.5.6",
+  "canto": 10,
+  "chapter": 5,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "vrajaḥ sammṛṣṭa-saṁsikta-\ndvārājira-gṛhāntaraḥ\ncitra-dhvaja-patākā-srak-\ncaila-pallava-toraṇaiḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vrajaḥ*—the land occupied by Nanda Mahārāja; *sammṛṣṭa*—very nicely cleaned; *saṁsikta*—very nicely washed; *dvāra*—all the doors or entrances; *ajira*—courtyards; *gṛha-antaraḥ*—everything within the house; *citra*—variegated; *dhvaja*—of festoons; *patākā*—of flags; *srak*—of flower garlands; *caila*—of pieces of cloth; *pallava*—of the leaves of mango trees; *toraṇaiḥ*—(decorated) by gates in different places.",
+  "synonyms": {
+    "vrajaḥ": "the land occupied by Nanda Mahārāja",
+    "sammṛṣṭa": "very nicely cleaned",
+    "saṁsikta": "very nicely washed",
+    "dvāra": "all the doors or entrances",
+    "ajira": "courtyards",
+    "gṛha-antaraḥ": "everything within the house",
+    "citra": "variegated",
+    "dhvaja": "of festoons",
+    "patākā": "of flags",
+    "srak": "of flower garlands",
+    "caila": "of pieces of cloth",
+    "pallava": "of the leaves of mango trees",
+    "toraṇaiḥ": "(decorated) by gates in different places"
+  },
+  "translation": "Vrajapura, the residence of Nanda Mahārāja, was fully decorated with varieties of festoons and flags, and in different places, gates were made with varieties of flower garlands, pieces of cloth, and mango leaves. The courtyards, the gates near the roads, and everything within the rooms of the houses were perfectly swept and washed with water.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

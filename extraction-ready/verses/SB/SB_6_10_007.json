@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_6_10_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.10.7",
+  "canto": 6,
+  "chapter": 10,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "śrī-ṛṣir uvāca\ndharmaṁ vaḥ śrotu-kāmena\nyūyaṁ me pratyudāhṛtāḥ\neṣa vaḥ priyam ātmānaṁ\ntyajantaṁ santyajāmy aham",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-ṛṣiḥ uvāca*—the great saint Dadhīci said; *dharmam*—the principles of religion; *vaḥ*—from you; *śrotu-kāmena*—by the desire to hear; *yūyam*—you; *me*—by me; *pratyudāhṛtāḥ*—replied to the contrary; *eṣaḥ*—this; *vaḥ*—for you; *priyam*—dear; *ātmānam*—body; *tyajantam*—leaving me anyway, today or tomorrow; *santyajāmi*—give up; *aham*—I.",
+  "synonyms": {
+    "śrī-ṛṣiḥ uvāca": "the great saint Dadhīci said",
+    "dharmam": "the principles of religion",
+    "vaḥ": "for you",
+    "śrotu-kāmena": "by the desire to hear",
+    "yūyam": "you",
+    "me": "by me",
+    "pratyudāhṛtāḥ": "replied to the contrary",
+    "eṣaḥ": "this",
+    "priyam": "dear",
+    "ātmānam": "body",
+    "tyajantam": "leaving me anyway, today or tomorrow",
+    "santyajāmi": "give up",
+    "aham": "I"
+  },
+  "translation": "The great sage Dadhīci said: Just to hear from you about religious principles, I refused to offer my body at your request. Now, although my body is extremely dear to me, I must give it up for your better purposes since I know that it will leave me today or tomorrow.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

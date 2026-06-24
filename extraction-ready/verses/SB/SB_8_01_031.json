@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_8_01_031",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.1.31",
+  "canto": 8,
+  "chapter": 1,
+  "verse_num": 31,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "śrī-rājovāca\nbādarāyaṇa etat te\nśrotum icchāmahe vayam\nharir yathā gaja-patiṁ\ngrāha-grastam amūmucat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-rājā uvāca*—King Parīkṣit said; *bādarāyaṇe*—O son of Bādarāyaṇa (Vyāsadeva); *etat*—this; *te*—from you; *śrotum icchāmahe*—desire to hear; *vayam*—we; *hariḥ*—the Lord Hari; *yathā*—the manner in which; *gaja-patim*—the King of the elephants; *grāha-grastam*—when attacked by the crocodile; *amūmucat*—delivered.",
+  "synonyms": {
+    "śrī-rājā uvāca": "King Parīkṣit said",
+    "bādarāyaṇe": "O son of Bādarāyaṇa (Vyāsadeva)",
+    "etat": "this",
+    "te": "from you",
+    "śrotum icchāmahe": "desire to hear",
+    "vayam": "we",
+    "hariḥ": "the Lord Hari",
+    "yathā": "the manner in which",
+    "gaja-patim": "the King of the elephants",
+    "grāha-grastam": "when attacked by the crocodile",
+    "amūmucat": "delivered"
+  },
+  "translation": "King Parīkṣit said: My lord, Bādarāyaṇi, we wish to hear from you in detail how the King of the elephants, when attacked by a crocodile, was delivered by Hari.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

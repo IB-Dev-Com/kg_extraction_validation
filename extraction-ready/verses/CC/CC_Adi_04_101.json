@@ -1,0 +1,29 @@
+{
+  "verse_id": "CC_Adi_04_101",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 4.101",
+  "lila": "Adi",
+  "chapter": 4,
+  "verse_num": 101,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "ṣaṣṭha ślokera artha karite prakāśa\nprathame kahiye sei ślokera ābhāsa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ṣaṣṭha*—sixth; *ślokera*—of the verse; *artha*—meaning; *karite*—to do; *prakāśa*—manifestation; *prathame*—first; *kahiye*—I shall speak; *sei*—that; *ślokera*—of the verse; *ābhāsa*—hint.",
+  "synonyms": {
+    "ṣaṣṭha": "sixth",
+    "ślokera": "of the verse",
+    "artha": "meaning",
+    "karite": "to do",
+    "prakāśa": "manifestation",
+    "prathame": "first",
+    "kahiye": "I shall speak",
+    "sei": "that",
+    "ābhāsa": "hint"
+  },
+  "translation": "To explain the sixth verse, I shall first give a hint of its meaning.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

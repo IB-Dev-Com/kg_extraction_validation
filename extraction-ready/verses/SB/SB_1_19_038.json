@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_1_19_038",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.19.38",
+  "canto": 1,
+  "chapter": 19,
+  "verse_num": 38,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "yac chrotavyam atho japyaṁ\nyat kartavyaṁ nṛbhiḥ prabho\nsmartavyaṁ bhajanīyaṁ vā\nbrūhi yad vā viparyayam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yat*—whatever; *śrotavyam*—worth hearing; *atho*—thereof; *japyam*—chanted; *yat*—what also; *kartavyam*—executed; *nṛbhiḥ*—by the people in general; *prabho*—O master; *smartavyam*—that which is remembered; *bhajanīyam*—worshipable; *vā*—either; *brūhi*—please explain; *yad vā*—what it may be; *viparyayam*—against the principle.",
+  "synonyms": {
+    "yat": "what also",
+    "śrotavyam": "worth hearing",
+    "atho": "thereof",
+    "japyam": "chanted",
+    "kartavyam": "executed",
+    "nṛbhiḥ": "by the people in general",
+    "prabho": "O master",
+    "smartavyam": "that which is remembered",
+    "bhajanīyam": "worshipable",
+    "vā": "either",
+    "brūhi": "please explain",
+    "yad vā": "what it may be",
+    "viparyayam": "against the principle"
+  },
+  "translation": "Please let me know what a man should hear, chant, remember and worship, and also what he should not do. Please explain all this to me.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

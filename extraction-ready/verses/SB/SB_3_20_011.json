@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_3_20_011",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.20.11",
+  "canto": 3,
+  "chapter": 20,
+  "verse_num": 11,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "sa-dvitīyāḥ kim asṛjan\nsvatantrā uta karmasu\nāho svit saṁhatāḥ sarva\nidaṁ sma samakalpayan",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sa-dvitīyāḥ*—with their wives; *kim*—whether; *asṛjan*—created; *sva-tantrāḥ*—remaining independent; *uta*—or; *karmasu*—in their actions; *āho svit*—or else; *saṁhatāḥ*—jointly; *sarve*—all the Prajāpatis; *idam*—this; *sma samakalpayan*—produced.",
+  "synonyms": {
+    "sa-dvitīyāḥ": "with their wives",
+    "kim": "whether",
+    "asṛjan": "created",
+    "sva-tantrāḥ": "remaining independent",
+    "uta": "or",
+    "karmasu": "in their actions",
+    "āho svit": "or else",
+    "saṁhatāḥ": "jointly",
+    "sarve": "all the Prajāpatis",
+    "idam": "this",
+    "sma samakalpayan": "produced"
+  },
+  "translation": "Did they evolve the creation in conjunction with their respective wives, did they remain independent in their action, or did they all jointly produce it?",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

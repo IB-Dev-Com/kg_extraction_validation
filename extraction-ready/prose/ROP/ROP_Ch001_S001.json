@@ -1,0 +1,28 @@
+{
+  "section_id": "ROP_Ch001_S001",
+  "book_code": "ROP",
+  "book_title": "Reservoir of Pleasure",
+  "chapter_code": "Ch001",
+  "chapter_num": "1",
+  "chapter_title": "Kṛṣṇa, the Reservoir of Pleasure",
+  "section_num": 1,
+  "section_title": "About This Book",
+  "content_text": "Kṛṣṇa, the Reservoir of Pleasure is a short essay by Śrīla Prabhupāda explaining the meaning of the name \"Kṛṣṇa\" and how connection with Him is the source of all true happiness.\n\n---",
+  "paragraphs": [
+    {
+      "paragraph_id": "ROP_Ch001_S001_P001",
+      "text": "Kṛṣṇa, the Reservoir of Pleasure is a short essay by Śrīla Prabhupāda explaining the meaning of the name \"Kṛṣṇa\" and how connection with Him is the source of all true happiness."
+    },
+    {
+      "paragraph_id": "ROP_Ch001_S001_P002",
+      "text": "---"
+    }
+  ],
+  "paragraph_count": 2,
+  "word_count": 32,
+  "source_edition": "Reservoir of Pleasure (Srila Prabhupada)",
+  "source_url": "gs://foundational-content/extraction-ready/prose/ROP/ROP_Ch001_S001.json",
+  "tier": 1,
+  "authority_code": "P0A",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

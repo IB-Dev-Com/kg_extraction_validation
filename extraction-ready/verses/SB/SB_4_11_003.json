@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_4_11_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.11.3",
+  "canto": 4,
+  "chapter": 11,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "tasyārṣāstraṁ dhanuṣi prayuñjataḥ\nsuvarṇa-puṅkhāḥ kalahaṁsa-vāsasaḥ\nviniḥsṛtā āviviśur dviṣad-balaṁ\nyathā vanaṁ bhīma-ravāḥ śikhaṇḍinaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasya*—while Dhruva; *ārṣa-astram*—the weapon given by Nārāyaṇa Ṛṣi; *dhanuṣi*—on his bow; *prayuñjataḥ*—fixed; *suvarṇa-puṅkhāḥ*—(arrows) with golden shafts; *kalahaṁsa-vāsasaḥ*—with feathers like the wings of a swan; *viniḥsṛtāḥ*—sprang out; *āviviśuḥ*—entered; *dviṣat-balam*—the soldiers of the enemy; *yathā*—just as; *vanam*—into a forest; *bhīma-ravāḥ*—making a tumultuous sound; *śikhaṇḍinaḥ*—peacocks.",
+  "synonyms": {
+    "tasya": "while Dhruva",
+    "ārṣa-astram": "the weapon given by Nārāyaṇa Ṛṣi",
+    "dhanuṣi": "on his bow",
+    "prayuñjataḥ": "fixed",
+    "suvarṇa-puṅkhāḥ": "(arrows) with golden shafts",
+    "kalahaṁsa-vāsasaḥ": "with feathers like the wings of a swan",
+    "viniḥsṛtāḥ": "sprang out",
+    "āviviśuḥ": "entered",
+    "dviṣat-balam": "the soldiers of the enemy",
+    "yathā": "just as",
+    "vanam": "into a forest",
+    "bhīma-ravāḥ": "making a tumultuous sound",
+    "śikhaṇḍinaḥ": "peacocks"
+  },
+  "translation": "Even as Dhruva Mahārāja fixed the weapon made by Nārāyaṇa Ṛṣi onto his bow, arrows with golden shafts and feathers like the wings of a swan flew out from it. They entered the enemy soldiers with a great hissing sound, just as peacocks enter a forest with tumultuous crowing.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

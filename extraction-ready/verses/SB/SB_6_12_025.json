@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_6_12_025",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.12.25",
+  "canto": 6,
+  "chapter": 12,
+  "verse_num": 25,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "sa tu vṛtrasya parighaṁ\nkaraṁ ca karabhopamam\nciccheda yugapad devo\nvajreṇa śata-parvaṇā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*saḥ*—he (King Indra); *tu*—however; *vṛtrasya*—of Vṛtrāsura; *parigham*—the iron club; *karam*—his hand; *ca*—and; *karabha-upamam*—as strong as the trunk of an elephant; *ciccheda*—cut to pieces; *yugapat*—simultaneously; *devaḥ*—Lord Indra; *vajreṇa*—with the thunderbolt; *śata-parvaṇā*—having one hundred joints.",
+  "synonyms": {
+    "saḥ": "he (King Indra)",
+    "tu": "however",
+    "vṛtrasya": "of Vṛtrāsura",
+    "parigham": "the iron club",
+    "karam": "his hand",
+    "ca": "and",
+    "karabha-upamam": "as strong as the trunk of an elephant",
+    "ciccheda": "cut to pieces",
+    "yugapat": "simultaneously",
+    "devaḥ": "Lord Indra",
+    "vajreṇa": "with the thunderbolt",
+    "śata-parvaṇā": "having one hundred joints"
+  },
+  "translation": "With his thunderbolt named Śataparvan, Indra simultaneously cut to pieces Vṛtrāsura's club and his remaining hand.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

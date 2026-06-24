@@ -1,0 +1,35 @@
+{
+  "verse_id": "SB_6_09_018",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.9.18",
+  "canto": 6,
+  "chapter": 9,
+  "verse_num": 18,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "yenāvṛtā ime lokās\ntapasā tvāṣṭra-mūrtinā\nsa vai vṛtra iti proktaḥ\npāpaḥ parama-dāruṇaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yena*—by whom; *āvṛtāḥ*—covered; *ime*—all these; *lokāḥ*—planets; *tapasā*—by the austerity; *tvāṣṭra-mūrtinā*—in the form of the son of Tvaṣṭā; *saḥ*—he; *vai*—indeed; *vṛtraḥ*—Vṛtra; *iti*—thus; *proktaḥ*—called; *pāpaḥ*—personified sin; *parama-dāruṇaḥ*—very fearful.",
+  "synonyms": {
+    "yena": "by whom",
+    "āvṛtāḥ": "covered",
+    "ime": "all these",
+    "lokāḥ": "planets",
+    "tapasā": "by the austerity",
+    "tvāṣṭra-mūrtinā": "in the form of the son of Tvaṣṭā",
+    "saḥ": "he",
+    "vai": "indeed",
+    "vṛtraḥ": "Vṛtra",
+    "iti": "thus",
+    "proktaḥ": "called",
+    "pāpaḥ": "personified sin",
+    "parama-dāruṇaḥ": "very fearful"
+  },
+  "translation": "That very fearful demon, who was actually the son of Tvaṣṭā, covered all the planetary systems by dint of austerity. Therefore he was named Vṛtra, or one who covers everything.",
+  "purport_paragraphs": [
+    "In the Vedas it is said, sa imāḹ lokān āvṛṇot tad vṛtrasya vṛtratvam: because the demon covered all the planetary systems, his name was Vṛtrāsura."
+  ],
+  "purport_full": "In the Vedas it is said, sa imāḹ lokān āvṛṇot tad vṛtrasya vṛtratvam: because the demon covered all the planetary systems, his name was Vṛtrāsura.",
+  "tier": 1
+}

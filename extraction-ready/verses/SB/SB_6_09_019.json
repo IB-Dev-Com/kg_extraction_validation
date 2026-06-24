@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_6_09_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.9.19",
+  "canto": 6,
+  "chapter": 9,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "taṁ nijaghnur abhidrutya\nsagaṇā vibudharṣabhāḥ\nsvaiḥ svair divyāstra-śastraughaiḥ\nso 'grasat tāni kṛtsnaśaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tam*—him; *nijaghnuḥ*—struck; *abhidrutya*—running to; *sa-gaṇāḥ*—with soldiers; *vibudha-ṛṣabhāḥ*—all the great demigods; *svaiḥ svaiḥ*—with their own respective; *divya*—transcendental; *astra*—bows and arrows; *śastra-oghaiḥ*—different weapons; *saḥ*—he (Vṛtra); *agrasat*—swallowed; *tāni*—them (the weapons); *kṛtsnaśaḥ*—all together.",
+  "synonyms": {
+    "tam": "him",
+    "nijaghnuḥ": "struck",
+    "abhidrutya": "running to",
+    "sa-gaṇāḥ": "with soldiers",
+    "vibudha-ṛṣabhāḥ": "all the great demigods",
+    "svaiḥ svaiḥ": "with their own respective",
+    "divya": "transcendental",
+    "astra": "bows and arrows",
+    "śastra-oghaiḥ": "different weapons",
+    "saḥ": "he (Vṛtra)",
+    "agrasat": "swallowed",
+    "tāni": "them (the weapons)",
+    "kṛtsnaśaḥ": "all together"
+  },
+  "translation": "The demigods, headed by Indra, charged the demon with their soldiers, striking him with their own transcendental bows and arrows and other weapons but Vṛtrāsura swallowed all their weapons.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

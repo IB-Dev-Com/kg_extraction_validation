@@ -1,0 +1,28 @@
+{
+  "section_id": "TQK_Ch005_S001",
+  "book_code": "TQK",
+  "book_title": "Teachings of Queen Kunti",
+  "chapter_code": "Ch005",
+  "chapter_num": "5",
+  "chapter_title": "The Vision of Lotuses",
+  "section_num": 1,
+  "section_title": "",
+  "content_text": "namaḥ paṅkaja-nābhāya\nnamaḥ paṅkaja-māline\nnamaḥ paṅkaja-netrāya\nnamas te paṅkajāṅghraye\n\nMy respectful obeisances are unto You, O Lord, whose abdomen is marked with a depression like a lotus flower, who are always decorated with garlands of lotus flowers, whose glance is as cool as the lotus, and whose feet are engraved with lotuses.\n—Śrīmad-Bhāgavatam 1.8.22",
+  "paragraphs": [
+    {
+      "paragraph_id": "TQK_Ch005_S001_P001",
+      "text": "namaḥ paṅkaja-nābhāya\nnamaḥ paṅkaja-māline\nnamaḥ paṅkaja-netrāya\nnamas te paṅkajāṅghraye"
+    },
+    {
+      "paragraph_id": "TQK_Ch005_S001_P002",
+      "text": "My respectful obeisances are unto You, O Lord, whose abdomen is marked with a depression like a lotus flower, who are always decorated with garlands of lotus flowers, whose glance is as cool as the lotus, and whose feet are engraved with lotuses.\n—Śrīmad-Bhāgavatam 1.8.22"
+    }
+  ],
+  "paragraph_count": 2,
+  "word_count": 54,
+  "source_edition": "Teachings of Queen Kunti (Srila Prabhupada)",
+  "source_url": "gs://foundational-content/extraction-ready/prose/TQK/TQK_Ch005_S001.json",
+  "tier": 1,
+  "authority_code": "P0A",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_17_009",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.17.9",
+  "canto": 9,
+  "chapter": 17,
+  "verse_num": 9,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "dhṛṣṭaketus tatas tasmāt\nsukumāraḥ kṣitīśvaraḥ\nvītihotro 'sya bhargo 'to\nbhārgabhūmir abhūn nṛpa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*dhṛṣṭaketuḥ*—Dhṛṣṭaketu; *tataḥ*—thereafter; *tasmāt*—from Dhṛṣṭaketu; *sukumāraḥ*—a son named Sukumāra; *kṣiti-īśvaraḥ*—the emperor of the entire world; *vītihotraḥ*—a son named Vītihotra; *asya*—his son; *bhargaḥ*—Bharga; *ataḥ*—from him; *bhārgabhūmiḥ*—a son named Bhārgabhūmi; *abhūt*—generated; *nṛpa*—O King.",
+  "synonyms": {
+    "dhṛṣṭaketuḥ": "Dhṛṣṭaketu",
+    "tataḥ": "thereafter",
+    "tasmāt": "from Dhṛṣṭaketu",
+    "sukumāraḥ": "a son named Sukumāra",
+    "kṣiti-īśvaraḥ": "the emperor of the entire world",
+    "vītihotraḥ": "a son named Vītihotra",
+    "asya": "his son",
+    "bhargaḥ": "Bharga",
+    "ataḥ": "from him",
+    "bhārgabhūmiḥ": "a son named Bhārgabhūmi",
+    "abhūt": "generated",
+    "nṛpa": "O King"
+  },
+  "translation": "O King Parīkṣit, from Satyaketu came a son named Dhṛṣṭaketu, and from Dhṛṣṭaketu came Sukumāra, the emperor of the entire world. From Sukumāra came a son named Vītihotra; from Vītihotra, Bharga; and from Bharga, Bhārgabhūmi.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_3_06_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.6.1",
+  "canto": 3,
+  "chapter": 6,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "ṛṣir uvāca\niti tāsāṁ sva-śaktīnāṁ\nsatīnām asametya saḥ\nprasupta-loka-tantrāṇāṁ\nniśāmya gatim īśvaraḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ṛṣiḥ uvāca*—the Ṛṣi Maitreya said; *iti*—thus; *tāsām*—their; *sva-śaktīnām*—own potency; *satīnām*—so situated; *asametya*—without combination; *saḥ*—He (the Lord); *prasupta*—suspended; *loka-tantrāṇām*—in the universal creations; *niśāmya*—hearing; *gatim*—progress; *īśvaraḥ*—the Lord.",
+  "synonyms": {
+    "ṛṣiḥ uvāca": "the Ṛṣi Maitreya said",
+    "iti": "thus",
+    "tāsām": "their",
+    "sva-śaktīnām": "own potency",
+    "satīnām": "so situated",
+    "asametya": "without combination",
+    "saḥ": "He (the Lord)",
+    "prasupta": "suspended",
+    "loka-tantrāṇām": "in the universal creations",
+    "niśāmya": "hearing",
+    "gatim": "progress",
+    "īśvaraḥ": "the Lord"
+  },
+  "translation": "The Ṛṣi Maitreya said: The Lord thus heard about the suspension of the progressive creative functions of the universe due to the noncombination of His potencies, such as the mahat-tattva.",
+  "purport_paragraphs": [
+    "There is nothing wanting in the creation of the Lord; all the potencies are there in a dormant state. But unless they are combined by the will of the Lord, nothing can progress. The suspended progressive work of creation can only be revived by the direction of the Lord."
+  ],
+  "purport_full": "There is nothing wanting in the creation of the Lord; all the potencies are there in a dormant state. But unless they are combined by the will of the Lord, nothing can progress. The suspended progressive work of creation can only be revived by the direction of the Lord.",
+  "tier": 1
+}

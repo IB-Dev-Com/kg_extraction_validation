@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_4_17_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.17.12",
+  "canto": 4,
+  "chapter": 17,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "maitreya uvāca\npṛthuḥ prajānāṁ karuṇaṁ\nniśamya paridevitam\ndīrghaṁ dadhyau kuruśreṣṭha\nnimittaṁ so 'nvapadyata",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*maitreyaḥ uvāca*—the great saint Maitreya said; *pṛthuḥ*—King Pṛthu; *prajānām*—of the citizens; *karuṇam*—pitiable condition; *niśamya*—hearing; *paridevitam*—lamentation; *dīrgham*—for a long time; *dadhyau*—contemplated; *kuru-śreṣṭha*—O Vidura; *nimittam*—the cause; *saḥ*—he; *anvapadyata*—found out.",
+  "synonyms": {
+    "maitreyaḥ uvāca": "the great saint Maitreya said",
+    "pṛthuḥ": "King Pṛthu",
+    "prajānām": "of the citizens",
+    "karuṇam": "pitiable condition",
+    "niśamya": "hearing",
+    "paridevitam": "lamentation",
+    "dīrgham": "for a long time",
+    "dadhyau": "contemplated",
+    "kuru-śreṣṭha": "O Vidura",
+    "nimittam": "the cause",
+    "saḥ": "he",
+    "anvapadyata": "found out"
+  },
+  "translation": "After hearing this lamentation and seeing the pitiable condition of the citizens, King Pṛthu contemplated this matter for a long time to see if he could find out the underlying causes.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

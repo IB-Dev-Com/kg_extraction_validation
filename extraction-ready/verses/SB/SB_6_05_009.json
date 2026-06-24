@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_6_05_009",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.5.9",
+  "canto": 6,
+  "chapter": 5,
+  "verse_num": 9,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "kathaṁ sva-pitur ādeśam\navidvāṁso vipaścitaḥ\nanurūpam avijñāya\naho sargaṁ kariṣyatha",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*katham*—how; *sva-pituḥ*—of your own father; *ādeśam*—the order; *avidvāṁsaḥ*—ignorant; *vipaścitaḥ*—who knows everything; *anurūpam*—suitable for you; *avijñāya*—without knowing; *aho*—alas; *sargam*—the creation; *kariṣyatha*—you will perform.",
+  "synonyms": {
+    "katham": "how",
+    "sva-pituḥ": "of your own father",
+    "ādeśam": "the order",
+    "avidvāṁsaḥ": "ignorant",
+    "vipaścitaḥ": "who knows everything",
+    "anurūpam": "suitable for you",
+    "avijñāya": "without knowing",
+    "aho": "alas",
+    "sargam": "the creation",
+    "kariṣyatha": "you will perform"
+  },
+  "translation": "Alas, your father is omniscient, but you do not know his actual order. Without knowing the actual purpose of your father, how will you create progeny?",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

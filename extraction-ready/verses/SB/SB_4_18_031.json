@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_4_18_031",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.18.31",
+  "canto": 4,
+  "chapter": 18,
+  "verse_num": 31,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "grāmān puraḥ pattanāni\ndurgāṇi vividhāni ca\nghoṣān vrajān sa-śibirān\nākarān kheṭa-kharvaṭān",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*grāmān*—villages; *puraḥ*—cities; *pattanāni*—settlements; *durgāṇi*—forts; *vividhāni*—of different varieties; *ca*—also; *ghoṣān*—habitations for the milkmen; *vrajān*—pens for cattle; *sa-śibirān*—with camps; *ākarān*—mines; *kheṭa*—agricultural towns; *kharvaṭān*—mountain villages.",
+  "synonyms": {
+    "grāmān": "villages",
+    "puraḥ": "cities",
+    "pattanāni": "settlements",
+    "durgāṇi": "forts",
+    "vividhāni": "of different varieties",
+    "ca": "also",
+    "ghoṣān": "habitations for the milkmen",
+    "vrajān": "pens for cattle",
+    "sa-śibirān": "with camps",
+    "ākarān": "mines",
+    "kheṭa": "agricultural towns",
+    "kharvaṭān": "mountain villages"
+  },
+  "translation": "In this way the King founded many types of villages, settlements and towns and built forts, residences for cowherdsmen, stables for the animals, and places for the royal camps, mining places, agricultural towns and mountain villages.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

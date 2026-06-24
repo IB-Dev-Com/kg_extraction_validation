@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_8_16_026",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.16.26",
+  "canto": 8,
+  "chapter": 16,
+  "verse_num": 26,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "sinīvālyāṁ mṛdālipya\nsnāyāt kroḍa-vidīrṇayā\nyadi labhyeta vai srotasy\netaṁ mantram udīrayet",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sinīvālyām*—on the dark-moon day; *mṛdā*—with dirt; *ālipya*—smearing the body; *snāyāt*—one should bathe; *kroḍa-vidīrṇayā*—dug up by the tusk of a boar; *yadi*—if; *labhyeta*—it is available; *vai*—indeed; *srotasi*—in a flowing river; *etam mantram*—this *mantra*; *udīrayet*—one should chant.",
+  "synonyms": {
+    "sinīvālyām": "on the dark-moon day",
+    "mṛdā": "with dirt",
+    "ālipya": "smearing the body",
+    "snāyāt": "one should bathe",
+    "kroḍa-vidīrṇayā": "dug up by the tusk of a boar",
+    "yadi": "if",
+    "labhyeta": "it is available",
+    "vai": "indeed",
+    "srotasi": "in a flowing river",
+    "etam mantram": "this *mantra*",
+    "udīrayet": "one should chant"
+  },
+  "translation": "If dirt dug up by a boar is available, on the day of the dark moon one should smear this dirt on his body and then bathe in a flowing river. While bathing, one should chant the following mantra.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

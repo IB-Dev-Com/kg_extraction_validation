@@ -1,0 +1,30 @@
+{
+  "verse_id": "CC_Adi_12_055",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 12.55",
+  "lila": "Adi",
+  "chapter": 12,
+  "verse_num": 55,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "ei ta' prastāve āche bahuta vicāra\ngrantha-bāhulya-bhaye nāri likhibāra",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ei ta'*—in this; *prastāve*—statement; *āche*—there are; *bahuta*—many; *vicāra*—considerations; *grantha*—of the book; *bāhulya*—of the expansion; *bhaye*—out of fear; *nāri*—I do not; *likhibāra*—write.",
+  "synonyms": {
+    "ei ta'": "in this",
+    "prastāve": "statement",
+    "āche": "there are",
+    "bahuta": "many",
+    "vicāra": "considerations",
+    "grantha": "of the book",
+    "bāhulya": "of the expansion",
+    "bhaye": "out of fear",
+    "nāri": "I do not",
+    "likhibāra": "write"
+  },
+  "translation": "In this statement there are many confidential considerations. I do not write of them all, fearing an unnecessary increase in the volume of the book.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

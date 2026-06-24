@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_8_16_048",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.16.48",
+  "canto": 8,
+  "chapter": 16,
+  "verse_num": 48,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "pratipad-dinam ārabhya\nyāvac chukla-trayodaśīm\nbrahmacaryam adhaḥ-svapnaṁ\nsnānaṁ tri-ṣavaṇaṁ caret",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*pratipat-dinam*—on the day of *pratipat*; *ārabhya*—beginning; *yāvat*—until; *śukla*—of the bright fortnight; *trayodaśīm*—the thirteenth day of the moon (the second day after Ekādaśī); *brahmacaryam*—observing complete celibacy; *adhaḥ-svapnam*—lying down on the floor; *snānam*—bathing; *tri-savanam*—three times (morning, evening and noon); *caret*—one should execute.",
+  "synonyms": {
+    "pratipat-dinam": "on the day of *pratipat*",
+    "ārabhya": "beginning",
+    "yāvat": "until",
+    "śukla": "of the bright fortnight",
+    "trayodaśīm": "the thirteenth day of the moon (the second day after Ekādaśī)",
+    "brahmacaryam": "observing complete celibacy",
+    "adhaḥ-svapnam": "lying down on the floor",
+    "snānam": "bathing",
+    "tri-savanam": "three times (morning, evening and noon)",
+    "caret": "one should execute"
+  },
+  "translation": "From pratipat until the thirteenth day of the next bright moon [śukla-trayodaśī], one should observe complete celibacy, sleep on the floor, bathe three times a day and thus execute the vow.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

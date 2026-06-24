@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_02_020",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.20",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 20,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "vītihotras tv indrasenāt\ntasya satyaśravā abhūt\nuruśravāḥ sutas tasya\ndevadattas tato 'bhavat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vītihotraḥ*—Vītihotra; *tu*—but; *indrasenāt*—from Indrasena; *tasya*—of Vītihotra; *satyaśravāḥ*—known by the name Satyaśravā; *abhūt*—there was; *uruśravāḥ*—Uruśravā; *sutaḥ*—was the son; *tasya*—of him (Satyaśravā); *devadattaḥ*—Devadatta; *tataḥ*—from Uruśravā; *abhavat*—there was.",
+  "synonyms": {
+    "vītihotraḥ": "Vītihotra",
+    "tu": "but",
+    "indrasenāt": "from Indrasena",
+    "tasya": "of him (Satyaśravā)",
+    "satyaśravāḥ": "known by the name Satyaśravā",
+    "abhūt": "there was",
+    "uruśravāḥ": "Uruśravā",
+    "sutaḥ": "was the son",
+    "devadattaḥ": "Devadatta",
+    "tataḥ": "from Uruśravā",
+    "abhavat": "there was"
+  },
+  "translation": "From Indrasena came Vītihotra, from Vītihotra came Satyaśravā, from Satyaśravā came the son named Uruśravā, and from Uruśravā came Devadatta.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

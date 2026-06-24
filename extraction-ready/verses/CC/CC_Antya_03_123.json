@@ -1,0 +1,31 @@
+{
+  "verse_id": "CC_Antya_03_123",
+  "book_code": "CC_Antya",
+  "book_title": "Sri Caitanya Charitamrita — Antya Lila",
+  "verse_ref": "CC Antya 3.123",
+  "lila": "Antya",
+  "chapter": 3,
+  "verse_num": 123,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/antya-lila.md",
+  "verse_text": "rātri-śeṣa haila, veśyā usimisi kare\ntāra rīti dekhi' haridāsa kahena tāhāre",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*rātri*—night; *śeṣa haila*—came to an end; *veśyā*—the prostitute; *usimisi*—restless; *kare*—became; *tāra*—her; *rīti*—activities; *dekhi'*—seeing; *haridāsa*—Haridāsa Ṭhākura; *kahena*—says; *tāhāre*—unto her.",
+  "synonyms": {
+    "rātri": "night",
+    "śeṣa haila": "came to an end",
+    "veśyā": "the prostitute",
+    "usimisi": "restless",
+    "kare": "became",
+    "tāra": "her",
+    "rīti": "activities",
+    "dekhi'": "seeing",
+    "haridāsa": "Haridāsa Ṭhākura",
+    "kahena": "says",
+    "tāhāre": "unto her"
+  },
+  "translation": "When the night came to an end, the prostitute was restless. Seeing this, Haridāsa Ṭhākura spoke to her as follows.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

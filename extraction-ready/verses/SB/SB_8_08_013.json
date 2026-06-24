@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_8_08_013",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.8.13",
+  "canto": 8,
+  "chapter": 8,
+  "verse_num": 13,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "meghā mṛdaṅga-paṇava-\nmurajānaka-gomukhān\nvyanādayan śaṅkha-veṇu-\nvīṇās tumula-niḥsvanān",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*meghāḥ*—personified clouds; *mṛdaṅga*—drums; *paṇava*—kettledrums; *muraja*—another kind of drum; *ānaka*—another type of drum; *gomukhān*—a type of bugle; *vyanādayan*—vibrated; *śaṅkha*—conchshells; *veṇu*—flutes; *vīṇāḥ*—stringed instruments; *tumula*—tumultuous; *niḥsvanān*—vibration.",
+  "synonyms": {
+    "meghāḥ": "personified clouds",
+    "mṛdaṅga": "drums",
+    "paṇava": "kettledrums",
+    "muraja": "another kind of drum",
+    "ānaka": "another type of drum",
+    "gomukhān": "a type of bugle",
+    "vyanādayan": "vibrated",
+    "śaṅkha": "conchshells",
+    "veṇu": "flutes",
+    "vīṇāḥ": "stringed instruments",
+    "tumula": "tumultuous",
+    "niḥsvanān": "vibration"
+  },
+  "translation": "The clouds in personified form beat various types of drums, known as mṛdaṅgas, paṇavas, murajas and ānakas. They also blew conchshells and bugles known as gomukhas and played flutes and stringed instruments. The combined sound of these instruments was tumultuous.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

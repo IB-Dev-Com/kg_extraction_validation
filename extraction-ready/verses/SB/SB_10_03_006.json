@@ -1,0 +1,29 @@
+{
+  "verse_id": "SB_10_03_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.3.6",
+  "canto": 10,
+  "chapter": 3,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "jaguḥ kinnara-gandharvās\ntuṣṭuvuḥ siddha-cāraṇāḥ\nvidyādharyaś ca nanṛtur\napsarobhiḥ samaṁ mudā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*jaguḥ*—recited auspicious songs; *kinnara-gandharvāḥ*—the Kinnaras and Gandharvas, inhabitants of various planets in the heavenly planetary system; *tuṣṭuvuḥ*—offered their respective prayers; *siddha-cāraṇāḥ*—the Siddhas and Cāraṇas, other inhabitants of the heavenly planets; *vidyādharyaḥ ca*—and the Vidyādharīs, another group of inhabitants of the heavenly planets; *nanṛtuḥ*—danced in transcendental bliss; *apsarobhiḥ*—the Apsarās, beautiful dancers in the heavenly kingdom; *samam*—along with; *mudā*—in great jubilation.",
+  "synonyms": {
+    "jaguḥ": "recited auspicious songs",
+    "kinnara-gandharvāḥ": "the Kinnaras and Gandharvas, inhabitants of various planets in the heavenly planetary system",
+    "tuṣṭuvuḥ": "offered their respective prayers",
+    "siddha-cāraṇāḥ": "the Siddhas and Cāraṇas, other inhabitants of the heavenly planets",
+    "vidyādharyaḥ ca": "and the Vidyādharīs, another group of inhabitants of the heavenly planets",
+    "nanṛtuḥ": "danced in transcendental bliss",
+    "apsarobhiḥ": "the Apsarās, beautiful dancers in the heavenly kingdom",
+    "samam": "along with",
+    "mudā": "in great jubilation"
+  },
+  "translation": "The Kinnaras and Gandharvas began to sing auspicious songs, the Siddhas and Cāraṇas offered auspicious prayers, and the Vidyādharīs, along with the Apsarās, began to dance in jubilation.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

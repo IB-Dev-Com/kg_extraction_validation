@@ -1,0 +1,32 @@
+{
+  "verse_id": "CC_Adi_08_014",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 8.14",
+  "lila": "Adi",
+  "chapter": 8,
+  "verse_num": 14,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "yadi vā tārkika kahe,—tarka se pramāṇa\ntarka-śāstre siddha yei, sei sevyamāna",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yadi*—if; *vā*—or; *tārkika*—logician; *kahe*—says; *tarka*—logic; *se*—that; *pramāṇa*—evidence; *tarka-śāstre*—in the logic; *siddha*—accepted; *yei*—whatever; *sei*—that; *sevyamāna*—is worshipable.",
+  "synonyms": {
+    "yadi": "if",
+    "vā": "or",
+    "tārkika": "logician",
+    "kahe": "says",
+    "tarka": "logic",
+    "se": "that",
+    "pramāṇa": "evidence",
+    "tarka-śāstre": "in the logic",
+    "siddha": "accepted",
+    "yei": "whatever",
+    "sei": "that",
+    "sevyamāna": "is worshipable"
+  },
+  "translation": "Logicians say, \"Unless one gains understanding through logic and argument, how can one decide upon a worshipable Deity?\"",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

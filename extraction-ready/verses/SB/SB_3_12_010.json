@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_12_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.12.10",
+  "canto": 3,
+  "chapter": 12,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "yad arodīḥ sura-śreṣṭha\nsodvega iva bālakaḥ\ntatas tvām abhidhāsyanti\nnāmnā rudra iti prajāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yat*—as much as; *arodīḥ*—cried loudly; *sura-śreṣṭha*—O chief of the demigods; *sa-udvegaḥ*—with great anxiety; *iva*—like; *bālakaḥ*—a boy; *tataḥ*—therefore; *tvām*—you; *abhidhāsyanti*—will call; *nāmnā*—by the name; *rudraḥ*—Rudra; *iti*—thus; *prajāḥ*—people.",
+  "synonyms": {
+    "yat": "as much as",
+    "arodīḥ": "cried loudly",
+    "sura-śreṣṭha": "O chief of the demigods",
+    "sa-udvegaḥ": "with great anxiety",
+    "iva": "like",
+    "bālakaḥ": "a boy",
+    "tataḥ": "therefore",
+    "tvām": "you",
+    "abhidhāsyanti": "will call",
+    "nāmnā": "by the name",
+    "rudraḥ": "Rudra",
+    "iti": "thus",
+    "prajāḥ": "people"
+  },
+  "translation": "Thereafter Brahmā said: O chief of the demigods, you shall be called by the name Rudra by all people because you have so anxiously cried.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

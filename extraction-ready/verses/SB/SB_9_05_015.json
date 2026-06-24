@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_05_015",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.5.15",
+  "canto": 9,
+  "chapter": 5,
+  "verse_num": 15,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "duṣkaraḥ ko nu sādhūnāṁ\ndustyajo vā mahātmanām\nyaiḥ saṅgṛhīto bhagavān\nsātvatām ṛṣabho hariḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*duṣkaraḥ*—difficult to do; *kaḥ*—what; *nu*—indeed; *sādhūnām*—of the devotees; *dustyajaḥ*—impossible to give up; *vā*—either; *mahā-ātmanām*—of the great persons; *yaiḥ*—by which persons; *saṅgṛhītaḥ*—achieved (by devotional service); *bhagavān*—the Supreme Personality of Godhead; *sātvatām*—of the pure devotees; *ṛṣabhaḥ*—the leader; *hariḥ*—the Lord.",
+  "synonyms": {
+    "duṣkaraḥ": "difficult to do",
+    "kaḥ": "what",
+    "nu": "indeed",
+    "sādhūnām": "of the devotees",
+    "dustyajaḥ": "impossible to give up",
+    "vā": "either",
+    "mahā-ātmanām": "of the great persons",
+    "yaiḥ": "by which persons",
+    "saṅgṛhītaḥ": "achieved (by devotional service)",
+    "bhagavān": "the Supreme Personality of Godhead",
+    "sātvatām": "of the pure devotees",
+    "ṛṣabhaḥ": "the leader",
+    "hariḥ": "the Lord"
+  },
+  "translation": "For those who have achieved the Supreme Personality of Godhead, the master of the pure devotees, what is impossible to do, and what is impossible to give up?",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

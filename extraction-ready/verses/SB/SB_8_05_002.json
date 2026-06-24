@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_8_05_002",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.5.2",
+  "canto": 8,
+  "chapter": 5,
+  "verse_num": 2,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "pañcamo raivato nāma\nmanus tāmasa-sodaraḥ\nbali-vindhyādayas tasya\nsutā hārjuna-pūrvakāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*pañcamaḥ*—the fifth; *raivataḥ*—Raivata; *nāma*—by the name; *manuḥ*—Manu; *tāmasa-sodaraḥ*—the brother of Tāmasa Manu; *bali*—Bali; *vindhya*—Vindhya; *ādayaḥ*—and so on; *tasya*—his; *sutāḥ*—sons; *ha*—certainly; *arjuna*—Arjuna; *pūrvakāḥ*—heading all the sons.",
+  "synonyms": {
+    "pañcamaḥ": "the fifth",
+    "raivataḥ": "Raivata",
+    "nāma": "by the name",
+    "manuḥ": "Manu",
+    "tāmasa-sodaraḥ": "the brother of Tāmasa Manu",
+    "bali": "Bali",
+    "vindhya": "Vindhya",
+    "ādayaḥ": "and so on",
+    "tasya": "his",
+    "sutāḥ": "sons",
+    "ha": "certainly",
+    "arjuna": "Arjuna",
+    "pūrvakāḥ": "heading all the sons"
+  },
+  "translation": "The brother of Tāmasa Manu was the fifth Manu, named Raivata. His sons were headed by Arjuna, Bali and Vindhya.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

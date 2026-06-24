@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_3_11_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.11.12",
+  "canto": 3,
+  "chapter": 11,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "ayane cāhanī prāhur\nvatsaro dvādaśa smṛtaḥ\nsaṁvatsara-śataṁ nṝṇāṁ\nparamāyur nirūpitam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ayane*—in the solar movement (of six months); *ca*—and; *ahanī*—a day of the demigods; *prāhuḥ*—it is said; *vatsaraḥ*—one calendar year; *dvādaśa*—twelve months; *smṛtaḥ*—is so called; *saṁvatsara-śatam*—one hundred years; *nṝṇām*—of human beings; *parama-āyuḥ*—duration of life; *nirūpitam*—is estimated.",
+  "synonyms": {
+    "ayane": "in the solar movement (of six months)",
+    "ca": "and",
+    "ahanī": "a day of the demigods",
+    "prāhuḥ": "it is said",
+    "vatsaraḥ": "one calendar year",
+    "dvādaśa": "twelve months",
+    "smṛtaḥ": "is so called",
+    "saṁvatsara-śatam": "one hundred years",
+    "nṝṇām": "of human beings",
+    "parama-āyuḥ": "duration of life",
+    "nirūpitam": "is estimated"
+  },
+  "translation": "Two solar movements make one day and night of the demigods, and that combination of day and night is one complete calendar year for the human being. The human being has a duration of life of one hundred years.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

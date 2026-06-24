@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_1_07_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.7.3",
+  "canto": 1,
+  "chapter": 7,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "tasmin sva āśrame vyāso\nbadarī-ṣaṇḍa-maṇḍite\nāsīno 'pa upaspṛśya\npraṇidadhyau manaḥ svayam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasmin*—in that (*āśrama*); *sve*—own; *āśrame*—in the cottage; *vyāsaḥ*—Vyāsadeva; *badarī*—berry; *ṣaṇḍa*—trees; *maṇḍite*—surrounded by; *āsīnaḥ*—sitting; *apaḥ upaspṛśya*—touching water; *praṇidadhyau*—concentrated; *manaḥ*—the mind; *svayam*—himself.",
+  "synonyms": {
+    "tasmin": "in that (*āśrama*)",
+    "sve": "own",
+    "āśrame": "in the cottage",
+    "vyāsaḥ": "Vyāsadeva",
+    "badarī": "berry",
+    "ṣaṇḍa": "trees",
+    "maṇḍite": "surrounded by",
+    "āsīnaḥ": "sitting",
+    "apaḥ upaspṛśya": "touching water",
+    "praṇidadhyau": "concentrated",
+    "manaḥ": "the mind",
+    "svayam": "himself"
+  },
+  "translation": "In that place, Śrīla Vyāsadeva, in his own āśrama, which was surrounded by berry trees, sat down to meditate after touching water for purification.",
+  "purport_paragraphs": [
+    "Under instruction of his spiritual master Śrīla Nārada Muni, Vyāsadeva concentrated his mind in that transcendental place of meditation."
+  ],
+  "purport_full": "Under instruction of his spiritual master Śrīla Nārada Muni, Vyāsadeva concentrated his mind in that transcendental place of meditation.",
+  "tier": 1
+}

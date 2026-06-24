@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_2_10_002",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 2.10.2",
+  "canto": 2,
+  "chapter": 10,
+  "verse_num": 2,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-02.md",
+  "verse_text": "daśamasya viśuddhy-arthaṁ\nnavānām iha lakṣaṇam\nvarṇayanti mahātmānaḥ\nśrutenārthena cāñjasā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*daśamasya*—of the *summum bonum*; *viśuddhi*—isolation; *artham*—purpose; *navānām*—of the other nine; *iha*—in this *Śrīmad-Bhāgavatam*; *lakṣaṇam*—symptoms; *varṇayanti*—they describe; *mahā-ātmānaḥ*—the great sages; *śrutena*—by Vedic evidences; *arthena*—by direct explanation; *ca*—and; *añjasā*—summarily.",
+  "synonyms": {
+    "daśamasya": "of the *summum bonum*",
+    "viśuddhi": "isolation",
+    "artham": "purpose",
+    "navānām": "of the other nine",
+    "iha": "in this *Śrīmad-Bhāgavatam*",
+    "lakṣaṇam": "symptoms",
+    "varṇayanti": "they describe",
+    "mahā-ātmānaḥ": "the great sages",
+    "śrutena": "by Vedic evidences",
+    "arthena": "by direct explanation",
+    "ca": "and",
+    "añjasā": "summarily"
+  },
+  "translation": "In order to eliminate transcendence of the summum bonum, the symptoms of the rest are described sometimes by Vedic inference, sometimes by direct explanation, and sometimes by summary explanation given by the great sages.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

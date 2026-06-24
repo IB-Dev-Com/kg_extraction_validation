@@ -1,0 +1,33 @@
+{
+  "verse_id": "CC_Adi_16_071",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 16.71",
+  "lila": "Adi",
+  "chapter": 16,
+  "verse_num": 71,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "rasālaṅkāra-vat kāvyaṁ\ndoṣa-yuk ced vibhūṣitam\nsyād vapuḥ sundaram api\nśvitreṇaikena durbhagam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*rasa*—with humors; *alaṅkāra-vat*—with ornaments (metaphors, similes, etc.); *kāvyam*—poetry; *doṣa-yuk*—faulty; *cet*—if; *vibhūṣitam*—very nicely decorated; *syāt*—it becomes so; *vapuḥ*—the body; *sundaram*—beautiful; *api*—even though; *śvitreṇa*—by a white spot of leprosy; *ekena*—one; *durbhagam*—unfortunate.",
+  "synonyms": {
+    "rasa": "with humors",
+    "alaṅkāra-vat": "with ornaments (metaphors, similes, etc.)",
+    "kāvyam": "poetry",
+    "doṣa-yuk": "faulty",
+    "cet": "if",
+    "vibhūṣitam": "very nicely decorated",
+    "syāt": "it becomes so",
+    "vapuḥ": "the body",
+    "sundaram": "beautiful",
+    "api": "even though",
+    "śvitreṇa": "by a white spot of leprosy",
+    "ekena": "one",
+    "durbhagam": "unfortunate"
+  },
+  "translation": "“ 'As one's body, although well-decorated with ornaments, is made unfortunate by even one spot of white leprosy, so an entire poem is made useless by a fault, despite alliteration, similes and metaphors.'",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

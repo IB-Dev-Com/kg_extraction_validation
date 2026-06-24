@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_02_034",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.34",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 34,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "hemacandraḥ sutas tasya\ndhūmrākṣas tasya cātmajaḥ\ntat-putrāt saṁyamād āsīt\nkṛśāśvaḥ saha-devajaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*hemacandraḥ*—was named Hemacandra; *sutaḥ*—the son; *tasya*—of him (Viśāla); *dhūmrākṣaḥ*—was named Dhūmrākṣa; *tasya*—of him (Hemacandra); *ca*—also; *ātmajaḥ*—the son; *tat-putrāt*—from the son of him (Dhūmrākṣa); *saṁyamāt*—from he who was named Saṁyama; *āsīt*—there was; *kṛśāśvaḥ*—Kṛśāśva; *saha*—along with; *devajaḥ*—Devaja.",
+  "synonyms": {
+    "hemacandraḥ": "was named Hemacandra",
+    "sutaḥ": "the son",
+    "tasya": "of him (Hemacandra)",
+    "dhūmrākṣaḥ": "was named Dhūmrākṣa",
+    "ca": "also",
+    "ātmajaḥ": "the son",
+    "tat-putrāt": "from the son of him (Dhūmrākṣa)",
+    "saṁyamāt": "from he who was named Saṁyama",
+    "āsīt": "there was",
+    "kṛśāśvaḥ": "Kṛśāśva",
+    "saha": "along with",
+    "devajaḥ": "Devaja"
+  },
+  "translation": "The son of Viśāla was known as Hemacandra, his son was Dhūmrākṣa, and his son was Saṁyama, whose sons were Devaja and Kṛśāśva.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

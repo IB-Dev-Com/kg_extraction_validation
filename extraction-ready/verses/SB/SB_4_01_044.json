@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_4_01_044",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.1.44",
+  "canto": 4,
+  "chapter": 1,
+  "verse_num": 44,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "āyatiṁ niyatiṁ caiva\nsute merus tayor adāt\ntābhyāṁ tayor abhavatāṁ\nmṛkaṇḍaḥ prāṇa eva ca",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*āyatim*—Āyati; *niyatim*—Niyati; *ca eva*—also; *sute*—daughters; *meruḥ*—the sage Meru; *tayoḥ*—unto those two; *adāt*—gave in marriage; *tābhyām*—out of them; *tayoḥ*—both of them; *abhavatām*—appeared; *mṛkaṇḍaḥ*—Mṛkaṇḍa; *prāṇaḥ*—Prāṇa; *eva*—certainly; *ca*—and.",
+  "synonyms": {
+    "āyatim": "Āyati",
+    "niyatim": "Niyati",
+    "ca eva": "also",
+    "sute": "daughters",
+    "meruḥ": "the sage Meru",
+    "tayoḥ": "both of them",
+    "adāt": "gave in marriage",
+    "tābhyām": "out of them",
+    "abhavatām": "appeared",
+    "mṛkaṇḍaḥ": "Mṛkaṇḍa",
+    "prāṇaḥ": "Prāṇa",
+    "eva": "certainly",
+    "ca": "and"
+  },
+  "translation": "The sage Meru had two daughters, named Āyati and Niyati, whom he gave in charity to Dhātā and Vidhātā. They gave birth to two sons, Mṛkaṇḍa and Prāṇa.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_02_029",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.29",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 29,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "maruttasya damaḥ putras\ntasyāsīd rājyavardhanaḥ\nsudhṛtis tat-suto jajñe\nsaudhṛteyo naraḥ sutaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*maruttasya*—of Marutta; *damaḥ*—(was named) Dama; *putraḥ*—the son; *tasya*—of him (Dama); *āsīt*—there was; *rājya-vardhanaḥ*—named Rājyavardhana, or one who can expand the kingdom; *sudhṛtiḥ*—was named Sudhṛti; *tat-sutaḥ*—the son of him (Rājyavardhana); *jajñe*—was born; *saudhṛteyaḥ*—from Sudhṛti; *naraḥ*—named Nara; *sutaḥ*—the son.",
+  "synonyms": {
+    "maruttasya": "of Marutta",
+    "damaḥ": "(was named) Dama",
+    "putraḥ": "the son",
+    "tasya": "of him (Dama)",
+    "āsīt": "there was",
+    "rājya-vardhanaḥ": "named Rājyavardhana, or one who can expand the kingdom",
+    "sudhṛtiḥ": "was named Sudhṛti",
+    "tat-sutaḥ": "the son of him (Rājyavardhana)",
+    "jajñe": "was born",
+    "saudhṛteyaḥ": "from Sudhṛti",
+    "naraḥ": "named Nara",
+    "sutaḥ": "the son"
+  },
+  "translation": "Marutta's son was Dama, Dama's son was Rājyavardhana, Rājyavardhana's son was Sudhṛti, and his son was Nara.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

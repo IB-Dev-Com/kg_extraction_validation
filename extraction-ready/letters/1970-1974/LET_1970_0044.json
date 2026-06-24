@@ -1,0 +1,16 @@
+{
+  "letter_id": "LET_1970_0044",
+  "content_type": "letter",
+  "year": 1970,
+  "date_raw": "January 13th 1970",
+  "location": "Los Angeles",
+  "recipient": "Bank of Baroda",
+  "recipient_raw": "Letter to Bank of Baroda",
+  "letter_text": "Bank of Baroda\nMohan Mansion\nChandi Chowk\nP.O. Box 1409\nDelhi 6, India\nAgent\n\nDear Sir:\n\nRe: My savings bank account No. 1452 with you.\nKindly refer to your letter No. FEX 21/2295 dated 20 July, 1969.\nPlease transfer Rs. 6,000 by mail order to your Calcutta branch, P.O. Box No. 313, Indian Exchange, for credit of my account No. 29/12802, and send me the debit note.\nAlso please let me know what is the balance at present.\nThanking you in anticipation.\nYours sincerely,\n\nA.C. Bhaktivedanta Swami  \nACBS:db",
+  "word_count": 88,
+  "source_filename": "1970.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/letters/1970.md",
+  "tier": 1,
+  "authority_code": "P0D",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

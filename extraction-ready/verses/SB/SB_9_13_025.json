@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_13_025",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.13.25",
+  "canto": 9,
+  "chapter": 13,
+  "verse_num": 25,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "vasvananto 'tha tat-putro\nyuyudho yat subhāṣaṇaḥ\nśrutas tato jayas tasmād\nvijayo 'smād ṛtaḥ sutaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vasvanantaḥ*—Vasvananta; *atha*—thereafter (the son of Upagupta); *tat-putraḥ*—his son; *yuyudhaḥ*—by the name Yuyudha; *yat*—from Yuyudha; *subhāṣaṇaḥ*—a son named Subhāṣaṇa; *śrutaḥ tataḥ*—and the son of Subhāṣaṇa was Śruta; *jayaḥ tasmāt*—the son of Śruta was Jaya; *vijayaḥ*—a son named Vijaya; *asmāt*—from Jaya; *ṛtaḥ*—Ṛta; *sutaḥ*—a son.",
+  "synonyms": {
+    "vasvanantaḥ": "Vasvananta",
+    "atha": "thereafter (the son of Upagupta)",
+    "tat-putraḥ": "his son",
+    "yuyudhaḥ": "by the name Yuyudha",
+    "yat": "from Yuyudha",
+    "subhāṣaṇaḥ": "a son named Subhāṣaṇa",
+    "śrutaḥ tataḥ": "and the son of Subhāṣaṇa was Śruta",
+    "jayaḥ tasmāt": "the son of Śruta was Jaya",
+    "vijayaḥ": "a son named Vijaya",
+    "asmāt": "from Jaya",
+    "ṛtaḥ": "Ṛta",
+    "sutaḥ": "a son"
+  },
+  "translation": "The son of Upagupta was Vasvananta, the son of Vasvananta was Yuyudha, the son of Yuyudha was Subhāṣaṇa, and the son of Subhāṣaṇa was Śruta. The son of Śruta was Jaya, from whom there came Vijaya. The son of Vijaya was Ṛta.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

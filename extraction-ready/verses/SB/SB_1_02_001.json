@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_1_02_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.2.1",
+  "canto": 1,
+  "chapter": 2,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "vyāsa uvāca\niti sampraśna-saṁhṛṣṭo\nviprāṇāṁ raumaharṣaṇiḥ\npratipūjya vacas teṣāṁ\npravaktum upacakrame",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vyāsaḥ uvāca*—Vyāsa said; *iti*—thus; *sampraśna*—perfect inquiries; *saṁhṛṣṭaḥ*—perfectly satisfied; *viprāṇām*—of the sages there; *raumaharṣaṇiḥ*—the son of Romaharṣaṇa, namely Ugraśravā; *pratipūjya*—after thanking them; *vacaḥ*—words; *teṣām*—their; *pravaktum*—to reply to them; *upacakrame*—attempted.",
+  "synonyms": {
+    "vyāsaḥ uvāca": "Vyāsa said",
+    "iti": "thus",
+    "sampraśna": "perfect inquiries",
+    "saṁhṛṣṭaḥ": "perfectly satisfied",
+    "viprāṇām": "of the sages there",
+    "raumaharṣaṇiḥ": "the son of Romaharṣaṇa, namely Ugraśravā",
+    "pratipūjya": "after thanking them",
+    "vacaḥ": "words",
+    "teṣām": "their",
+    "pravaktum": "to reply to them",
+    "upacakrame": "attempted"
+  },
+  "translation": "Ugraśravā [Sūta Gosvāmī], the son of Romaharṣaṇa, being pleased with the questions of the brāhmaṇas, thanked them and attempted to reply.",
+  "purport_paragraphs": [
+    "The sages of Naimiṣāraṇya asked Sūta Gosvāmī six questions, and so he is answering them one by one."
+  ],
+  "purport_full": "The sages of Naimiṣāraṇya asked Sūta Gosvāmī six questions, and so he is answering them one by one.",
+  "tier": 1
+}

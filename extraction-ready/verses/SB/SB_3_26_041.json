@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_3_26_041",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.26.41",
+  "canto": 3,
+  "chapter": 26,
+  "verse_num": 41,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "rūpa-mātrād vikurvāṇāt\ntejaso daiva-coditāt\nrasa-mātram abhūt tasmād\nambho jihvā rasa-grahaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*rūpa-mātrāt*—which evolves from the subtle element form; *vikurvāṇāt*—undergoing transformation; *tejasaḥ*—from fire; *daiva-coditāt*—under a superior arrangement; *rasa-mātram*—the subtle element taste; *abhūt*—became manifested; *tasmāt*—from that; *ambhaḥ*—water; *jihvā*—the sense of taste; *rasa-grahaḥ*—which perceives taste.",
+  "synonyms": {
+    "rūpa-mātrāt": "which evolves from the subtle element form",
+    "vikurvāṇāt": "undergoing transformation",
+    "tejasaḥ": "from fire",
+    "daiva-coditāt": "under a superior arrangement",
+    "rasa-mātram": "the subtle element taste",
+    "abhūt": "became manifested",
+    "tasmāt": "from that",
+    "ambhaḥ": "water",
+    "jihvā": "the sense of taste",
+    "rasa-grahaḥ": "which perceives taste"
+  },
+  "translation": "By the interaction of fire and the visual sensation, the subtle element taste evolves under a superior arrangement. From taste, water is produced, and the tongue, which perceives taste, is also manifested.",
+  "purport_paragraphs": [
+    "The tongue is described here as the instrument for acquiring knowledge of taste. Because taste is a product of water, there is always saliva on the tongue."
+  ],
+  "purport_full": "The tongue is described here as the instrument for acquiring knowledge of taste. Because taste is a product of water, there is always saliva on the tongue.",
+  "tier": 1
+}

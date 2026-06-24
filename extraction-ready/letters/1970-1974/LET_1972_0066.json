@@ -1,0 +1,16 @@
+{
+  "letter_id": "LET_1972_0066",
+  "content_type": "letter",
+  "year": 1972,
+  "date_raw": "August 15th 1972",
+  "location": "Los AngelesLT",
+  "recipient": "Bank of America",
+  "recipient_raw": "Letter to Bank of America",
+  "letter_text": "_720815_A1Manager,Bank of America,Pico-La Cienega Branch,Los Angeles\n\nDear sir,\n\nRe:My checking Account No. 3081-61625Kindly transfer the above account with all balance to your Branch No. 366, 3849 Main Street, Culver City, which is nearer to my residence at the above address. Thanking you once more. Yours sincerely,\n\nA.C. Bhaktivedanta Swami  \nACBS/sda",
+  "word_count": 50,
+  "source_filename": "1972.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/letters/1972.md",
+  "tier": 1,
+  "authority_code": "P0D",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

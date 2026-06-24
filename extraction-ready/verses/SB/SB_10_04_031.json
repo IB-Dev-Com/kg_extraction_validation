@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_10_04_031",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.4.31",
+  "canto": 10,
+  "chapter": 4,
+  "verse_num": 31,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "evaṁ cet tarhi bhojendra\npura-grāma-vrajādiṣu\nanirdaśān nirdaśāṁś ca\nhaniṣyāmo 'dya vai śiśūn",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*evam*—thus; *cet*—if it is so; *tarhi*—then; *bhoja-indra*—O King of Bhoja; *pura-grāma-vraja-ādiṣu*—in all the towns, villages and pasturing grounds; *anirdaśān*—those who are less than ten days old; *nirdaśān ca*—and those who are just over ten days old; *haniṣyāmaḥ*—we shall kill; *adya*—beginning from today; *vai*—indeed; *śiśūn*—all such children.",
+  "synonyms": {
+    "evam": "thus",
+    "cet": "if it is so",
+    "tarhi": "then",
+    "bhoja-indra": "O King of Bhoja",
+    "pura-grāma-vraja-ādiṣu": "in all the towns, villages and pasturing grounds",
+    "anirdaśān": "those who are less than ten days old",
+    "nirdaśān ca": "and those who are just over ten days old",
+    "haniṣyāmaḥ": "we shall kill",
+    "adya": "beginning from today",
+    "vai": "indeed",
+    "śiśūn": "all such children"
+  },
+  "translation": "If this is so, O King of the Bhoja dynasty, beginning today we shall kill all the children born in all the villages, towns and pasturing grounds within the past ten days or slightly more.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_10_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.10.1",
+  "canto": 9,
+  "chapter": 10,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-śuka uvāca\nkhaṭvāṅgād dīrghabāhuś ca\nraghus tasmāt pṛthu-śravāḥ\najas tato mahā-rājas\ntasmād daśaratho 'bhavat",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *khaṭvāṅgāt*—from Mahārāja Khaṭvāṅga; *dīrghabāhuḥ*—the son named Dīrghabāhu; *ca*—and; *raghuḥ tasmāt*—from him Raghu was born; *pṛthu-śravāḥ*—saintly and celebrated; *ajaḥ*—the son named Aja; *tataḥ*—from him; *mahā-rājaḥ*—the great king called Mahārāja Daśaratha; *tasmāt*—from Aja; *daśarathaḥ*—by the name Daśaratha; *abhavat*—was born.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "khaṭvāṅgāt": "from Mahārāja Khaṭvāṅga",
+    "dīrghabāhuḥ": "the son named Dīrghabāhu",
+    "ca": "and",
+    "raghuḥ tasmāt": "from him Raghu was born",
+    "pṛthu-śravāḥ": "saintly and celebrated",
+    "ajaḥ": "the son named Aja",
+    "tataḥ": "from him",
+    "mahā-rājaḥ": "the great king called Mahārāja Daśaratha",
+    "tasmāt": "from Aja",
+    "daśarathaḥ": "by the name Daśaratha",
+    "abhavat": "was born"
+  },
+  "translation": "Śukadeva Gosvāmī said: The son of Mahārāja Khaṭvāṅga was Dīrghabāhu, and his son was the celebrated Mahārāja Raghu. From Mahārāja Raghu came Aja, and from Aja was born the great personality Mahārāja Daśaratha.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

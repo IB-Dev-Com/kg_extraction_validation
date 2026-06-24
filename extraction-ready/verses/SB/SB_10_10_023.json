@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_10_10_023",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.10.23",
+  "canto": 10,
+  "chapter": 10,
+  "verse_num": 23,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "śrī-śuka uvāca\nevam uktvā sa devarṣir\ngato nārāyaṇāśramam\nnalakūvara-maṇigrīvāv\nāsatur yamalārjunau",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī continued to speak; *evam uktvā*—thus uttering; *saḥ*—he; *devarṣiḥ*—the greatest saintly person, Nārada; *gataḥ*—left that place; *nārāyaṇa-āśramam*—for his own *āśrama,* known as Nārāyaṇa-āśrama; *nalakūvara*—Nalakūvara; *maṇigrīvau*—and Maṇigrīva; *āsatuḥ*—remained there to become; *yamala-arjunau*—twin *arjuna* trees.",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī continued to speak",
+    "evam uktvā": "thus uttering",
+    "saḥ": "he",
+    "devarṣiḥ": "the greatest saintly person, Nārada",
+    "gataḥ": "left that place",
+    "nārāyaṇa-āśramam": "for his own *āśrama,* known as Nārāyaṇa-āśrama",
+    "nalakūvara": "Nalakūvara",
+    "maṇigrīvau": "and Maṇigrīva",
+    "āsatuḥ": "remained there to become",
+    "yamala-arjunau": "twin *arjuna* trees"
+  },
+  "translation": "Śukadeva Gosvāmī continued: Having thus spoken, the great saint Devarṣi Nārada returned to his āśrama, known as Nārāyaṇa-āśrama, and Nalakūvara and Maṇigrīva became twin arjuna trees.",
+  "purport_paragraphs": [
+    "Arjuna trees are still found in many forests, and their skin is used by cardiologists to prepare medicine for heart trouble. This means that even though they are trees, they are disturbed when skinned for medical science."
+  ],
+  "purport_full": "Arjuna trees are still found in many forests, and their skin is used by cardiologists to prepare medicine for heart trouble. This means that even though they are trees, they are disturbed when skinned for medical science.",
+  "tier": 1
+}

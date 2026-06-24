@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_10_016",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.10.16",
+  "canto": 3,
+  "chapter": 10,
+  "verse_num": 16,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "bhūta-sargas tṛtīyas tu\ntan-mātro dravya-śaktimān\ncaturtha aindriyaḥ sargo\nyas tu jñāna-kriyātmakaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bhūta-sargaḥ*—creation of matter; *tṛtīyaḥ*—is the third; *tu*—but; *tat-mātraḥ*—sense perception; *dravya*—of the elements; *śaktimān*—generator; *caturthaḥ*—the fourth; *aindriyaḥ*—in the matter of the senses; *sargaḥ*—creation; *yaḥ*—that which; *tu*—but; *jñāna*—knowledge-acquiring; *kriyā*—working; *ātmakaḥ*—basically.",
+  "synonyms": {
+    "bhūta-sargaḥ": "creation of matter",
+    "tṛtīyaḥ": "is the third",
+    "tu": "but",
+    "tat-mātraḥ": "sense perception",
+    "dravya": "of the elements",
+    "śaktimān": "generator",
+    "caturthaḥ": "the fourth",
+    "aindriyaḥ": "in the matter of the senses",
+    "sargaḥ": "creation",
+    "yaḥ": "that which",
+    "jñāna": "knowledge-acquiring",
+    "kriyā": "working",
+    "ātmakaḥ": "basically"
+  },
+  "translation": "The sense perceptions are created in the third creation, and from these the elements are generated. The fourth creation is the creation of knowledge and of working capacity.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

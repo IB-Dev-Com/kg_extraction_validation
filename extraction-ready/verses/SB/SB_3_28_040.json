@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_28_040",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.28.40",
+  "canto": 3,
+  "chapter": 28,
+  "verse_num": 40,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "yatholmukād visphuliṅgād\ndhūmād vāpi sva-sambhavāt\napy ātmatvenābhimatād\nyathāgniḥ pṛthag ulmukāt",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yathā*—as; *ulmukāt*—from the flames; *visphuliṅgāt*—from the sparks; *dhūmāt*—from the smoke; *vā*—or; *api*—even; *sva-sambhavāt*—produced from itself; *api*—although; *ātmatvena*—by nature; *abhimatāt*—intimately connected; *yathā*—as; *agniḥ*—the fire; *pṛthak*—different; *ulmukāt*—from the flames.",
+  "synonyms": {
+    "yathā": "as",
+    "ulmukāt": "from the flames",
+    "visphuliṅgāt": "from the sparks",
+    "dhūmāt": "from the smoke",
+    "vā": "or",
+    "api": "although",
+    "sva-sambhavāt": "produced from itself",
+    "ātmatvena": "by nature",
+    "abhimatāt": "intimately connected",
+    "agniḥ": "the fire",
+    "pṛthak": "different"
+  },
+  "translation": "The blazing fire is different from the flames, from the sparks and from the smoke, although all are intimately connected because they are born from the same blazing wood.",
+  "purport_paragraphs": [
+    "Although the blazing firewood, the sparks, the smoke and the flame cannot stay apart because each of them is part and parcel of the fire, still they are different from one another. A less intelligent person accepts the smoke as fire, although fire and smoke are completely different. The heat and light of the fire are separate, although one cannot differentiate fire from heat and light."
+  ],
+  "purport_full": "Although the blazing firewood, the sparks, the smoke and the flame cannot stay apart because each of them is part and parcel of the fire, still they are different from one another. A less intelligent person accepts the smoke as fire, although fire and smoke are completely different. The heat and light of the fire are separate, although one cannot differentiate fire from heat and light.",
+  "tier": 1
+}

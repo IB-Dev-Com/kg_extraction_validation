@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_1_13_052",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.13.52",
+  "canto": 1,
+  "chapter": 13,
+  "verse_num": 52,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "srotobhiḥ saptabhir yā vai\nsvardhunī saptadhā vyadhāt\nsaptānāṁ prītaye nānā\nsapta-srotaḥ pracakṣate",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*srotobhiḥ*—by currents; *saptabhiḥ*—by seven (divisions); *yā*—the river; *vai*—certainly; *svardhunī*—the sacred Ganges; *saptadhā*—seven branches; *vyadhāt*—created; *saptānām*—of the seven; *prītaye*—for the satisfaction of; *nānā*—various; *sapta-srotaḥ*—seven sources; *pracakṣate*—known by name.",
+  "synonyms": {
+    "srotobhiḥ": "by currents",
+    "saptabhiḥ": "by seven (divisions)",
+    "yā": "the river",
+    "vai": "certainly",
+    "svardhunī": "the sacred Ganges",
+    "saptadhā": "seven branches",
+    "vyadhāt": "created",
+    "saptānām": "of the seven",
+    "prītaye": "for the satisfaction of",
+    "nānā": "various",
+    "sapta-srotaḥ": "seven sources",
+    "pracakṣate": "known by name"
+  },
+  "translation": "The place is called Saptasrota (divided by seven) because there the waters of the sacred Ganges divide into seven branches. This was done for the satisfaction of the seven great ṛṣis.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

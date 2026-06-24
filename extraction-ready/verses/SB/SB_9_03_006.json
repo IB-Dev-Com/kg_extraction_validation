@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_03_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.3.6",
+  "canto": 9,
+  "chapter": 3,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "apy abhadraṁ na yuṣmābhir\nbhārgavasya viceṣṭitam\nvyaktaṁ kenāpi nas tasya\nkṛtam āśrama-dūṣaṇam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*api*—alas; *abhadram*—something mischievous; *naḥ*—among us; *yuṣmābhiḥ*—by ourselves; *bhārgavasya*—of Cyavana Muni; *viceṣṭitam*—has been attempted; *vyaktam*—now it is clear; *kena api*—by someone; *naḥ*—among ourselves; *tasya*—of him (Cyavana Muni); *kṛtam*—has been done; *āśrama-dūṣaṇam*—pollution of the *āśrama.*",
+  "synonyms": {
+    "api": "alas",
+    "abhadram": "something mischievous",
+    "naḥ": "among ourselves",
+    "yuṣmābhiḥ": "by ourselves",
+    "bhārgavasya": "of Cyavana Muni",
+    "viceṣṭitam": "has been attempted",
+    "vyaktam": "now it is clear",
+    "kena api": "by someone",
+    "tasya": "of him (Cyavana Muni)",
+    "kṛtam": "has been done",
+    "āśrama-dūṣaṇam": "pollution of the *āśrama.*"
+  },
+  "translation": "How strange it is that one of us has attempted to do something wrong to Cyavana Muni, the son of Bhṛgu. It certainly appears that someone among us has polluted this āśrama.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

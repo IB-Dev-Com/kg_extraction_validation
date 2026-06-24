@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_6_06_020",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.6.20",
+  "canto": 6,
+  "chapter": 6,
+  "verse_num": 20,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "kṛśāśvo 'rciṣi bhāryāyāṁ\ndhūmaketum ajījanat\ndhiṣaṇāyāṁ vedaśiro\ndevalaṁ vayunaṁ manum",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*kṛśāśvaḥ*—Kṛśāśva; *arciṣi*—Arcis; *bhāryāyām*—in his wife; *dhūmaketum*—to Dhūmaketu; *ajījanat*—gave birth; *dhiṣaṇāyām*—in the wife known as Dhiṣaṇā; *vedaśiraḥ*—Vedaśirā; *devalam*—Devala; *vayunam*—Vayuna; *manum*—Manu.",
+  "synonyms": {
+    "kṛśāśvaḥ": "Kṛśāśva",
+    "arciṣi": "Arcis",
+    "bhāryāyām": "in his wife",
+    "dhūmaketum": "to Dhūmaketu",
+    "ajījanat": "gave birth",
+    "dhiṣaṇāyām": "in the wife known as Dhiṣaṇā",
+    "vedaśiraḥ": "Vedaśirā",
+    "devalam": "Devala",
+    "vayunam": "Vayuna",
+    "manum": "Manu"
+  },
+  "translation": "Kṛśāśva had two wives, named Arcis and Dhiṣaṇā. In the wife named Arcis he begot Dhūmaketu and in Dhiṣaṇā he begot four sons, named Vedaśirā, Devala, Vayuna and Manu.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

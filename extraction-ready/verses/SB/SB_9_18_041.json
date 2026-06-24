@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_18_041",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.18.41",
+  "canto": 9,
+  "chapter": 18,
+  "verse_num": 41,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "turvasuś coditaḥ pitrā\ndruhyuś cānuś ca bhārata\npratyācakhyur adharmajñā\nhy anitye nitya-buddhayaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*turvasuḥ*—Turvasu, another son; *coditaḥ*—requested; *pitrā*—by the father (to exchange old age and invalidity for his youth); *druhyuḥ*—Druhyu, another son; *ca*—and; *anuḥ*—Anu, another son; *ca*—also; *bhārata*—O King Parīkṣit; *pratyācakhyuḥ*—refused to accept; *adharma-jñāḥ*—because they did not know religious principles; *hi*—indeed; *a-nitye*—temporary youth; *nitya-buddhayaḥ*—thinking to be permanent.",
+  "synonyms": {
+    "turvasuḥ": "Turvasu, another son",
+    "coditaḥ": "requested",
+    "pitrā": "by the father (to exchange old age and invalidity for his youth)",
+    "druhyuḥ": "Druhyu, another son",
+    "ca": "also",
+    "anuḥ": "Anu, another son",
+    "bhārata": "O King Parīkṣit",
+    "pratyācakhyuḥ": "refused to accept",
+    "adharma-jñāḥ": "because they did not know religious principles",
+    "hi": "indeed",
+    "a-nitye": "temporary youth",
+    "nitya-buddhayaḥ": "thinking to be permanent"
+  },
+  "translation": "O Mahārāja Parīkṣit, Yayāti similarly requested his sons Turvasu, Druhyu and Anu to exchange their youth for his old age, but because they were unaware of religious principles, they thought that their flickering youth was eternal, and therefore they refused to carry out their father's order.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_4_06_021",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.6.21",
+  "canto": 4,
+  "chapter": 6,
+  "verse_num": 21,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "karṇāntraikapadāśvāsyair\nnirjuṣṭaṁ vṛka-nābhibhiḥ\nkadalī-khaṇḍa-saṁruddha-\nnalinī-pulina-śriyam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*karṇāntra*—by the *karṇāntra*; *ekapada*—the *ekapada*; *aśvāsyaiḥ*—by the *aśvāsya*; *nirjuṣṭam*—fully enjoyed; *vṛka-nābhibhiḥ*—by the *vṛka* and *nābhi,* or *kastūrī* deer; *kadalī*—of banana trees; *khaṇḍa*—with groups; *saṁruddha*—covered; *nalinī*—of small lakes filled with lotus flowers; *pulina*—with the sandy banks; *śriyam*—very beautiful.",
+  "synonyms": {
+    "karṇāntra": "by the *karṇāntra*",
+    "ekapada": "the *ekapada*",
+    "aśvāsyaiḥ": "by the *aśvāsya*",
+    "nirjuṣṭam": "fully enjoyed",
+    "vṛka-nābhibhiḥ": "by the *vṛka* and *nābhi,* or *kastūrī* deer",
+    "kadalī": "of banana trees",
+    "khaṇḍa": "with groups",
+    "saṁruddha": "covered",
+    "nalinī": "of small lakes filled with lotus flowers",
+    "pulina": "with the sandy banks",
+    "śriyam": "very beautiful"
+  },
+  "translation": "There are varieties of deer, such as karṇāntra, ekapada, aśvāsya, vṛka and kastūrī, the deer which bears musk. Besides the deer there are many banana trees which decorate the small hillside lakes very nicely.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

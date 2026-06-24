@@ -1,0 +1,26 @@
+{
+  "verse_id": "SB_5_21_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 5.21.6",
+  "canto": 5,
+  "chapter": 21,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-05.md",
+  "verse_text": "yāvad dakṣiṇāyanam ahāni vardhante yāvad udagayanaṁ rātrayaḥ.",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yāvat*—until; *dakṣiṇa-ayanam*—the sun passes to the southern side; *ahāni*—the days; *vardhante*—increase; *yāvat*—until; *udagayanam*—the sun passes to the northern side; *rātrayaḥ*—the nights.",
+  "synonyms": {
+    "yāvat": "until",
+    "dakṣiṇa-ayanam": "the sun passes to the southern side",
+    "ahāni": "the days",
+    "vardhante": "increase",
+    "udagayanam": "the sun passes to the northern side",
+    "rātrayaḥ": "the nights"
+  },
+  "translation": "Until the sun travels to the south the days grow longer, and until it travels to the north the nights grow longer.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

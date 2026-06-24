@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_06_020",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.6.20",
+  "canto": 9,
+  "chapter": 6,
+  "verse_num": 20,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "purañjayasya putro 'bhūd\nanenās tat-sutaḥ pṛthuḥ\nviśvagandhis tataś candro\nyuvanāśvas tu tat-sutaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*purañjayasya*—of Purañjaya; *putraḥ*—son; *abhūt*—was born; *anenāḥ*—by the name Anenā; *tat-sutaḥ*—his son; *pṛthuḥ*—of the name Pṛthu; *viśvagandhiḥ*—of the name Viśvagandhi; *tataḥ*—his son; *candraḥ*—by the name Candra; *yuvanāśvaḥ*—of the name Yuvanāśva; *tu*—indeed; *tat-sutaḥ*—his son.",
+  "synonyms": {
+    "purañjayasya": "of Purañjaya",
+    "putraḥ": "son",
+    "abhūt": "was born",
+    "anenāḥ": "by the name Anenā",
+    "tat-sutaḥ": "his son",
+    "pṛthuḥ": "of the name Pṛthu",
+    "viśvagandhiḥ": "of the name Viśvagandhi",
+    "tataḥ": "his son",
+    "candraḥ": "by the name Candra",
+    "yuvanāśvaḥ": "of the name Yuvanāśva",
+    "tu": "indeed"
+  },
+  "translation": "The son of Purañjaya was known as Anenā, Anenā's son was Pṛthu, and Pṛthu's son was Viśvagandhi. Viśvagandhi's son was Candra, and Candra's son was Yuvanāśva.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

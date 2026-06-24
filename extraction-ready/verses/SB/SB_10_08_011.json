@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_10_08_011",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.8.11",
+  "canto": 10,
+  "chapter": 8,
+  "verse_num": 11,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "śrī-śuka uvāca\nevaṁ samprārthito vipraḥ\nsva-cikīrṣitam eva tat\ncakāra nāma-karaṇaṁ\ngūḍho rahasi bālayoḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-śukaḥ uvāca*—Śrī Śukadeva Gosvāmī said; *evam*—in this way; *samprārthitaḥ*—being eagerly requested; *vipraḥ*—the *brāhmaṇa* Gargamuni; *sva-cikīrṣitam eva*—which he already desired to do and for which he had gone there; *tat*—that; *cakāra*—performed; *nāma-karaṇam*—the name-giving ceremony; *gūḍhaḥ*—confidentially; *rahasi*—in a secluded place; *bālayoḥ*—of the two boys (Kṛṣṇa and Balarāma).",
+  "synonyms": {
+    "śrī-śukaḥ uvāca": "Śrī Śukadeva Gosvāmī said",
+    "evam": "in this way",
+    "samprārthitaḥ": "being eagerly requested",
+    "vipraḥ": "the *brāhmaṇa* Gargamuni",
+    "sva-cikīrṣitam eva": "which he already desired to do and for which he had gone there",
+    "tat": "that",
+    "cakāra": "performed",
+    "nāma-karaṇam": "the name-giving ceremony",
+    "gūḍhaḥ": "confidentially",
+    "rahasi": "in a secluded place",
+    "bālayoḥ": "of the two boys (Kṛṣṇa and Balarāma)"
+  },
+  "translation": "Śukadeva Gosvāmī continued: Having thus been especially requested by Nanda Mahārāja to do that which he already desired to do, Gargamuni performed the name-giving ceremony for Kṛṣṇa and Balarāma in a solitary place.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

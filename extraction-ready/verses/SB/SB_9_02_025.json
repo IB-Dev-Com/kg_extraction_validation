@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_02_025",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.25",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 25,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "viviṁśateḥ suto rambhaḥ\nkhanīnetro 'sya dhārmikaḥ\nkarandhamo mahārāja\ntasyāsīd ātmajo nṛpa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*viviṁśateḥ*—from Viviṁśati; *sutaḥ*—the son; *rambhaḥ*—named Rambha; *khanīnetraḥ*—named Khanīnetra; *asya*—of Rambha; *dhārmikaḥ*—very religious; *karandhamaḥ*—named Karandhama; *mahārāja*—O King; *tasya*—of him (Khanīnetra); *āsīt*—was; *ātmajaḥ*—the son; *nṛpa*—O King.",
+  "synonyms": {
+    "viviṁśateḥ": "from Viviṁśati",
+    "sutaḥ": "the son",
+    "rambhaḥ": "named Rambha",
+    "khanīnetraḥ": "named Khanīnetra",
+    "asya": "of Rambha",
+    "dhārmikaḥ": "very religious",
+    "karandhamaḥ": "named Karandhama",
+    "mahārāja": "O King",
+    "tasya": "of him (Khanīnetra)",
+    "āsīt": "was",
+    "ātmajaḥ": "the son",
+    "nṛpa": "O King"
+  },
+  "translation": "The son of Viviṁśati was Rambha, whose son was the great and religious King Khanīnetra. O King, the son of Khanīnetra was King Karandhama.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_7_13_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.13.19",
+  "canto": 7,
+  "chapter": 13,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "kaviḥ kalpo nipuṇa-dṛk\ncitra-priya-kathaḥ samaḥ\nlokasya kurvataḥ karma\nśeṣe tad-vīkṣitāpi vā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*kaviḥ*—very learned; *kalpaḥ*—expert; *nipuṇa-dṛk*—intelligent; *citra-priya-kathaḥ*—able to speak palatable words that are pleasing to the heart; *samaḥ*—equipoised; *lokasya*—of the people in general; *kurvataḥ*—engaged in; *karma*—fruitive work; *śeṣe*—you lie down; *tat-vīkṣitā*—seeing them all; *api*—although; *vā*—either.",
+  "synonyms": {
+    "kaviḥ": "very learned",
+    "kalpaḥ": "expert",
+    "nipuṇa-dṛk": "intelligent",
+    "citra-priya-kathaḥ": "able to speak palatable words that are pleasing to the heart",
+    "samaḥ": "equipoised",
+    "lokasya": "of the people in general",
+    "kurvataḥ": "engaged in",
+    "karma": "fruitive work",
+    "śeṣe": "you lie down",
+    "tat-vīkṣitā": "seeing them all",
+    "api": "although",
+    "vā": "either"
+  },
+  "translation": "Your Honor appears learned, expert and intelligent in every way. You can speak very well, saying things that are pleasing to the heart. You see that people in general are engaged in fruitive activities, yet you are lying here inactive.",
+  "purport_paragraphs": [
+    "Prahlāda Mahārāja studied the bodily features of the saintly person, and through the saint's physiognomy Prahlāda Mahārāja could understand that he was intelligent and expert, although he was lying down and not doing anything. Prahlāda was naturally inquisitive about why he was lying there inactive."
+  ],
+  "purport_full": "Prahlāda Mahārāja studied the bodily features of the saintly person, and through the saint's physiognomy Prahlāda Mahārāja could understand that he was intelligent and expert, although he was lying down and not doing anything. Prahlāda was naturally inquisitive about why he was lying there inactive.",
+  "tier": 1
+}

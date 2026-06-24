@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_8_01_023",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.1.23",
+  "canto": 8,
+  "chapter": 1,
+  "verse_num": 23,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "tṛtīya uttamo nāma\npriyavrata-suto manuḥ\npavanaḥ sṛñjayo yajña-\nhotrādyās tat-sutā nṛpa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tṛtīyaḥ*—the third; *uttamaḥ*—Uttama; *nāma*—named; *priyavrata*—of King Priyavrata; *sutaḥ*—the son; *manuḥ*—he became the Manu; *pavanaḥ*—Pavana; *sṛñjayaḥ*—Sṛñjaya; *yajñahotra-ādyāḥ*—Yajñahotra and others; *tat-sutāḥ*—the sons of Uttama; *nṛpa*—O King.",
+  "synonyms": {
+    "tṛtīyaḥ": "the third",
+    "uttamaḥ": "Uttama",
+    "nāma": "named",
+    "priyavrata": "of King Priyavrata",
+    "sutaḥ": "the son",
+    "manuḥ": "he became the Manu",
+    "pavanaḥ": "Pavana",
+    "sṛñjayaḥ": "Sṛñjaya",
+    "yajñahotra-ādyāḥ": "Yajñahotra and others",
+    "tat-sutāḥ": "the sons of Uttama",
+    "nṛpa": "O King"
+  },
+  "translation": "O King, the third Manu, Uttama, was the son of King Priyavrata. Among the sons of this Manu were Pavana, Sṛñjaya and Yajñahotra.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

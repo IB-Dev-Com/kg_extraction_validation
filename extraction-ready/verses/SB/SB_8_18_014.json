@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_8_18_014",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.18.14",
+  "canto": 8,
+  "chapter": 18,
+  "verse_num": 14,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "tasyopanīyamānasya\nsāvitrīṁ savitābravīt\nbṛhaspatir brahma-sūtraṁ\nmekhalāṁ kaśyapo 'dadāt",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasya*—of Lord Vāmanadeva; *upanīyamānasya*—at the time of His being offered the sacred thread ceremony; *sāvitrīm*—the Gāyatrī *mantra*; *savitā*—the sun-god; *abravīt*—chanted; *bṛhaspatiḥ*—Bṛhaspati, the *guru* of the demigods; *brahma-sūtram*—the sacred thread; *mekhalām*—the belt of straw; *kaśyapaḥ*—Kaśyapa Muni; *adadāt*—offered.",
+  "synonyms": {
+    "tasya": "of Lord Vāmanadeva",
+    "upanīyamānasya": "at the time of His being offered the sacred thread ceremony",
+    "sāvitrīm": "the Gāyatrī *mantra*",
+    "savitā": "the sun-god",
+    "abravīt": "chanted",
+    "bṛhaspatiḥ": "Bṛhaspati, the *guru* of the demigods",
+    "brahma-sūtram": "the sacred thread",
+    "mekhalām": "the belt of straw",
+    "kaśyapaḥ": "Kaśyapa Muni",
+    "adadāt": "offered"
+  },
+  "translation": "At the sacred thread ceremony of Vāmanadeva, the sun-god personally uttered the Gāyatrī mantra, Bṛhaspati offered the sacred thread, and Kaśyapa Muni offered a straw belt.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

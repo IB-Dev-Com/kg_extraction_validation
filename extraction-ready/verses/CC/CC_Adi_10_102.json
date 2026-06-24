@@ -1,0 +1,30 @@
+{
+  "verse_id": "CC_Adi_10_102",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 10.102",
+  "lila": "Adi",
+  "chapter": 10,
+  "verse_num": 102,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "sārdha sapta-prahara kare bhaktira sādhane\ncāri daṇḍa nidrā, seha nahe kona-dine",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sārdha*—one and a half hours; *sapta-prahara*—seven *praharas* (twenty-one hours); *kare*—does; *bhaktira*—of devotional service; *sādhane*—in execution; *cāri daṇḍa*—about two hours; *nidrā*—sleeping; *seha*—that also; *nahe*—not; *kona-dine*—some days.",
+  "synonyms": {
+    "sārdha": "one and a half hours",
+    "sapta-prahara": "seven *praharas* (twenty-one hours)",
+    "kare": "does",
+    "bhaktira": "of devotional service",
+    "sādhane": "in execution",
+    "cāri daṇḍa": "about two hours",
+    "nidrā": "sleeping",
+    "seha": "that also",
+    "nahe": "not",
+    "kona-dine": "some days"
+  },
+  "translation": "He engaged himself in devotional service for more than twenty-two and a half hours a day, and for less than two hours he slept, although on some days that also was not possible.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

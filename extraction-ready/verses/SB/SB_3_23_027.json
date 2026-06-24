@@ -1,0 +1,36 @@
+{
+  "verse_id": "SB_3_23_027",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.23.27",
+  "canto": 3,
+  "chapter": 23,
+  "verse_num": 27,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "tāṁ dṛṣṭvā sahasotthāya\nprocuḥ prāñjalayaḥ striyaḥ\nvayaṁ karma-karīs tubhyaṁ\nśādhi naḥ karavāma kim",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tām*—her; *dṛṣṭvā*—seeing; *sahasā*—suddenly; *utthāya*—rising; *procuḥ*—they said; *prāñjalayaḥ*—with folded hands; *striyaḥ*—the damsels; *vayam*—we; *karma-karīḥ*—maidservants; *tubhyam*—for you; *śādhi*—please tell; *naḥ*—us; *karavāma*—we can do; *kim*—what.",
+  "synonyms": {
+    "tām": "her",
+    "dṛṣṭvā": "seeing",
+    "sahasā": "suddenly",
+    "utthāya": "rising",
+    "procuḥ": "they said",
+    "prāñjalayaḥ": "with folded hands",
+    "striyaḥ": "the damsels",
+    "vayam": "we",
+    "karma-karīḥ": "maidservants",
+    "tubhyam": "for you",
+    "śādhi": "please tell",
+    "naḥ": "us",
+    "karavāma": "we can do",
+    "kim": "what"
+  },
+  "translation": "Seeing her, the damsels suddenly rose and said with folded hands, \"We are your maidservants. Tell us what we can do for you.\"",
+  "purport_paragraphs": [
+    "While Devahūti was thinking of what to do in that great palace in her dirty clothes, there were at once, by the yogic powers of Kardama Muni, one thousand maidservants prepared to serve her. They appeared before Devahūti within the water and presented themselves as her maidservants, simply awaiting her orders."
+  ],
+  "purport_full": "While Devahūti was thinking of what to do in that great palace in her dirty clothes, there were at once, by the yogic powers of Kardama Muni, one thousand maidservants prepared to serve her. They appeared before Devahūti within the water and presented themselves as her maidservants, simply awaiting her orders.",
+  "tier": 1
+}

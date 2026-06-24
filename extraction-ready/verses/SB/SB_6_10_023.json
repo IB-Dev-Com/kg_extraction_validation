@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_6_10_023",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.10.23",
+  "canto": 6,
+  "chapter": 10,
+  "verse_num": 23,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "śūlaiḥ paraśvadhaiḥ khaḍgaiḥ\nśataghnībhir bhuśuṇḍibhiḥ\nsarvato 'vākiran śastrair\nastraiś ca vibudharṣabhān",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śūlaiḥ*—by spears; *paraśvadhaiḥ*—by axes; *khaḍgaiḥ*—by swords; *śataghnībhiḥ*—by *śataghnīs*; *bhuśuṇḍibhiḥ*—by *bhuśuṇḍis*; *sarvataḥ*—all around; *avākiran*—scattered; *śastraiḥ*—with weapons; *astraiḥ*—with arrows; *ca*—and; *vibudha-ṛṣabhān*—the chiefs of the demigods.",
+  "synonyms": {
+    "śūlaiḥ": "by spears",
+    "paraśvadhaiḥ": "by axes",
+    "khaḍgaiḥ": "by swords",
+    "śataghnībhiḥ": "by *śataghnīs*",
+    "bhuśuṇḍibhiḥ": "by *bhuśuṇḍis*",
+    "sarvataḥ": "all around",
+    "avākiran": "scattered",
+    "śastraiḥ": "with weapons",
+    "astraiḥ": "with arrows",
+    "ca": "and",
+    "vibudha-ṛṣabhān": "the chiefs of the demigods"
+  },
+  "translation": "Armed with lances, tridents, axes, swords and other weapons like śataghnīs and bhuśuṇḍis, the demons attacked from different directions and scattered all the chiefs of the demigod armies.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

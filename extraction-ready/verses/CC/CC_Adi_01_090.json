@@ -1,0 +1,31 @@
+{
+  "verse_id": "CC_Adi_01_090",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 1.90",
+  "lila": "Adi",
+  "chapter": 1,
+  "verse_num": 90,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "ajñāna-tamera nāma kahiye 'kaitava'\ndharma-artha-kāma-mokṣa-vāñchā ādi saba",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ajñāna-tamera*—of the darkness of ignorance; *nāma*—name; *kahiye*—I call; *kaitava*—cheating process; *dharma*—religiosity; *artha*—economic development; *kāma*—sense gratification; *mokṣa*—liberation; *vāñchā*—desire for; *ādi*—and so on; *saba*—all.",
+  "synonyms": {
+    "ajñāna-tamera": "of the darkness of ignorance",
+    "nāma": "name",
+    "kahiye": "I call",
+    "kaitava": "cheating process",
+    "dharma": "religiosity",
+    "artha": "economic development",
+    "kāma": "sense gratification",
+    "mokṣa": "liberation",
+    "vāñchā": "desire for",
+    "ādi": "and so on",
+    "saba": "all"
+  },
+  "translation": "The darkness of ignorance is called kaitava, the way of cheating, which begins with religiosity, economic development, sense gratification and liberation.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

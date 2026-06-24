@@ -1,0 +1,27 @@
+{
+  "verse_id": "CC_Adi_02_075",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 2.75",
+  "lila": "Adi",
+  "chapter": 2,
+  "verse_num": 75,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "anuvāda nā kahiyā nā kahi vidheya\nāge anuvāda kahi, paścād vidheya",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*anuvāda*—the subject; *nā kahiyā*—not saying; *nā*—not; *kahi*—I say; *vidheya*—the predicate; *āge*—first; *anuvāda*—the subject; *kahi*—I say; *paścāt*—afterwards; *vidheya*—the predicate.",
+  "synonyms": {
+    "anuvāda": "the subject",
+    "nā kahiyā": "not saying",
+    "nā": "not",
+    "kahi": "I say",
+    "vidheya": "the predicate",
+    "āge": "first",
+    "paścāt": "afterwards"
+  },
+  "translation": "\"If I do not state a subject, I do not state a predicate. First I speak the former and then I speak the latter.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

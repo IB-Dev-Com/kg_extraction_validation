@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_10_04_040",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.4.40",
+  "canto": 10,
+  "chapter": 4,
+  "verse_num": 40,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "tasmāt sarvātmanā rājan\nbrāhmaṇān brahma-vādinaḥ\ntapasvino yajña-śīlān\ngāś ca hanmo havir-dughāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasmāt*—therefore; *sarva-ātmanā*—in every respect; *rājan*—O King; *brāhmaṇān*—the *brāhmaṇas*; *brahma-vādinaḥ*—who maintain the brahminical culture, centered around Viṣṇu; *tapasvinaḥ*—persons who are engaged in austerities; *yajña-śīlān*—persons engaged in offering sacrifices; *gāḥ ca*—cows and persons engaged in protecting cows; *hanmaḥ*—we shall kill; *haviḥ-dughāḥ*—because they supply milk, from which clarified butter is obtained for the offering of sacrifice.",
+  "synonyms": {
+    "tasmāt": "therefore",
+    "sarva-ātmanā": "in every respect",
+    "rājan": "O King",
+    "brāhmaṇān": "the *brāhmaṇas*",
+    "brahma-vādinaḥ": "who maintain the brahminical culture, centered around Viṣṇu",
+    "tapasvinaḥ": "persons who are engaged in austerities",
+    "yajña-śīlān": "persons engaged in offering sacrifices",
+    "gāḥ ca": "cows and persons engaged in protecting cows",
+    "hanmaḥ": "we shall kill",
+    "haviḥ-dughāḥ": "because they supply milk, from which clarified butter is obtained for the offering of sacrifice"
+  },
+  "translation": "O King, we, who are your adherents in all respects, shall therefore kill the Vedic brāhmaṇas, the persons engaged in offering sacrifices and austerities, and the cows that supply milk, from which clarified butter is obtained for the ingredients of sacrifice.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

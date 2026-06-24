@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_02_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.2.10",
+  "canto": 9,
+  "chapter": 2,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "evaṁ śaptas tu guruṇā\npratyagṛhṇāt kṛtāñjaliḥ\nadhārayad vrataṁ vīra\nūrdhva-retā muni-priyam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*evam*—in this way; *śaptaḥ*—having been cursed; *tu*—but; *guruṇā*—by his spiritual master; *pratyagṛhṇāt*—he (Pṛṣadhra) accepted; *kṛta-añjaliḥ*—with folded hands; *adhārayat*—took up, assumed; *vratam*—the vow of *brahmacarya*; *vīraḥ*—that hero; *ūrdhva-retāḥ*—having controlled his senses; *muni-priyam*—which is approved by the great sages.",
+  "synonyms": {
+    "evam": "in this way",
+    "śaptaḥ": "having been cursed",
+    "tu": "but",
+    "guruṇā": "by his spiritual master",
+    "pratyagṛhṇāt": "he (Pṛṣadhra) accepted",
+    "kṛta-añjaliḥ": "with folded hands",
+    "adhārayat": "took up, assumed",
+    "vratam": "the vow of *brahmacarya*",
+    "vīraḥ": "that hero",
+    "ūrdhva-retāḥ": "having controlled his senses",
+    "muni-priyam": "which is approved by the great sages"
+  },
+  "translation": "When the hero Pṛṣadhra was thus cursed by his spiritual master, he accepted the curse with folded hands. Then, having controlled his senses, he took the vow of brahmacarya, which is approved by all great sages.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

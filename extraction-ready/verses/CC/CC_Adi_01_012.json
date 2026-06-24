@@ -1,0 +1,32 @@
+{
+  "verse_id": "CC_Adi_01_012",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 1.12",
+  "lila": "Adi",
+  "chapter": 1,
+  "verse_num": 12,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "mahā-viṣṇur jagat-kartā\nmāyayā yaḥ sṛjaty adaḥ\ntasyāvatāra evāyam\nadvaitācārya īśvaraḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*mahā-viṣṇuḥ*—Mahā-Viṣṇu, the resting place of the efficient cause; *jagat-kartā*—the creator of the cosmic world; *māyayā*—by the illusory energy; *yaḥ*—who; *sṛjati*—creates; *adaḥ*—that universe; *tasya*—His; *avatāraḥ*—incarnation; *eva*—certainly; *ayam*—this; *advaita-ācāryaḥ*—of the name Advaita Ācārya; *īśvaraḥ*—the Supreme Lord, the resting place of the material cause.",
+  "synonyms": {
+    "mahā-viṣṇuḥ": "Mahā-Viṣṇu, the resting place of the efficient cause",
+    "jagat-kartā": "the creator of the cosmic world",
+    "māyayā": "by the illusory energy",
+    "yaḥ": "who",
+    "sṛjati": "creates",
+    "adaḥ": "that universe",
+    "tasya": "His",
+    "avatāraḥ": "incarnation",
+    "eva": "certainly",
+    "ayam": "this",
+    "advaita-ācāryaḥ": "of the name Advaita Ācārya",
+    "īśvaraḥ": "the Supreme Lord, the resting place of the material cause"
+  },
+  "translation": "Lord Advaita Ācārya is the incarnation of Mahā-Viṣṇu, whose main function is to create the cosmic world through the actions of Māyā.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

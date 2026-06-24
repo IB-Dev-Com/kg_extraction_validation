@@ -1,0 +1,25 @@
+{
+  "lecture_id": "LEC_1974_741016le-mayapur",
+  "content_type": "lecture",
+  "lecture_type": "Lecture",
+  "title": "Lecture (Bengali)",
+  "date_raw": "October 16th 1974",
+  "year": 1974,
+  "location": "Māyāpur",
+  "audio_file": "741016LE-MAYAPUR.mp3",
+  "source_filename": "741016le-mayapur.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/lectures-and-conversations/1974/741016le-mayapur.md",
+  "content_text": "[Audio only. This recording has no written transcript; the class was given in Bengali.]",
+  "segments": [
+    {
+      "segment_num": 1,
+      "text": "[Audio only. This recording has no written transcript; the class was given in Bengali.]",
+      "word_count": 14
+    }
+  ],
+  "total_word_count": 14,
+  "segment_count": 1,
+  "tier": 2,
+  "authority_code": "P0B",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

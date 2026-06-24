@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_12_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.12.8",
+  "canto": 3,
+  "chapter": 12,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "sa vai ruroda devānāṁ\npūrvajo bhagavān bhavaḥ\nnāmāni kuru me dhātaḥ\nsthānāni ca jagad-guro",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*saḥ*—he; *vai*—certainly; *ruroda*—cried loudly; *devānām pūrvajaḥ*—the eldest of all demigods; *bhagavān*—the most powerful; *bhavaḥ*—Lord Śiva; *nāmāni*—different names; *kuru*—designate; *me*—my; *dhātaḥ*—O destiny maker; *sthānāni*—places; *ca*—also; *jagat-guro*—O teacher of the universe.",
+  "synonyms": {
+    "saḥ": "he",
+    "vai": "certainly",
+    "ruroda": "cried loudly",
+    "devānām pūrvajaḥ": "the eldest of all demigods",
+    "bhagavān": "the most powerful",
+    "bhavaḥ": "Lord Śiva",
+    "nāmāni": "different names",
+    "kuru": "designate",
+    "me": "my",
+    "dhātaḥ": "O destiny maker",
+    "sthānāni": "places",
+    "ca": "also",
+    "jagat-guro": "O teacher of the universe"
+  },
+  "translation": "After his birth he began to cry: O destiny maker, teacher of the universe, kindly designate my name and place.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

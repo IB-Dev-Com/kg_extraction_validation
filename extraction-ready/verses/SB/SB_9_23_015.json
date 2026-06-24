@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_23_015",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.23.15",
+  "canto": 9,
+  "chapter": 23,
+  "verse_num": 15,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "ārabdhas tasya gāndhāras\ntasya dharmas tato dhṛtaḥ\ndhṛtasya durmadas tasmāt\npracetāḥ prācetasaḥ śatam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ārabdhaḥ*—Ārabdha (was the son of Setu); *tasya*—of him (Ārabdha); *gāndhāraḥ*—a son named Gāndhāra; *tasya*—of him (Gāndhāra); *dharmaḥ*—a son known as Dharma; *tataḥ*—from him (Dharma); *dhṛtaḥ*—a son named Dhṛta; *dhṛtasya*—of Dhṛta; *durmadaḥ*—a son named Durmada; *tasmāt*—from him (Durmada); *pracetāḥ*—a son named Pracetā; *prācetasaḥ*—of Pracetā; *śatam*—there were one hundred sons.",
+  "synonyms": {
+    "ārabdhaḥ": "Ārabdha (was the son of Setu)",
+    "tasya": "of him (Gāndhāra)",
+    "gāndhāraḥ": "a son named Gāndhāra",
+    "dharmaḥ": "a son known as Dharma",
+    "tataḥ": "from him (Dharma)",
+    "dhṛtaḥ": "a son named Dhṛta",
+    "dhṛtasya": "of Dhṛta",
+    "durmadaḥ": "a son named Durmada",
+    "tasmāt": "from him (Durmada)",
+    "pracetāḥ": "a son named Pracetā",
+    "prācetasaḥ": "of Pracetā",
+    "śatam": "there were one hundred sons"
+  },
+  "translation": "The son of Setu was Ārabdha, Ārabdha's son was Gāndhāra, and Gāndhāra's son was Dharma. Dharma's son was Dhṛta, Dhṛta's son was Durmada, and Durmada's son was Pracetā, who had one hundred sons.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,29 @@
+{
+  "verse_id": "SB_5_17_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 5.17.10",
+  "canto": 5,
+  "chapter": 17,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-05.md",
+  "verse_text": "anye ca nadā nadyaś ca varṣe varṣe santi bahuśo merv-ādi-giri-duhitaraḥ śataśaḥ.",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*anye*—many others; *ca*—also; *nadāḥ*—rivers; *nadyaḥ*—small rivers; *ca*—and; *varṣe varṣe*—in each tract of land; *santi*—are; *bahuśaḥ*—of many varieties; *meru-ādi-giri-duhitaraḥ*—daughters of the mountains beginning with Meru; *śataśaḥ*—in the hundreds.",
+  "synonyms": {
+    "anye": "many others",
+    "ca": "and",
+    "nadāḥ": "rivers",
+    "nadyaḥ": "small rivers",
+    "varṣe varṣe": "in each tract of land",
+    "santi": "are",
+    "bahuśaḥ": "of many varieties",
+    "meru-ādi-giri-duhitaraḥ": "daughters of the mountains beginning with Meru",
+    "śataśaḥ": "in the hundreds"
+  },
+  "translation": "Many other rivers, both big and small, flow from the top of Mount Meru. These rivers are like daughters of the mountain, and they flow to the various tracts of land in hundreds of branches.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

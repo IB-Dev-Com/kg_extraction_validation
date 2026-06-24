@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_8_07_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.7.6",
+  "canto": 8,
+  "chapter": 7,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "mathyamāne 'rṇave so 'drir\nanādhāro hy apo 'viśat\ndhriyamāṇo 'pi balibhir\ngauravāt pāṇḍu-nandana",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*mathyamāne*—while the churning was going on; *arṇave*—in the ocean of milk; *saḥ*—that; *adriḥ*—hill; *anādhāraḥ*—without being supported by anything; *hi*—indeed; *apaḥ*—in the water; *aviśat*—drowned; *dhriyamāṇaḥ*—captured; *api*—although; *balibhiḥ*—by the powerful demigods and demons; *gauravāt*—from being very heavy; *pāṇḍu-nandana*—O son of Pāṇḍu (Mahārāja Parīkṣit).",
+  "synonyms": {
+    "mathyamāne": "while the churning was going on",
+    "arṇave": "in the ocean of milk",
+    "saḥ": "that",
+    "adriḥ": "hill",
+    "anādhāraḥ": "without being supported by anything",
+    "hi": "indeed",
+    "apaḥ": "in the water",
+    "aviśat": "drowned",
+    "dhriyamāṇaḥ": "captured",
+    "api": "although",
+    "balibhiḥ": "by the powerful demigods and demons",
+    "gauravāt": "from being very heavy",
+    "pāṇḍu-nandana": "O son of Pāṇḍu (Mahārāja Parīkṣit)"
+  },
+  "translation": "O son of the Pāṇḍu dynasty, when Mandara Mountain was thus being used as a churning rod in the ocean of milk, it had no support, and therefore although held by the strong hands of the demigods and demons, it sank into the water.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

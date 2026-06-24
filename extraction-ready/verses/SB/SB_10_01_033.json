@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_10_01_033",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.1.33",
+  "canto": 10,
+  "chapter": 1,
+  "verse_num": 33,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "śaṅkha-tūrya-mṛdaṅgāś ca\nnedur dundubhayaḥ samam\nprayāṇa-prakrame tāta\nvara-vadhvoḥ sumaṅgalam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śaṅkha*—conchshells; *tūrya*—bugles; *mṛdaṅgāḥ*—drums; *ca*—also; *neduḥ*—vibrated; *dundubhayaḥ*—kettledrums; *samam*—in concert; *prayāṇa-prakrame*—at the time of departure; *tāta*—O beloved son; *vara-vadhvoḥ*—of the bridegroom and the bride; *su-maṅgalam*—for the purpose of their auspicious departure.",
+  "synonyms": {
+    "śaṅkha": "conchshells",
+    "tūrya": "bugles",
+    "mṛdaṅgāḥ": "drums",
+    "ca": "also",
+    "neduḥ": "vibrated",
+    "dundubhayaḥ": "kettledrums",
+    "samam": "in concert",
+    "prayāṇa-prakrame": "at the time of departure",
+    "tāta": "O beloved son",
+    "vara-vadhvoḥ": "of the bridegroom and the bride",
+    "su-maṅgalam": "for the purpose of their auspicious departure"
+  },
+  "translation": "O beloved son, Mahārāja Parīkṣit, when the bride and bridegroom were ready to start, conchshells, bugles, drums and kettledrums all vibrated in concert for their auspicious departure.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_3_19_021",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.19.21",
+  "canto": 3,
+  "chapter": 19,
+  "verse_num": 21,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "bahubhir yakṣa-rakṣobhiḥ\npatty-aśva-ratha-kuñjaraiḥ\nātatāyibhir utsṛṣṭā\nhiṁsrā vāco 'tivaiśasāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bahubhiḥ*—by many; *yakṣa-rakṣobhiḥ*—Yakṣas and Rākṣasas; *patti*—marching on foot; *aśva*—on horses; *ratha*—on chariots; *kuñjaraiḥ*—or on elephants; *ātatāyibhiḥ*—ruffians; *utsṛṣṭāḥ*—were uttered; *hiṁsrāḥ*—cruel; *vācaḥ*—words; *ati-vaiśasāḥ*—murderous.",
+  "synonyms": {
+    "bahubhiḥ": "by many",
+    "yakṣa-rakṣobhiḥ": "Yakṣas and Rākṣasas",
+    "patti": "marching on foot",
+    "aśva": "on horses",
+    "ratha": "on chariots",
+    "kuñjaraiḥ": "or on elephants",
+    "ātatāyibhiḥ": "ruffians",
+    "utsṛṣṭāḥ": "were uttered",
+    "hiṁsrāḥ": "cruel",
+    "vācaḥ": "words",
+    "ati-vaiśasāḥ": "murderous"
+  },
+  "translation": "Cruel and savage slogans were uttered by hosts of ruffian Yakṣas and Rākṣasas, who all either marched on foot or rode on horses, elephants or chariots.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

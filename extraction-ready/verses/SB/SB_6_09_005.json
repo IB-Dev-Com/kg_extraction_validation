@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_6_09_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.9.5",
+  "canto": 6,
+  "chapter": 9,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "soma-pīthaṁ tu yat tasya\nśira āsīt kapiñjalaḥ\nkalaviṅkaḥ surā-pītham\nannādaṁ yat sa tittiriḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*soma-pītham*—used for drinking *soma-rasa*; *tu*—however; *yat*—which; *tasya*—of him (Viśvarūpa); *śiraḥ*—the head; *āsīt*—became; *kapiñjalaḥ*—a francolin partridge; *kalaviṅkaḥ*—a sparrow; *surā-pītham*—meant for drinking wine; *anna-adam*—used for eating food; *yat*—which; *saḥ*—that; *tittiriḥ*—a common partridge.",
+  "synonyms": {
+    "soma-pītham": "used for drinking *soma-rasa*",
+    "tu": "however",
+    "yat": "which",
+    "tasya": "of him (Viśvarūpa)",
+    "śiraḥ": "the head",
+    "āsīt": "became",
+    "kapiñjalaḥ": "a francolin partridge",
+    "kalaviṅkaḥ": "a sparrow",
+    "surā-pītham": "meant for drinking wine",
+    "anna-adam": "used for eating food",
+    "saḥ": "that",
+    "tittiriḥ": "a common partridge"
+  },
+  "translation": "Thereafter, the head meant for drinking soma-rasa was transformed into a kapiñjala [francolin partridge]. Similarly, the head meant for drinking wine was transformed into a kalaviṅka [sparrow], and the head meant for eating food became a tittiri [common partridge].",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_03_026",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.3.26",
+  "canto": 9,
+  "chapter": 3,
+  "verse_num": 26,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "anvajānaṁs tataḥ sarve\ngrahaṁ somasya cāśvinoḥ\nbhiṣajāv iti yat pūrvaṁ\nsomāhutyā bahiṣ-kṛtau",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*anvajānan*—with their permission; *tataḥ*—thereafter; *sarve*—all the demigods; *graham*—a full pot; *somasya*—of *soma-rasa*; *ca*—also; *aśvinoḥ*—of the Aśvinī-kumāras; *bhiṣajau*—although only physicians; *iti*—thus; *yat*—because; *pūrvam*—before this; *soma-āhutyā*—with a share in the *soma-yajña*; *bahiḥ-kṛtau*—who had been disallowed or excluded.",
+  "synonyms": {
+    "anvajānan": "with their permission",
+    "tataḥ": "thereafter",
+    "sarve": "all the demigods",
+    "graham": "a full pot",
+    "somasya": "of *soma-rasa*",
+    "ca": "also",
+    "aśvinoḥ": "of the Aśvinī-kumāras",
+    "bhiṣajau": "although only physicians",
+    "iti": "thus",
+    "yat": "because",
+    "pūrvam": "before this",
+    "soma-āhutyā": "with a share in the *soma-yajña*",
+    "bahiḥ-kṛtau": "who had been disallowed or excluded"
+  },
+  "translation": "Although the Aśvinī-kumāras were only physicians and were therefore excluded from drinking soma-rasa in sacrifices, the demigods agreed to allow them henceforward to drink it.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

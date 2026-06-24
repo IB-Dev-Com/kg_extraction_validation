@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_14_043",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.14.43",
+  "canto": 3,
+  "chapter": 14,
+  "verse_num": 43,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "na brahma-daṇḍa-dagdhasya\nna bhūta-bhayadasya ca\nnārakāś cānugṛhṇanti\nyāṁ yāṁ yonim asau gataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—never; *brahma-daṇḍa*—punishment by a *brāhmaṇa*; *dagdhasya*—of one who is so punished; *na*—neither; *bhūta-bhaya-dasya*—of one who is always fearful to the living entities; *ca*—also; *nārakāḥ*—those condemned to hell; *ca*—also; *anugṛhṇanti*—do any favor; *yām yām*—whichever; *yonim*—species of life; *asau*—the offender; *gataḥ*—goes.",
+  "synonyms": {
+    "na": "neither",
+    "brahma-daṇḍa": "punishment by a *brāhmaṇa*",
+    "dagdhasya": "of one who is so punished",
+    "bhūta-bhaya-dasya": "of one who is always fearful to the living entities",
+    "ca": "also",
+    "nārakāḥ": "those condemned to hell",
+    "anugṛhṇanti": "do any favor",
+    "yām yām": "whichever",
+    "yonim": "species of life",
+    "asau": "the offender",
+    "gataḥ": "goes"
+  },
+  "translation": "A person who is condemned by a brāhmaṇa or is always fearful to other living entities is not favored either by those who are already in hell or by those in the species in which he is born.",
+  "purport_paragraphs": [
+    "A practical example of a condemned species of life is the dog. Dogs are so condemned that they never show any sympathy to their contemporaries."
+  ],
+  "purport_full": "A practical example of a condemned species of life is the dog. Dogs are so condemned that they never show any sympathy to their contemporaries.",
+  "tier": 1
+}

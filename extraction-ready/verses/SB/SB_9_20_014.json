@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_20_014",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.20.14",
+  "canto": 9,
+  "chapter": 20,
+  "verse_num": 14,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "āsyatāṁ hy aravindākṣa\ngṛhyatām arhaṇaṁ ca naḥ\nbhujyatāṁ santi nīvārā\nuṣyatāṁ yadi rocate",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*āsyatām*—please come sit here; *hi*—indeed; *aravinda-akṣa*—O great hero with eyes like the petals of a lotus; *gṛhyatām*—please accept; *arhaṇam*—humble reception; *ca*—and; *naḥ*—our; *bhujyatām*—please eat; *santi*—what there is in stock; *nīvārāḥ*—*nīvārā* rice; *uṣyatām*—stay here; *yadi*—if; *rocate*—you so desire.",
+  "synonyms": {
+    "āsyatām": "please come sit here",
+    "hi": "indeed",
+    "aravinda-akṣa": "O great hero with eyes like the petals of a lotus",
+    "gṛhyatām": "please accept",
+    "arhaṇam": "humble reception",
+    "ca": "and",
+    "naḥ": "our",
+    "bhujyatām": "please eat",
+    "santi": "what there is in stock",
+    "nīvārāḥ": "*nīvārā* rice",
+    "uṣyatām": "stay here",
+    "yadi": "if",
+    "rocate": "you so desire"
+  },
+  "translation": "O King with eyes like the petals of a lotus, kindly come sit down and accept whatever reception we can offer. We have a supply of nīvārā rice that you may kindly take. And if you so desire, stay here without hesitation.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

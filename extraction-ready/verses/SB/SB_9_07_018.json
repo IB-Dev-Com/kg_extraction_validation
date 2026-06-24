@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_07_018",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.7.18",
+  "canto": 9,
+  "chapter": 7,
+  "verse_num": 18,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "bhūmeḥ paryaṭanaṁ puṇyaṁ\ntīrtha-kṣetra-niṣevaṇaiḥ\nrohitāyādiśac chakraḥ\nso 'py araṇye 'vasat samām",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bhūmeḥ*—of the surface of the world; *paryaṭanam*—traveling; *puṇyam*—holy places; *tīrtha-kṣetra*—places of pilgrimage; *niṣevaṇaiḥ*—by serving or going to and coming from such places; *rohitāya*—unto Rohita; *ādiśat*—ordered; *śakraḥ*—King Indra; *saḥ*—he, Rohita; *api*—also; *araṇye*—in the forest; *avasat*—lived; *samām*—for one year.",
+  "synonyms": {
+    "bhūmeḥ": "of the surface of the world",
+    "paryaṭanam": "traveling",
+    "puṇyam": "holy places",
+    "tīrtha-kṣetra": "places of pilgrimage",
+    "niṣevaṇaiḥ": "by serving or going to and coming from such places",
+    "rohitāya": "unto Rohita",
+    "ādiśat": "ordered",
+    "śakraḥ": "King Indra",
+    "saḥ": "he, Rohita",
+    "api": "also",
+    "araṇye": "in the forest",
+    "avasat": "lived",
+    "samām": "for one year"
+  },
+  "translation": "King Indra advised Rohita to travel to different pilgrimage sites and holy places, for such activities are pious indeed. Following this instruction, Rohita went to the forest for one year.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

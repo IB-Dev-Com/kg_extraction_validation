@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_3_20_044",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.20.44",
+  "canto": 3,
+  "chapter": 20,
+  "verse_num": 44,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "siddhān vidyādharāṁś caiva\ntirodhānena so 'sṛjat\ntebhyo 'dadāt tam ātmānam\nantardhānākhyam adbhutam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*siddhān*—the Siddhas; *vidyādharān*—Vidyādharas; *ca eva*—and also; *tirodhānena*—by the faculty of remaining hidden from vision; *saḥ*—Lord Brahmā; *asṛjat*—created; *tebhyaḥ*—to them; *adadāt*—gave; *tam ātmānam*—that form of his; *antardhāna-ākhyam*—known as the Antardhāna; *adbhutam*—wonderful.",
+  "synonyms": {
+    "siddhān": "the Siddhas",
+    "vidyādharān": "Vidyādharas",
+    "ca eva": "and also",
+    "tirodhānena": "by the faculty of remaining hidden from vision",
+    "saḥ": "Lord Brahmā",
+    "asṛjat": "created",
+    "tebhyaḥ": "to them",
+    "adadāt": "gave",
+    "tam ātmānam": "that form of his",
+    "antardhāna-ākhyam": "known as the Antardhāna",
+    "adbhutam": "wonderful"
+  },
+  "translation": "Then Lord Brahmā, by his ability to be hidden from vision, created the Siddhas and Vidyādharas and gave them that wonderful form of his known as the Antardhāna.",
+  "purport_paragraphs": [
+    "Antardhāna means that these living creatures can be perceived to be present, but they cannot be seen by vision."
+  ],
+  "purport_full": "Antardhāna means that these living creatures can be perceived to be present, but they cannot be seen by vision.",
+  "tier": 1
+}

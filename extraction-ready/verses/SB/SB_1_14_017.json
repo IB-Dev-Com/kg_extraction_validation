@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_1_14_017",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.14.17",
+  "canto": 1,
+  "chapter": 14,
+  "verse_num": 17,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "sūryaṁ hata-prabhaṁ paśya\ngraha-mardaṁ mitho divi\nsasaṅkulair bhūta-gaṇair\njvalite iva rodasī",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sūryam*—the sun; *hata-prabham*—its rays declining; *paśya*—just see; *graha-mardam*—clashes of the stars; *mithaḥ*—among one another; *divi*—in the sky; *sa-saṅkulaiḥ*—being mixed with; *bhūta-gaṇaiḥ*—by the living entities; *jvalite*—being ignited; *iva*—as if; *rodasī*—crying.",
+  "synonyms": {
+    "sūryam": "the sun",
+    "hata-prabham": "its rays declining",
+    "paśya": "just see",
+    "graha-mardam": "clashes of the stars",
+    "mithaḥ": "among one another",
+    "divi": "in the sky",
+    "sa-saṅkulaiḥ": "being mixed with",
+    "bhūta-gaṇaiḥ": "by the living entities",
+    "jvalite": "being ignited",
+    "iva": "as if",
+    "rodasī": "crying"
+  },
+  "translation": "The rays of the sun are declining, and the stars appear to be fighting amongst themselves. Confused living entities appear to be ablaze and weeping.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

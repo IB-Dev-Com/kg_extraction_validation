@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_17_008",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.17.8",
+  "canto": 9,
+  "chapter": 17,
+  "verse_num": 8,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "alarkāt santatis tasmāt\nsunītho 'tha niketanaḥ\ndharmaketuḥ sutas tasmāt\nsatyaketur ajāyata",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*alarkāt*—from Alarka; *santatiḥ*—a son known as Santati; *tasmāt*—from him; *sunīthaḥ*—Sunītha; *atha*—from him; *niketanaḥ*—a son named Niketana; *dharmaketuḥ*—Dharmaketu; *sutaḥ*—a son; *tasmāt*—and from Dharmaketu; *satyaketuḥ*—Satyaketu; *ajāyata*—was born.",
+  "synonyms": {
+    "alarkāt": "from Alarka",
+    "santatiḥ": "a son known as Santati",
+    "tasmāt": "and from Dharmaketu",
+    "sunīthaḥ": "Sunītha",
+    "atha": "from him",
+    "niketanaḥ": "a son named Niketana",
+    "dharmaketuḥ": "Dharmaketu",
+    "sutaḥ": "a son",
+    "satyaketuḥ": "Satyaketu",
+    "ajāyata": "was born"
+  },
+  "translation": "From Alarka came a son named Santati, and his son was Sunītha. The son of Sunītha was Niketana, the son of Niketana was Dharmaketu, and the son of Dharmaketu was Satyaketu.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

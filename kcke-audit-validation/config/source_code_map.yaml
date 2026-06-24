@@ -1,0 +1,117 @@
+BG:
+  original:
+    - bhagavad-gita-as-it-is.md
+  extraction_ready_folder: verses/BG
+  certainty: high
+SB:
+  original:
+    - srimad-bhagavatam/canto-*.md
+  extraction_ready_folder: verses/SB
+  certainty: high
+CC:
+  original:
+    - sri-caitanya-caritamrta/adi-lila.md
+    - sri-caitanya-caritamrta/madhya-lila.md
+    - sri-caitanya-caritamrta/antya-lila.md
+  extraction_ready_folder: verses/CC
+  certainty: high
+KRSNA:
+  original:
+    - krsna-the-supreme-personality-of-godhead.md
+  extraction_ready_folder: prose/KRSNA
+  certainty: high
+ROP:
+  original:
+    - reservoir-of-pleasure.md
+  extraction_ready_folder: prose/ROP
+  certainty: high
+NOD:
+  original:
+    - nectar-of-devotion.md
+  extraction_ready_folder: prose/NOD
+  certainty: high
+TLC:
+  original:
+    - teachings-of-lord-caitanya.md
+  extraction_ready_folder: prose/TLC
+  certainty: high
+TQK:
+  original:
+    - teachings-of-queen-kunti.md
+  extraction_ready_folder: prose/TQK
+  certainty: high
+POP:
+  original:
+    - path-of-perfection.md
+  extraction_ready_folder: prose/POP
+  certainty: high
+LCFL:
+  original:
+    - life-comes-from-life.md
+  extraction_ready_folder: prose/LCFL
+  certainty: high
+LET:
+  original:
+    - letters/*.md
+  extraction_ready_folder: letters
+  certainty: high
+LEC:
+  original:
+    - lectures-and-conversations/**/*.md
+  extraction_ready_folder: lectures
+  certainty: high
+BBD:
+  original:
+    - beyond-birth-and-death.md
+  extraction_ready_folder: prose/BBD
+  certainty: medium
+EJOP:
+  original:
+    - easy-journey-to-other-planets.md
+  extraction_ready_folder: prose/EJOP
+  certainty: medium
+EKC:
+  original:
+    - elevation-to-krsna-consciousness.md
+  extraction_ready_folder: prose/EKC
+  certainty: medium
+ISO:
+  original:
+    - isopanisad.md
+  extraction_ready_folder: verses/ISO
+  certainty: medium
+LB:
+  original:
+    - light-of-the-bhagavata.md
+  extraction_ready_folder: verses/LB
+  certainty: medium
+NOI:
+  original:
+    - nectar-of-instruction.md
+  extraction_ready_folder: verses/NOI
+  certainty: medium
+OWTK:
+  original:
+    - on-the-way-to-krsna.md
+  extraction_ready_folder: prose/OWTK
+  certainty: medium
+PQPA:
+  original:
+    - perfect-questions-perfect-answers.md
+  extraction_ready_folder: prose/PQPA
+  certainty: medium
+POY:
+  original:
+    - perfection-of-yoga.md
+  extraction_ready_folder: prose/POY
+  certainty: medium
+RV:
+  original:
+    - raja-vidya.md
+  extraction_ready_folder: prose/RV
+  certainty: medium
+SSR:
+  original:
+    - science-of-self-realization.md
+  extraction_ready_folder: prose/SSR
+  certainty: medium

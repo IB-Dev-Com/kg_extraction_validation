@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_5_22_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 5.22.6",
+  "canto": 5,
+  "chapter": 22,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-05.md",
+  "verse_text": "atha ca yāvatārdhena nabho-vīthyāṁ pracarati taṁ kālam ayanam ācakṣate.",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*atha*—now; *ca*—also; *yāvatā*—by as long as; *ardhena*—half; *nabhaḥ-vīthyām*—in outer space; *pracarati*—the sun moves; *tam*—that; *kālam*—time; *ayanam*—*ayana*; *ācakṣate*—is said.",
+  "synonyms": {
+    "atha": "now",
+    "ca": "also",
+    "yāvatā": "by as long as",
+    "ardhena": "half",
+    "nabhaḥ-vīthyām": "in outer space",
+    "pracarati": "the sun moves",
+    "tam": "that",
+    "kālam": "time",
+    "ayanam": "*ayana*",
+    "ācakṣate": "is said"
+  },
+  "translation": "Thus the time the sun takes to rotate through half of outer space is called an ayana, or its period of movement [in the north or in the south].",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_8_20_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 8.20.5",
+  "canto": 8,
+  "chapter": 20,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-08.md",
+  "verse_text": "nāhaṁ bibhemi nirayān\nnādhanyād asukhārṇavāt\nna sthāna-cyavanān mṛtyor\nyathā vipra-pralambhanāt",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—not; *aham*—I; *bibhemi*—am afraid of; *nirayāt*—from a hellish condition of life; *na*—nor; *adhanyāt*—from a poverty-stricken condition; *asukha-arṇavāt*—nor from an ocean of distresses; *na*—nor; *sthāna-cyavanāt*—from falling from a position; *mṛtyoḥ*—nor from death; *yathā*—as; *vipra-pralambhanāt*—from the cheating of a *brāhmaṇa.*",
+  "synonyms": {
+    "na": "nor",
+    "aham": "I",
+    "bibhemi": "am afraid of",
+    "nirayāt": "from a hellish condition of life",
+    "adhanyāt": "from a poverty-stricken condition",
+    "asukha-arṇavāt": "nor from an ocean of distresses",
+    "sthāna-cyavanāt": "from falling from a position",
+    "mṛtyoḥ": "nor from death",
+    "yathā": "as",
+    "vipra-pralambhanāt": "from the cheating of a *brāhmaṇa.*"
+  },
+  "translation": "I do not fear hell, poverty, an ocean of distress, falldown from my position or even death itself as much as I fear cheating a brāhmaṇa.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

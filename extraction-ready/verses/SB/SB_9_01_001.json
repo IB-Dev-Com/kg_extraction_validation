@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_01_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.1.1",
+  "canto": 9,
+  "chapter": 1,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-rājovāca\nmanvantarāṇi sarvāṇi\ntvayoktāni śrutāni me\nvīryāṇy ananta-vīryasya\nhares tatra kṛtāni ca",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-rājā uvāca*—King Parīkṣit said; *manvantarāṇi*—all about the periods of the various Manus; *sarvāṇi*—all of them; *tvayā*—by you; *uktāni*—have been described; *śrutāni*—have been listened to; *me*—by me; *vīryāṇi*—wonderful activities; *ananta-vīryasya*—of the Supreme Personality of Godhead, who has unlimited potency; *hareḥ*—of the Supreme Lord, Hari; *tatra*—in those *manvantara* periods; *kṛtāni*—which have been performed; *ca*—also.",
+  "synonyms": {
+    "śrī-rājā uvāca": "King Parīkṣit said",
+    "manvantarāṇi": "all about the periods of the various Manus",
+    "sarvāṇi": "all of them",
+    "tvayā": "by you",
+    "uktāni": "have been described",
+    "śrutāni": "have been listened to",
+    "me": "by me",
+    "vīryāṇi": "wonderful activities",
+    "ananta-vīryasya": "of the Supreme Personality of Godhead, who has unlimited potency",
+    "hareḥ": "of the Supreme Lord, Hari",
+    "tatra": "in those *manvantara* periods",
+    "kṛtāni": "which have been performed",
+    "ca": "also"
+  },
+  "translation": "King Parīkṣit said: My lord, Śukadeva Gosvāmī, you have elaborately described all the periods of the various Manus and, within those periods, the wonderful activities of the Supreme Personality of Godhead, who has unlimited potency. I am fortunate to have heard all of this from you.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

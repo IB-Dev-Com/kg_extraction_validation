@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_7_10_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.10.19",
+  "canto": 7,
+  "chapter": 10,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "yatra yatra ca mad-bhaktāḥ\npraśāntāḥ sama-darśinaḥ\nsādhavaḥ samudācārās\nte pūyante 'pi kīkaṭāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yatra yatra*—wherever and whenever; *ca*—also; *mat-bhaktāḥ*—My devotees; *praśāntāḥ*—extremely peaceful; *sama-darśinaḥ*—equipoised; *sādhavaḥ*—decorated with all good qualities; *samudācārāḥ*—equally magnanimous; *te*—all of them; *pūyante*—are purified; *api*—even; *kīkaṭāḥ*—a degraded country or the inhabitants of such a place.",
+  "synonyms": {
+    "yatra yatra": "wherever and whenever",
+    "ca": "also",
+    "mat-bhaktāḥ": "My devotees",
+    "praśāntāḥ": "extremely peaceful",
+    "sama-darśinaḥ": "equipoised",
+    "sādhavaḥ": "decorated with all good qualities",
+    "samudācārāḥ": "equally magnanimous",
+    "te": "all of them",
+    "pūyante": "are purified",
+    "api": "even",
+    "kīkaṭāḥ": "a degraded country or the inhabitants of such a place"
+  },
+  "translation": "Whenever and wherever there are peaceful, equipoised devotees who are well behaved and decorated with all good qualities, that place and the dynasties there, even if condemned, are purified.",
+  "purport_paragraphs": [
+    "Wherever exalted devotees stay, not only they and their dynasties but the entire country is purified."
+  ],
+  "purport_full": "Wherever exalted devotees stay, not only they and their dynasties but the entire country is purified.",
+  "tier": 1
+}

@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_7_05_002",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.5.2",
+  "canto": 7,
+  "chapter": 5,
+  "verse_num": 2,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "tau rājñā prāpitaṁ bālaṁ\nprahlādaṁ naya-kovidam\npāṭhayām āsatuḥ pāṭhyān\nanyāṁś cāsura-bālakān",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tau*—those two (Ṣaṇḍa and Amarka); *rājñā*—by the King; *prāpitam*—sent; *bālam*—the boy; *prahlādam*—named Prahlāda; *naya-kovidam*—who was aware of moral principles; *pāṭhayām āsatuḥ*—instructed; *pāṭhyān*—books of material knowledge; *anyān*—other; *ca*—also; *asura-bālakān*—sons of the *asuras.*",
+  "synonyms": {
+    "tau": "those two (Ṣaṇḍa and Amarka)",
+    "rājñā": "by the King",
+    "prāpitam": "sent",
+    "bālam": "the boy",
+    "prahlādam": "named Prahlāda",
+    "naya-kovidam": "who was aware of moral principles",
+    "pāṭhayām āsatuḥ": "instructed",
+    "pāṭhyān": "books of material knowledge",
+    "anyān": "other",
+    "ca": "also",
+    "asura-bālakān": "sons of the *asuras.*"
+  },
+  "translation": "Prahlāda Mahārāja was already educated in devotional life, but when his father sent him to those two sons of Śukrācārya to be educated, they accepted him at their school along with the other sons of the asuras.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

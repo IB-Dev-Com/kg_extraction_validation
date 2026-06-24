@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_01_006",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.1.6",
+  "canto": 9,
+  "chapter": 1,
+  "verse_num": 6,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "śrī-sūta uvāca\nevaṁ parīkṣitā rājñā\nsadasi brahma-vādinām\npṛṣṭaḥ provāca bhagavāñ\nchukaḥ parama-dharma-vit",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*śrī-sūtaḥ uvāca*—Śrī Sūta Gosvāmī said; *evam*—in this way; *parīkṣitā*—by Mahārāja Parīkṣit; *rājñā*—by the King; *sadasi*—in the assembly; *brahma-vādinām*—of all the great saintly experts in Vedic knowledge; *pṛṣṭaḥ*—having been asked; *provāca*—answered; *bhagavān*—the most powerful; *śukaḥ*—Śuka Gosvāmī; *parama-dharma-vit*—the most learned scholar in religious principles.",
+  "synonyms": {
+    "śrī-sūtaḥ uvāca": "Śrī Sūta Gosvāmī said",
+    "evam": "in this way",
+    "parīkṣitā": "by Mahārāja Parīkṣit",
+    "rājñā": "by the King",
+    "sadasi": "in the assembly",
+    "brahma-vādinām": "of all the great saintly experts in Vedic knowledge",
+    "pṛṣṭaḥ": "having been asked",
+    "provāca": "answered",
+    "bhagavān": "the most powerful",
+    "śukaḥ": "Śuka Gosvāmī",
+    "parama-dharma-vit": "the most learned scholar in religious principles"
+  },
+  "translation": "Sūta Gosvāmī said: When Śukadeva Gosvāmī, the greatest knower of religious principles, was thus requested by Mahārāja Parīkṣit in the assembly of all the scholars learned in Vedic knowledge, he then proceeded to speak.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

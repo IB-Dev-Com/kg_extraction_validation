@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_7_07_013",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.7.13",
+  "canto": 7,
+  "chapter": 7,
+  "verse_num": 13,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "tathety avātsīd devarṣer\nantike sākuto-bhayā\nyāvad daitya-patir ghorāt\ntapaso na nyavartata",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tathā*—so be it; *iti*—thus; *avātsīt*—lived; *deva-ṛṣeḥ*—Devarṣi Nārada; *antike*—near; *sā*—she (my mother); *akuto-bhayā*—without fear from any direction; *yāvat*—as long as; *daitya-patiḥ*—my father, Hiraṇyakaśipu, the lord of the demons; *ghorāt*—from very severe; *tapasaḥ*—austerities; *na*—not; *nyavartata*—ceased.",
+  "synonyms": {
+    "tathā": "so be it",
+    "iti": "thus",
+    "avātsīt": "lived",
+    "deva-ṛṣeḥ": "Devarṣi Nārada",
+    "antike": "near",
+    "sā": "she (my mother)",
+    "akuto-bhayā": "without fear from any direction",
+    "yāvat": "as long as",
+    "daitya-patiḥ": "my father, Hiraṇyakaśipu, the lord of the demons",
+    "ghorāt": "from very severe",
+    "tapasaḥ": "austerities",
+    "na": "not",
+    "nyavartata": "ceased"
+  },
+  "translation": "After accepting the instructions of Devarṣi Nārada, my mother stayed in his care, without fear from any direction, as long as my father, the King of the Daityas, had not become free from his severe austerities.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

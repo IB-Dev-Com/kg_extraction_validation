@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_17_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.17.5",
+  "canto": 9,
+  "chapter": 17,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tat-putraḥ ketumān asya\njajñe bhīmarathas tataḥ\ndivodāso dyumāṁs tasmāt\npratardana iti smṛtaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tat-putraḥ*—his son (the son of Dhanvantari); *ketumān*—Ketumān; *asya*—his; *jajñe*—took birth; *bhīmarathaḥ*—a son named Bhīmaratha; *tataḥ*—from him; *divodāsaḥ*—a son named Divodāsa; *dyumān*—Dyumān; *tasmāt*—from him; *pratardanaḥ*—Pratardana; *iti*—thus; *smṛtaḥ*—known.",
+  "synonyms": {
+    "tat-putraḥ": "his son (the son of Dhanvantari)",
+    "ketumān": "Ketumān",
+    "asya": "his",
+    "jajñe": "took birth",
+    "bhīmarathaḥ": "a son named Bhīmaratha",
+    "tataḥ": "from him",
+    "divodāsaḥ": "a son named Divodāsa",
+    "dyumān": "Dyumān",
+    "tasmāt": "from him",
+    "pratardanaḥ": "Pratardana",
+    "iti": "thus",
+    "smṛtaḥ": "known"
+  },
+  "translation": "The son of Dhanvantari was Ketumān, and his son was Bhīmaratha. The son of Bhīmaratha was Divodāsa, and the son of Divodāsa was Dyumān, also known as Pratardana.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

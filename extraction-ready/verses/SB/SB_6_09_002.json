@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_6_09_002",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.9.2",
+  "canto": 6,
+  "chapter": 9,
+  "verse_num": 2,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "sa vai barhiṣi devebhyo\nbhāgaṁ pratyakṣam uccakaiḥ\nadadad yasya pitaro\ndevāḥ sapraśrayaṁ nṛpa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*saḥ*—he (Viśvarūpa); *vai*—indeed; *barhiṣi*—in the sacrificial fire; *devebhyaḥ*—unto the particular demigods; *bhāgam*—the proper share; *pratyakṣam*—visibly; *uccakaiḥ*—by loud chanting of the *mantras*; *adadat*—offered; *yasya*—of whom; *pitaraḥ*—the fathers; *devāḥ*—demigods; *sa-praśrayam*—very humbly in a gentle voice; *nṛpa*—O King Parīkṣit.",
+  "synonyms": {
+    "saḥ": "he (Viśvarūpa)",
+    "vai": "indeed",
+    "barhiṣi": "in the sacrificial fire",
+    "devebhyaḥ": "unto the particular demigods",
+    "bhāgam": "the proper share",
+    "pratyakṣam": "visibly",
+    "uccakaiḥ": "by loud chanting of the *mantras*",
+    "adadat": "offered",
+    "yasya": "of whom",
+    "pitaraḥ": "the fathers",
+    "devāḥ": "demigods",
+    "sa-praśrayam": "very humbly in a gentle voice",
+    "nṛpa": "O King Parīkṣit"
+  },
+  "translation": "O Mahārāja Parīkṣit, the demigods were related to Viśvarūpa from his father's side, and therefore he visibly offered clarified butter in the fire while chanting mantras such as indrāya idaṁ svāhā [\"this is meant for King Indra\"] and idam agnaye [\"this is for the demigod of fire\"]. He loudly chanted these mantras and offered each of the demigods his proper share.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

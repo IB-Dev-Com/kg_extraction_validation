@@ -1,0 +1,16 @@
+{
+  "letter_id": "LET_1970_0445",
+  "content_type": "letter",
+  "year": 1970,
+  "date_raw": "January 13th 1970",
+  "location": "Los Angeles",
+  "recipient": "Punjab National Bank",
+  "recipient_raw": "Letter to Punjab National Bank",
+  "letter_text": "Punjab National Bank P.O. Vrindaban (Mathura)U.P., India Manager\n\nDear Sir:\n\nRe: My savings fund account No. 2913 with you. Please transfer Rs. 5,500 by mail order to your Calcutta branch at Brabourne Rd. for credit of my savings fund account No. 2595.Please send me your debit note as well as let me know what is the credit balance at present. Thanking you in anticipation. Yours sincerely,\n\nA.C. Bhaktivedanta Swami  \nACBS:db",
+  "word_count": 70,
+  "source_filename": "1970.md",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/letters/1970.md",
+  "tier": 1,
+  "authority_code": "P0D",
+  "authority_family": "SRILA_PRABHUPADA_PRIMARY"
+}

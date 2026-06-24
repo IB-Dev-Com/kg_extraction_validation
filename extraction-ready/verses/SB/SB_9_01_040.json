@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_01_040",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.1.40",
+  "canto": 9,
+  "chapter": 1,
+  "verse_num": 40,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "ācāryānugrahāt kāmaṁ\nlabdhvā puṁstvaṁ vyavasthayā\npālayām āsa jagatīṁ\nnābhyanandan sma taṁ prajāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*ācārya-anugrahāt*—by the mercy of the spiritual master; *kāmam*—desired; *labdhvā*—having achieved; *puṁstvam*—maleness; *vyavasthayā*—by this settlement of Lord Śiva; *pālayām āsa*—he ruled; *jagatīm*—the whole world; *na abhyanandan sma*—were not satisfied with; *tam*—to the king; *prajāḥ*—the citizens.",
+  "synonyms": {
+    "ācārya-anugrahāt": "by the mercy of the spiritual master",
+    "kāmam": "desired",
+    "labdhvā": "having achieved",
+    "puṁstvam": "maleness",
+    "vyavasthayā": "by this settlement of Lord Śiva",
+    "pālayām āsa": "he ruled",
+    "jagatīm": "the whole world",
+    "na abhyanandan sma": "were not satisfied with",
+    "tam": "to the king",
+    "prajāḥ": "the citizens"
+  },
+  "translation": "Thus being favored by the spiritual master, according to the words of Lord Śiva, Sudyumna regained his desired maleness every alternate month and in this way ruled the kingdom, although the citizens were not satisfied with this.",
+  "purport_paragraphs": [
+    "The citizens could understand that the king was transformed into a female every alternate month and therefore could not discharge his royal duty. Consequently they were not very satisfied."
+  ],
+  "purport_full": "The citizens could understand that the king was transformed into a female every alternate month and therefore could not discharge his royal duty. Consequently they were not very satisfied.",
+  "tier": 1
+}

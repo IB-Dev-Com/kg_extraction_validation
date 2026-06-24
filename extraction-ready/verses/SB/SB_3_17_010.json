@@ -1,0 +1,29 @@
+{
+  "verse_id": "SB_3_17_010",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 3.17.10",
+  "canto": 3,
+  "chapter": 17,
+  "verse_num": 10,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-03.md",
+  "verse_text": "saṅgītavad rodanavad\nunnamayya śirodharām\nvyamuñcan vividhā vāco\ngrāma-siṁhās tatas tataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*saṅgīta-vat*—like singing; *rodana-vat*—like wailing; *unnamayya*—raising; *śirodharām*—the neck; *vyamuñcan*—uttered; *vividhāḥ*—various; *vācaḥ*—cries; *grāma-siṁhāḥ*—the dogs; *tataḥ tataḥ*—here and there.",
+  "synonyms": {
+    "saṅgīta-vat": "like singing",
+    "rodana-vat": "like wailing",
+    "unnamayya": "raising",
+    "śirodharām": "the neck",
+    "vyamuñcan": "uttered",
+    "vividhāḥ": "various",
+    "vācaḥ": "cries",
+    "grāma-siṁhāḥ": "the dogs",
+    "tataḥ tataḥ": "here and there"
+  },
+  "translation": "Raising their necks, dogs cried here and there, now in the manner of singing and now of wailing.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

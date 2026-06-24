@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_6_06_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.6.7",
+  "canto": 6,
+  "chapter": 6,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "viśve-devās tu viśvāyā\naprajāṁs tān pracakṣate\nsādhyo-gaṇaś ca sādhyāyā\narthasiddhis tu tat-sutaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*viśve-devāḥ*—the demigods named the Viśvadevas; *tu*—but; *viśvāyāḥ*—from Viśvā; *aprajān*—without sons; *tān*—them; *pracakṣate*—it is said; *sādhyaḥ-gaṇaḥ*—the demigods named the Sādhyas; *ca*—and; *sādhyāyāḥ*—from the womb of Sādhya-; *arthasiddhiḥ*—Arthasiddhi; *tu*—but; *tat-sutaḥ*—the son of the Sādhyas.",
+  "synonyms": {
+    "viśve-devāḥ": "the demigods named the Viśvadevas",
+    "tu": "but",
+    "viśvāyāḥ": "from Viśvā",
+    "aprajān": "without sons",
+    "tān": "them",
+    "pracakṣate": "it is said",
+    "sādhyaḥ-gaṇaḥ": "the demigods named the Sādhyas",
+    "ca": "and",
+    "sādhyāyāḥ": "from the womb of Sādhya-",
+    "arthasiddhiḥ": "Arthasiddhi",
+    "tat-sutaḥ": "the son of the Sādhyas"
+  },
+  "translation": "The sons of Viśvā were the Viśvadevas, who had no progeny. From the womb of Sādhyā came the Sādhyas, who had a son named Arthasiddhi.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_13_019",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.13.19",
+  "canto": 9,
+  "chapter": 13,
+  "verse_num": 19,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "kuśadhvajas tasya putras\ntato dharmadhvajo nṛpaḥ\ndharmadhvajasya dvau putrau\nkṛtadhvaja-mitadhvajau",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*kuśadhvajaḥ*—Kuśadhvaja; *tasya*—of Śīradhvaja; *putraḥ*—son; *tataḥ*—from him; *dharmadhvajaḥ*—Dharmadhvaja; *nṛpaḥ*—the king; *dharmadhvajasya*—from this Dharmadhvaja; *dvau*—two; *putrau*—sons; *kṛtadhvaja-mitadhvajau*—Kṛtadhvaja and Mitadhvaja.",
+  "synonyms": {
+    "kuśadhvajaḥ": "Kuśadhvaja",
+    "tasya": "of Śīradhvaja",
+    "putraḥ": "son",
+    "tataḥ": "from him",
+    "dharmadhvajaḥ": "Dharmadhvaja",
+    "nṛpaḥ": "the king",
+    "dharmadhvajasya": "from this Dharmadhvaja",
+    "dvau": "two",
+    "putrau": "sons",
+    "kṛtadhvaja-mitadhvajau": "Kṛtadhvaja and Mitadhvaja"
+  },
+  "translation": "The son of Śīradhvaja was Kuśadhvaja, and the son of Kuśadhvaja was King Dharmadhvaja, who had two sons, namely Kṛtadhvaja and Mitadhvaja.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

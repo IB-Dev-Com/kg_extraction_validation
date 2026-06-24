@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_1_04_022",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.4.22",
+  "canto": 1,
+  "chapter": 4,
+  "verse_num": 22,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "atharvāṅgirasām āsīt\nsumantur dāruṇo muniḥ\nitihāsa-purāṇānāṁ\npitā me romaharṣaṇaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*atharva*—the *Atharva Veda*; *aṅgirasām*—unto the *ṛṣi* Aṅgirā; *āsīt*—was entrusted; *sumantuḥ*—also known as Sumantu Muni; *dāruṇaḥ*—seriously devoted to the *Atharva Veda*; *muniḥ*—the sage; *itihāsa-purāṇānām*—of the historical records and the *Purāṇas*; *pitā*—father; *me*—mine; *romaharṣaṇaḥ*—the *ṛṣi* Romaharṣaṇa.",
+  "synonyms": {
+    "atharva": "the *Atharva Veda*",
+    "aṅgirasām": "unto the *ṛṣi* Aṅgirā",
+    "āsīt": "was entrusted",
+    "sumantuḥ": "also known as Sumantu Muni",
+    "dāruṇaḥ": "seriously devoted to the *Atharva Veda*",
+    "muniḥ": "the sage",
+    "itihāsa-purāṇānām": "of the historical records and the *Purāṇas*",
+    "pitā": "father",
+    "me": "mine",
+    "romaharṣaṇaḥ": "the *ṛṣi* Romaharṣaṇa"
+  },
+  "translation": "The Sumantu Muni Aṅgirā, who was very devotedly engaged was entrusted with the Atharva-veda. And my father Romaharṣaṇa was entrusted with the Purāṇas and historical records.",
+  "purport_paragraphs": [
+    "In the Śruti-mantras also it is stated that Aṅgirā Muni, who strictly followed the rigid principles of the Atharva-vedas, was the leader of the followers of the Atharva-vedas."
+  ],
+  "purport_full": "In the Śruti-mantras also it is stated that Aṅgirā Muni, who strictly followed the rigid principles of the Atharva-vedas, was the leader of the followers of the Atharva-vedas.",
+  "tier": 1
+}

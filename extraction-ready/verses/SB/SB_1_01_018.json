@@ -1,0 +1,35 @@
+{
+  "verse_id": "SB_1_01_018",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 1.1.18",
+  "canto": 1,
+  "chapter": 1,
+  "verse_num": 18,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-01.md",
+  "verse_text": "athākhyāhi harer dhīmann\navatāra-kathāḥ śubhāḥ\nlīlā vidadhataḥ svairam\nīśvarasyātma-māyayā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*atha*—therefore; *ākhyāhi*—describe; *hareḥ*—of the Lord; *dhīman*—O sagacious one; *avatāra*—incarnations; *kathāḥ*—narratives; *śubhāḥ*—auspicious; *līlā*—adventures; *vidadhataḥ*—performed; *svairam*—pastimes; *īśvarasya*—of the supreme controller; *ātma*—personal; *māyayā*—energies.",
+  "synonyms": {
+    "atha": "therefore",
+    "ākhyāhi": "describe",
+    "hareḥ": "of the Lord",
+    "dhīman": "O sagacious one",
+    "avatāra": "incarnations",
+    "kathāḥ": "narratives",
+    "śubhāḥ": "auspicious",
+    "līlā": "adventures",
+    "vidadhataḥ": "performed",
+    "svairam": "pastimes",
+    "īśvarasya": "of the supreme controller",
+    "ātma": "personal",
+    "māyayā": "energies"
+  },
+  "translation": "O wise Sūta, please narrate to us the transcendental pastimes of the Supreme Godhead's multi-incarnations. Such auspicious adventures and pastimes of the Lord are performed by His internal powers.",
+  "purport_paragraphs": [
+    "For the creation, maintenance, and destruction of the material worlds, the Supreme Lord Personality of Godhead Himself appears in many thousands of forms of incarnations, and the specific adventures found in those transcendental forms are all auspicious. Both those who are present during such activities and those who hear the transcendental narrations of such activities are benefited."
+  ],
+  "purport_full": "For the creation, maintenance, and destruction of the material worlds, the Supreme Lord Personality of Godhead Himself appears in many thousands of forms of incarnations, and the specific adventures found in those transcendental forms are all auspicious. Both those who are present during such activities and those who hear the transcendental narrations of such activities are benefited.",
+  "tier": 1
+}

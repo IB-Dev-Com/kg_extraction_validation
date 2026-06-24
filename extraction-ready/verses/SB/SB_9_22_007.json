@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_22_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.22.7",
+  "canto": 9,
+  "chapter": 22,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "bṛhadrathāt kuśāgro 'bhūd\nṛṣabhas tasya tat-sutaḥ\njajñe satyahito 'patyaṁ\npuṣpavāṁs tat-suto jahuḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bṛhadrathāt*—from Bṛhadratha; *kuśāgraḥ*—Kuśāgra; *abhūt*—a son was born; *ṛṣabhaḥ*—Ṛṣabha; *tasya*—of him (Kuśāgra); *tat-sutaḥ*—his (Ṛṣabha's) son; *jajñe*—was born; *satyahitaḥ*—Satyahita; *apatyam*—offspring; *puṣpavān*—Puṣpavān; *tat-sutaḥ*—his (Puṣpavān's) son; *jahuḥ*—Jahu.",
+  "synonyms": {
+    "bṛhadrathāt": "from Bṛhadratha",
+    "kuśāgraḥ": "Kuśāgra",
+    "abhūt": "a son was born",
+    "ṛṣabhaḥ": "Ṛṣabha",
+    "tasya": "of him (Kuśāgra)",
+    "tat-sutaḥ": "his (Puṣpavān's) son",
+    "jajñe": "was born",
+    "satyahitaḥ": "Satyahita",
+    "apatyam": "offspring",
+    "puṣpavān": "Puṣpavān",
+    "jahuḥ": "Jahu"
+  },
+  "translation": "From Bṛhadratha, Kuśāgra was born; from Kuśāgra, Ṛṣabha; and from Ṛṣabha, Satyahita. The son of Satyahita was Puṣpavān, and the son of Puṣpavān was Jahu.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

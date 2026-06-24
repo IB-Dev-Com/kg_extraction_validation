@@ -1,0 +1,31 @@
+{
+  "verse_id": "CC_Adi_01_082",
+  "book_code": "CC_Adi",
+  "book_title": "Sri Caitanya Charitamrita — Adi Lila",
+  "verse_ref": "CC Adi 1.82",
+  "lila": "Adi",
+  "chapter": 1,
+  "verse_num": 82,
+  "source_edition": "Sri Caitanya Charitamrita (Srila Prabhupada, 1975 edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/sri-caitanya-caritamrta/adi-lila.md",
+  "verse_text": "bhakta ādi krame kaila sabhāra vandana\ne-sabhāra vandana sarva-śubhera kāraṇa",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bhakta*—the devotees; *ādi*—and so on; *krame*—in order; *kaila*—did; *sabhāra*—of the assembly; *vandana*—worship; *e-sabhāra*—of this assembly; *vandana*—worship; *sarva-śubhera*—of all good fortune; *kāraṇa*—the source.",
+  "synonyms": {
+    "bhakta": "the devotees",
+    "ādi": "and so on",
+    "krame": "in order",
+    "kaila": "did",
+    "sabhāra": "of the assembly",
+    "vandana": "worship",
+    "e-sabhāra": "of this assembly",
+    "sarva-śubhera": "of all good fortune",
+    "kāraṇa": "the source"
+  },
+  "translation": "Now I have worshiped all the various levels of devotees. Worshiping them is the source of all good fortune.",
+  "purport_paragraphs": [
+    "To offer prayers to the Lord, one should first offer prayers to His devotees and associates."
+  ],
+  "purport_full": "To offer prayers to the Lord, one should first offer prayers to His devotees and associates.",
+  "tier": 1
+}

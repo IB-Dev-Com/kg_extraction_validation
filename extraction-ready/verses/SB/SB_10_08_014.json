@@ -1,0 +1,34 @@
+{
+  "verse_id": "SB_10_08_014",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 10.8.14",
+  "canto": 10,
+  "chapter": 8,
+  "verse_num": 14,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-10.md",
+  "verse_text": "prāg ayaṁ vasudevasya\nkvacij jātas tavātmajaḥ\nvāsudeva iti śrīmān\nabhijñāḥ sampracakṣate",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*prāk*—before; *ayam*—this child; *vasudevasya*—of Vasudeva; *kvacit*—sometimes; *jātaḥ*—was born; *tava*—your; *ātmajaḥ*—Kṛṣṇa, who has taken birth as your child; *vāsudevaḥ*—therefore He may be given the name Vāsudeva; *iti*—thus; *śrīmān*—very beautiful; *abhijñāḥ*—those who are learned; *sampracakṣate*—also say that Kṛṣṇa is Vāsudeva.",
+  "synonyms": {
+    "prāk": "before",
+    "ayam": "this child",
+    "vasudevasya": "of Vasudeva",
+    "kvacit": "sometimes",
+    "jātaḥ": "was born",
+    "tava": "your",
+    "ātmajaḥ": "Kṛṣṇa, who has taken birth as your child",
+    "vāsudevaḥ": "therefore He may be given the name Vāsudeva",
+    "iti": "thus",
+    "śrīmān": "very beautiful",
+    "abhijñāḥ": "those who are learned",
+    "sampracakṣate": "also say that Kṛṣṇa is Vāsudeva"
+  },
+  "translation": "For many reasons, this beautiful son of yours sometimes appeared previously as the son of Vasudeva. Therefore, those who are learned sometimes call this child Vāsudeva.",
+  "purport_paragraphs": [
+    "Gargamuni indirectly disclosed, \"This child was originally born as the son of Vasudeva, although He is acting as your child. Generally He is your child, but sometimes He is the son of Vasudeva.\""
+  ],
+  "purport_full": "Gargamuni indirectly disclosed, \"This child was originally born as the son of Vasudeva, although He is acting as your child. Generally He is your child, but sometimes He is the son of Vasudeva.\"",
+  "tier": 1
+}

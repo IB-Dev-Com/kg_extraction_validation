@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_4_22_001",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.22.1",
+  "canto": 4,
+  "chapter": 22,
+  "verse_num": 1,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "maitreya uvāca\njaneṣu pragṛṇatsv evaṁ\npṛthuṁ pṛthula-vikramam\ntatropajagmur munayaś\ncatvāraḥ sūrya-varcasaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*maitreyaḥ uvāca*—the great sage Maitreya continued to speak; *janeṣu*—the citizens; *pragṛṇatsu*—while praying for; *evam*—thus; *pṛthum*—unto Mahārāja Pṛthu; *pṛthula*—highly; *vikramam*—powerful; *tatra*—there; *upajagmuḥ*—arrived; *munayaḥ*—the Kumāras; *catvāraḥ*—four; *sūrya*—as the sun; *varcasaḥ*—bright.",
+  "synonyms": {
+    "maitreyaḥ uvāca": "the great sage Maitreya continued to speak",
+    "janeṣu": "the citizens",
+    "pragṛṇatsu": "while praying for",
+    "evam": "thus",
+    "pṛthum": "unto Mahārāja Pṛthu",
+    "pṛthula": "highly",
+    "vikramam": "powerful",
+    "tatra": "there",
+    "upajagmuḥ": "arrived",
+    "munayaḥ": "the Kumāras",
+    "catvāraḥ": "four",
+    "sūrya": "as the sun",
+    "varcasaḥ": "bright"
+  },
+  "translation": "The great sage Maitreya said: While the citizens were thus praying to the most powerful King Pṛthu, the four Kumāras, who were as bright as the sun, arrived on the spot.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

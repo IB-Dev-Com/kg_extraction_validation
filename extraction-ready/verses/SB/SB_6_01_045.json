@@ -1,0 +1,38 @@
+{
+  "verse_id": "SB_6_01_045",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 6.1.45",
+  "canto": 6,
+  "chapter": 1,
+  "verse_num": 45,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-06.md",
+  "verse_text": "ūrdhvaṁ gacchanti sattva-sthā\nmadhye tiṣṭhanti rājasāḥ\njaghanya-guṇa-vṛtti-sthā\nadho gacchanti tāmasāḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yena*—by which person; *yāvān*—to which extent; *yathā*—in which manner; *adharmaḥ*—irreligious activities; *dharmaḥ*—religious activities; *vā*—or; *iha*—in this life; *samīhitaḥ*—performed; *saḥ*—that person; *eva*—indeed; *tat-phalam*—the particular result of that; *bhuṅkte*—enjoys or suffers; *tathā*—in that way; *tāvat*—to that extent; *amutra*—in the next life; *vai*—indeed.",
+  "synonyms": {
+    "yena": "by which person",
+    "yāvān": "to which extent",
+    "yathā": "in which manner",
+    "adharmaḥ": "irreligious activities",
+    "dharmaḥ": "religious activities",
+    "vā": "or",
+    "iha": "in this life",
+    "samīhitaḥ": "performed",
+    "saḥ": "that person",
+    "eva": "indeed",
+    "tat-phalam": "the particular result of that",
+    "bhuṅkte": "enjoys or suffers",
+    "tathā": "in that way",
+    "tāvat": "to that extent",
+    "amutra": "in the next life",
+    "vai": "indeed"
+  },
+  "translation": "In proportion to the extent of one's religious or irreligious actions in this life, one must enjoy or suffer the corresponding reactions of his karma in the next.",
+  "purport_paragraphs": [
+    "As stated in Bhagavad-gītā [[bg/14/18|(Bg. 14.18)]]: Those who act in the mode of goodness are promoted to higher planetary systems to become demigods, those who act in an ordinary way and do not commit excessively sinful acts remain within this middle planetary system, and those who perform abominable sinful actions must go down to hellish life."
+  ],
+  "purport_full": "As stated in Bhagavad-gītā [[bg/14/18|(Bg. 14.18)]]: Those who act in the mode of goodness are promoted to higher planetary systems to become demigods, those who act in an ordinary way and do not commit excessively sinful acts remain within this middle planetary system, and those who perform abominable sinful actions must go down to hellish life.",
+  "tier": 1
+}

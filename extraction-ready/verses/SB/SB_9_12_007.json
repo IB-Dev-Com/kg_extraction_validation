@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_12_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.7",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tasmāt prasuśrutas tasya\nsandhis tasyāpy amarṣaṇaḥ\nmahasvāṁs tat-sutas tasmād\nviśvabāhur ajāyata",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasmāt*—from Maru; *prasuśrutaḥ*—Prasuśruta, his son; *tasya*—of Prasuśruta; *sandhiḥ*—a son named Sandhi; *tasya*—his (Sandhi's); *api*—also; *amarṣaṇaḥ*—a son named Amarṣaṇa; *mahasvān*—the son of Amarṣaṇa; *tat*—his; *sutaḥ*—son; *tasmāt*—from him (Mahasvān); *viśvabāhuḥ*—Viśvabāhu; *ajāyata*—took birth.",
+  "synonyms": {
+    "tasmāt": "from him (Mahasvān)",
+    "prasuśrutaḥ": "Prasuśruta, his son",
+    "tasya": "his (Sandhi's)",
+    "sandhiḥ": "a son named Sandhi",
+    "api": "also",
+    "amarṣaṇaḥ": "a son named Amarṣaṇa",
+    "mahasvān": "the son of Amarṣaṇa",
+    "tat": "his",
+    "sutaḥ": "son",
+    "viśvabāhuḥ": "Viśvabāhu",
+    "ajāyata": "took birth"
+  },
+  "translation": "From Maru was born a son named Prasuśruta, from Prasuśruta came Sandhi, from Sandhi came Amarṣaṇa, and from Amarṣaṇa a son named Mahasvān. From Mahasvān, Viśvabāhu took his birth.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

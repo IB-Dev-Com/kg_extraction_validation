@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_5_10_003",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 5.10.3",
+  "canto": 5,
+  "chapter": 10,
+  "verse_num": 3,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-05.md",
+  "verse_text": "atha ta īśvara-vacaḥ sopālambham upākarṇyopāya-turīyāc chaṅkita-manasas taṁ vijñāpayāṁ babhūvuḥ.",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*atha*—thus; *te*—they (the carriers of the palanquin); *īśvara-vacaḥ*—the words of the master, King Rahūgaṇa; *sa-upālambham*—with reproach; *upākarṇya*—hearing; *upāya*—the means; *turīyāt*—from the fourth one; *śaṅkita-manasaḥ*—whose minds were afraid; *tam*—him (the King); *vijñāpayām babhūvuḥ*—informed.",
+  "synonyms": {
+    "atha": "thus",
+    "te": "they (the carriers of the palanquin)",
+    "īśvara-vacaḥ": "the words of the master, King Rahūgaṇa",
+    "sa-upālambham": "with reproach",
+    "upākarṇya": "hearing",
+    "upāya": "the means",
+    "turīyāt": "from the fourth one",
+    "śaṅkita-manasaḥ": "whose minds were afraid",
+    "tam": "him (the King)",
+    "vijñāpayām babhūvuḥ": "informed"
+  },
+  "translation": "When the palanquin carriers heard the threatening words of Mahārāja Rahūgaṇa, they became very afraid of his punishment and began to speak to him as follows.",
+  "purport_paragraphs": [
+    "According to political science, a king sometimes tries to pacify his subordinates, sometimes chastises them, sometimes derides them and sometimes rewards them. In this way the king rules his subordinates. The bearers of the palanquin could understand that the King was angry and that he would chastise them."
+  ],
+  "purport_full": "According to political science, a king sometimes tries to pacify his subordinates, sometimes chastises them, sometimes derides them and sometimes rewards them. In this way the king rules his subordinates. The bearers of the palanquin could understand that the King was angry and that he would chastise them.",
+  "tier": 1
+}

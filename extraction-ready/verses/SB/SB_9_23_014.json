@@ -1,0 +1,30 @@
+{
+  "verse_id": "SB_9_23_014",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.23.14",
+  "canto": 9,
+  "chapter": 23,
+  "verse_num": 14,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "vṛṣasenaḥ sutas tasya\nkarṇasya jagatīpate\ndruhyoś ca tanayo babhruḥ\nsetus tasyātmajas tataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*vṛṣasenaḥ*—Vṛṣasena; *sutaḥ*—a son; *tasya karṇasya*—of that same Karṇa; *jagatī pate*—O Mahārāja Parīkṣit; *druhyoḥ ca*—of Druhyu, the third son of Yayāti; *tanayaḥ*—a son; *babhruḥ*—Babhru; *setuḥ*—Setu; *tasya*—of him (Babhru); *ātmajaḥ tataḥ*—a son thereafter.",
+  "synonyms": {
+    "vṛṣasenaḥ": "Vṛṣasena",
+    "sutaḥ": "a son",
+    "tasya karṇasya": "of that same Karṇa",
+    "jagatī pate": "O Mahārāja Parīkṣit",
+    "druhyoḥ ca": "of Druhyu, the third son of Yayāti",
+    "tanayaḥ": "a son",
+    "babhruḥ": "Babhru",
+    "setuḥ": "Setu",
+    "tasya": "of him (Babhru)",
+    "ātmajaḥ tataḥ": "a son thereafter"
+  },
+  "translation": "O King, the only son of Karṇa was Vṛṣasena. Druhyu, the third son of Yayāti, had a son named Babhru, and the son of Babhru was known as Setu.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

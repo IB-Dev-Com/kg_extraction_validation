@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_12_014",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.14",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 14,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "tasmāc chākyo 'tha śuddhodo\nlāṅgalas tat-sutaḥ smṛtaḥ\ntataḥ prasenajit tasmāt\nkṣudrako bhavitā tataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*tasmāt*—from Sañjaya; *śākyaḥ*—Śākya; *atha*—thereafter; *śuddhodaḥ*—Śuddhoda; *lāṅgalaḥ*—Lāṅgala; *tat-sutaḥ*—the son of Śuddhoda; *smṛtaḥ*—is well known; *tataḥ*—from him; *prasenajit*—Prasenajit; *tasmāt*—from Prasenajit; *kṣudrakaḥ*—Kṣudraka; *bhavitā*—will take birth; *tataḥ*—thereafter.",
+  "synonyms": {
+    "tasmāt": "from Prasenajit",
+    "śākyaḥ": "Śākya",
+    "atha": "thereafter",
+    "śuddhodaḥ": "Śuddhoda",
+    "lāṅgalaḥ": "Lāṅgala",
+    "tat-sutaḥ": "the son of Śuddhoda",
+    "smṛtaḥ": "is well known",
+    "tataḥ": "thereafter",
+    "prasenajit": "Prasenajit",
+    "kṣudrakaḥ": "Kṣudraka",
+    "bhavitā": "will take birth"
+  },
+  "translation": "From Sañjaya will come Śākya, from Śākya will come Śuddhoda, and from Śuddhoda will come Lāṅgala. From Lāṅgala will come Prasenajit, and from Prasenajit, Kṣudraka.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

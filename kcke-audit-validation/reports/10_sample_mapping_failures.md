@@ -1,0 +1,22 @@
+# Sample Mapping Failures
+
+- `{'sample_id': 'verse_BG_01', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_01.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_02', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_02.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_03', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_03.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_04', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_04.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_05', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_06.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_06', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_07.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_07', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_08.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_08', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_09.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_09', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_10.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_BG_10', 'source_code': 'BG', 'extraction_path': 'verses/BG/BG_10_11.json', 'original_path': 'bhagavad-gita-as-it-is.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_01', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_001.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_02', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_002.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_03', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_003.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_04', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_004.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_05', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_005.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_06', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_008.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_07', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_009.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_08', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_010.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_09', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_011.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`
+- `{'sample_id': 'verse_SB_10', 'source_code': 'SB', 'extraction_path': 'verses/SB/SB_10_01_012.json', 'original_path': 'srimad-bhagavatam/canto-10.md', 'mapping_status': 'mapped_exact'}`

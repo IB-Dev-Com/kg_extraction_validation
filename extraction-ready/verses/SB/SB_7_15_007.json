@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_7_15_007",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 7.15.7",
+  "canto": 7,
+  "chapter": 15,
+  "verse_num": 7,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-07.md",
+  "verse_text": "na dadyād āmiṣaṁ śrāddhe\nna cādyād dharma-tattvavit\nmuny-annaiḥ syāt parā prītir\nyathā na paśu-hiṁsayā",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*na*—never; *dadyāt*—should offer; *āmiṣam*—meat, fish, eggs and so on; *śrāddhe*—in the performance of the *śrāddha* ceremony; *na*—nor; *ca*—also; *adyāt*—one should eat personally; *dharma-tattva-vit*—one who is actually learned in regard to religious activities; *muni-annaiḥ*—by preparations made with ghee for saintly persons; *syāt*—should be; *parā*—first-class; *prītiḥ*—satisfaction; *yathā*—for the forefathers and the Supreme Personality of Godhead; *na*—not; *paśu-hiṁsayā*—by killing animals unnecessarily.",
+  "synonyms": {
+    "na": "not",
+    "dadyāt": "should offer",
+    "āmiṣam": "meat, fish, eggs and so on",
+    "śrāddhe": "in the performance of the *śrāddha* ceremony",
+    "ca": "also",
+    "adyāt": "one should eat personally",
+    "dharma-tattva-vit": "one who is actually learned in regard to religious activities",
+    "muni-annaiḥ": "by preparations made with ghee for saintly persons",
+    "syāt": "should be",
+    "parā": "first-class",
+    "prītiḥ": "satisfaction",
+    "yathā": "for the forefathers and the Supreme Personality of Godhead",
+    "paśu-hiṁsayā": "by killing animals unnecessarily"
+  },
+  "translation": "A person fully aware of religious principles should never offer anything like meat, eggs or fish in the śrāddha ceremony, and even if one is a kṣatriya, he himself should not eat such things. When suitable food prepared with ghee is offered to saintly persons, the function is pleasing to the forefathers and the Supreme Lord, who are never pleased when animals are killed in the name of sacrifice.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

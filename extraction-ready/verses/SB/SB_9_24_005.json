@@ -1,0 +1,31 @@
+{
+  "verse_id": "SB_9_24_005",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.24.5",
+  "canto": 9,
+  "chapter": 24,
+  "verse_num": 5,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "karambhiḥ śakuneḥ putro\ndevarātas tad-ātmajaḥ\ndevakṣatras tatas tasya\nmadhuḥ kuruvaśād anuḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*karambhiḥ*—Karambhi; *śakuneḥ*—from Śakuni; *putraḥ*—a son; *devarātaḥ*—Devarāta; *tat-ātmajaḥ*—the son of him (Karambhi); *devakṣatraḥ*—Devakṣatra; *tataḥ*—thereafter; *tasya*—from him (Devakṣatra); *madhuḥ*—Madhu; *kuruvaśāt*—from Kuruvaśa, the son of Madhu; *anuḥ*—Anu.",
+  "synonyms": {
+    "karambhiḥ": "Karambhi",
+    "śakuneḥ": "from Śakuni",
+    "putraḥ": "a son",
+    "devarātaḥ": "Devarāta",
+    "tat-ātmajaḥ": "the son of him (Karambhi)",
+    "devakṣatraḥ": "Devakṣatra",
+    "tataḥ": "thereafter",
+    "tasya": "from him (Devakṣatra)",
+    "madhuḥ": "Madhu",
+    "kuruvaśāt": "from Kuruvaśa, the son of Madhu",
+    "anuḥ": "Anu"
+  },
+  "translation": "From Daśaratha came a son named Śakuni and from Śakuni a son named Karambhi. The son of Karambhi was Devarāta, and his son was Devakṣatra. The son of Devakṣatra was Madhu, and his son was Kuruvaśa, from whom there came a son named Anu.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

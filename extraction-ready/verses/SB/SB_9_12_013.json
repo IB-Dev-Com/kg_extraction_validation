@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_9_12_013",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.12.13",
+  "canto": 9,
+  "chapter": 12,
+  "verse_num": 13,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "bṛhadrājas tu tasyāpi\nbarhis tasmāt kṛtañjayaḥ\nraṇañjayas tasya sutaḥ\nsañjayo bhavitā tataḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*bṛhadrājaḥ*—Bṛhadrāja; *tu*—but; *tasya api*—of Amitrajit; *barhiḥ*—Barhi; *tasmāt*—from Barhi; *kṛtañjayaḥ*—Kṛtañjaya; *raṇañjayaḥ*—Raṇañjaya; *tasya*—of Kṛtañjaya; *sutaḥ*—son; *sañjayaḥ*—Sañjaya; *bhavitā*—will take birth; *tataḥ*—from Raṇañjaya.",
+  "synonyms": {
+    "bṛhadrājaḥ": "Bṛhadrāja",
+    "tu": "but",
+    "tasya api": "of Amitrajit",
+    "barhiḥ": "Barhi",
+    "tasmāt": "from Barhi",
+    "kṛtañjayaḥ": "Kṛtañjaya",
+    "raṇañjayaḥ": "Raṇañjaya",
+    "tasya": "of Kṛtañjaya",
+    "sutaḥ": "son",
+    "sañjayaḥ": "Sañjaya",
+    "bhavitā": "will take birth",
+    "tataḥ": "from Raṇañjaya"
+  },
+  "translation": "From Amitrajit will come a son named Bṛhadrāja, from Bṛhadrāja will come Barhi, and from Barhi will come Kṛtañjaya. The son of Kṛtañjaya will be known as Raṇañjaya, and from him will come a son named Sañjaya.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

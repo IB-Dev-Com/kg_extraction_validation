@@ -1,0 +1,32 @@
+{
+  "verse_id": "SB_4_15_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 4.15.12",
+  "canto": 4,
+  "chapter": 15,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-04.md",
+  "verse_text": "sarit-samudrā girayo\nnāgā gāvaḥ khagā mṛgāḥ\ndyauḥ kṣitiḥ sarva-bhūtāni\nsamājahrur upāyanam",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*sarit*—the rivers; *samudrāḥ*—the seas; *girayaḥ*—the mountains; *nāgāḥ*—the serpents; *gāvaḥ*—the cows; *khagāḥ*—the birds; *mṛgāḥ*—the animals; *dyauḥ*—the sky; *kṣitiḥ*—the earth; *sarva-bhūtāni*—all living entities; *samājahruḥ*—collected; *upāyanam*—different kinds of presentations.",
+  "synonyms": {
+    "sarit": "the rivers",
+    "samudrāḥ": "the seas",
+    "girayaḥ": "the mountains",
+    "nāgāḥ": "the serpents",
+    "gāvaḥ": "the cows",
+    "khagāḥ": "the birds",
+    "mṛgāḥ": "the animals",
+    "dyauḥ": "the sky",
+    "kṣitiḥ": "the earth",
+    "sarva-bhūtāni": "all living entities",
+    "samājahruḥ": "collected",
+    "upāyanam": "different kinds of presentations"
+  },
+  "translation": "All the rivers, seas, hills, mountains, serpents, cows, birds, animals, heavenly planets, the earthly planet and all other living entities collected various presentations, according to their ability, to offer the King.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}

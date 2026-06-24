@@ -1,0 +1,33 @@
+{
+  "verse_id": "SB_9_04_012",
+  "book_code": "SB",
+  "book_title": "Srimad Bhagavatam",
+  "verse_ref": "SB 9.4.12",
+  "canto": 9,
+  "chapter": 4,
+  "verse_num": 12,
+  "source_edition": "Srimad Bhagavatam (Srila Prabhupada, original edition)",
+  "source_url": "https://raw.githubusercontent.com/juanmanuelferrera/vedabase-original/main/srimad-bhagavatam/canto-09.md",
+  "verse_text": "ya etat saṁsmaret prātaḥ\nsāyaṁ ca susamāhitaḥ\nkavir bhavati mantra-jño\ngatiṁ caiva tathātmanaḥ",
+  "verse_text_devanagari": "",
+  "synonyms_text": "*yaḥ*—anyone who; *etat*—about this incident; *saṁsmaret*—may remember; *prātaḥ*—in the morning; *sāyam ca*—and in the evening; *susamāhitaḥ*—with great attention; *kaviḥ*—learned; *bhavati*—becomes; *mantra-jñaḥ*—well aware of all Vedic *mantras*; *gatim*—the destination; *ca*—also; *eva*—indeed; *tathā ātmanaḥ*—like that of the self-realized soul.",
+  "synonyms": {
+    "yaḥ": "anyone who",
+    "etat": "about this incident",
+    "saṁsmaret": "may remember",
+    "prātaḥ": "in the morning",
+    "sāyam ca": "and in the evening",
+    "susamāhitaḥ": "with great attention",
+    "kaviḥ": "learned",
+    "bhavati": "becomes",
+    "mantra-jñaḥ": "well aware of all Vedic *mantras*",
+    "gatim": "the destination",
+    "ca": "also",
+    "eva": "indeed",
+    "tathā ātmanaḥ": "like that of the self-realized soul"
+  },
+  "translation": "If one hears and chants or remembers this narration in the morning and evening with great attention, he certainly becomes learned, experienced in understanding the Vedic hymns, and expert in self-realization.",
+  "purport_paragraphs": [],
+  "purport_full": "",
+  "tier": 1
+}
